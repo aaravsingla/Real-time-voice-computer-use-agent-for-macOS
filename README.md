@@ -99,8 +99,8 @@ that app's own click handler.
   after speech ends, so a guess made on a partial is rarely the final plan for these short commands.
   The simulator, with clean partials, had suggested otherwise.
 - **All 3 wrong clicks** were the sequential loop acting on the recognizer's own segment final at the
-  comma of "click refresh, actually click archive" (L1, L2). From L4 on: 0 wrong clicks, and 12 stale
-  actions were blocked and re-planned.
+  comma of "click refresh, actually click archive" (L1, L2). From L4 on: 0 wrong clicks. Validation blocked
+  and re-planned 12 stale actions in all, 3 per rung from L3 on.
 - **Idle** for 20 s with a 60 FPS animation on screen: 586 frames, 573 discarded as learned noise, 13 AX
   snapshots, **0 model calls**.
 - **Free-tier quota did not distort the numbers.** Trials were paced to the 15 requests/min limit
