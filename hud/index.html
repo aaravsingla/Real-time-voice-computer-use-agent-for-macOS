@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blinker · live</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #0a0c0f; --panel: #11151a; --line: #1d232b; --text: #e6edf3; --dim: #7d8794; --faint: #3a434e;
+    --observe: #5aa9ff; --listen: #3ddc97; --infer: #b48cff; --execute: #ffb547; --bad: #ff5c5c; --good: #3ddc97;
+    --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
+    font: 14px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; }
+  .wrap { display: grid; grid-template-columns: 1fr 360px; grid-template-rows: auto 1fr auto; height: 100%; gap: 0; }
+  header { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 16px; padding: 14px 20px;
+    border-bottom: 1px solid var(--line); }
+  header h1 { margin: 0; font-size: 17px; letter-spacing: .02em; }
+  header h1 b { color: var(--observe); }
+  header .cfg { color: var(--dim); font: 12px var(--mono); }
+  header .live { margin-left: auto; font: 12px var(--mono); color: var(--dim); }
+  header .live i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--faint);
+    margin-right: 6px; vertical-align: 0; }
+  header .live.on i { background: var(--good); box-shadow: 0 0 8px var(--good); }
+  main { position: relative; border-right: 1px solid var(--line); min-height: 0; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  aside { padding: 16px 18px; overflow: auto; display: flex; flex-direction: column; gap: 18px; }
+  h2 { margin: 0 0 8px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .09em; color: var(--dim); }
+  .transcript { min-height: 52px; font-size: 18px; line-height: 1.35; }
+  .transcript .vol { color: var(--dim); }
+  .transcript .com { color: var(--text); }
+  .big { font: 600 44px/1 var(--mono); letter-spacing: -.02em; }
+  .big small { font-size: 14px; color: var(--dim); margin-left: 6px; font-weight: 400; }
+  .via { font: 12px var(--mono); color: var(--dim); margin-top: 6px; }
+  .wf { display: grid; gap: 6px; margin-top: 12px; }
+  .wf .row { display: grid; grid-template-columns: 112px 1fr 62px; align-items: center; gap: 8px; font: 12px var(--mono); color: var(--dim); }
+  .wf .bar { height: 10px; background: var(--line); border-radius: 2px; position: relative; overflow: hidden; }
+  .wf .bar span { position: absolute; top: 0; bottom: 0; border-radius: 2px; }
+  .wf .row b { color: var(--text); font-weight: 500; text-align: right; }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .tile { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .tile .v { font: 600 20px/1.1 var(--mono); }
+  .tile .k { font-size: 11px; color: var(--dim); margin-top: 3px; }
+  .funnel { display: grid; gap: 5px; }
+  .funnel .f { display: grid; grid-template-columns: 1fr 150px; align-items: center; font: 12px var(--mono); color: var(--dim); gap: 8px; }
+  .funnel .f div { height: 16px; background: var(--observe); border-radius: 2px; min-width: 2px; opacity: .85; }
+  .funnel .f span { text-align: right; color: var(--text); }
+  footer { grid-column: 1 / -1; border-top: 1px solid var(--line); padding: 10px 20px; display: flex; gap: 10px; }
+  footer input { flex: 1; background: var(--panel); border: 1px solid var(--line); color: var(--text); border-radius: 8px;
+    padding: 10px 12px; font: 14px inherit; outline: none; }
+  footer input:focus { border-color: var(--observe); }
+  footer .hint { color: var(--dim); font-size: 12px; align-self: center; }
+  .log { font: 11px/1.5 var(--mono); color: var(--dim); max-height: 180px; overflow: auto; white-space: pre-wrap; }
+  .log .bad { color: var(--bad); } .log .good { color: var(--good); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1><b>Blinker</b> · four loops, live</h1>
+    <span class="cfg" id="cfg">connecting…</span>
+    <span class="live" id="live"><i></i>offline</span>
+  </header>
+  <main><canvas id="cv"></canvas></main>
+  <aside>
+    <section>
+      <h2>Transcript</h2>
+      <div class="transcript" id="tx"><span class="vol">say something…</span></div>
+    </section>
+    <section>
+      <h2>End of speech → first action</h2>
+      <div class="big" id="lat">—<small>ms</small></div>
+      <div class="via" id="via"></div>
+      <div class="wf" id="wf"></div>
+    </section>
+    <section>
+      <h2>Perception funnel (frames → model calls)</h2>
+      <div class="funnel" id="funnel"></div>
+    </section>
+    <section>
+      <h2>Safety and cost</h2>
+      <div class="tiles" id="tiles"></div>
+    </section>
+    <section>
+      <h2>Events</h2>
+      <div class="log" id="log"></div>
+    </section>
+  </aside>
+  <footer>
+    <input id="cmd" placeholder="Type a command instead of speaking (e.g. “click archive”)" autocomplete="off">
+    <span class="hint">↵ to send</span>
+  </footer>
+</div>
+<script>
+const LANES = [
+  { id: "listen", label: "LISTEN", color: "--listen" },
+  { id: "observe", label: "OBSERVE", color: "--observe" },
+  { id: "infer", label: "INFER", color: "--infer" },
+  { id: "execute", label: "EXECUTE", color: "--execute" },
+];
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const WINDOW_MS = 9000;
+const evs = [];
+let clockOffset = null;            // event.t - performance.now()
+const st = { frames: 0, snaps: 0, changed: 0, llm: 0, cancelled: 0, staleUI: 0, staleIntent: 0, followed: 0,
+             cost: 0, tasks: 0, held: 0 };
+let speaking = null;               // vad speech start t
+const tx = document.getElementById("tx");
+let txState = { text: "", committed: false };
+
+function now() { return clockOffset === null ? 0 : performance.now() + clockOffset; }
+
+function ingest(e) {
+  if (e.t && (clockOffset === null || e.t - performance.now() > clockOffset)) clockOffset = e.t - performance.now();
+  if (e.lane === "meta") {
+    const c = e.cfg || {};
+    document.getElementById("cfg").textContent = `${c.name || ""} · grounding=${c.grounding} · endpoint=${c.endpoint} · speculate=${c.speculate} · reflex=${c.reflex}`;
+    return;
+  }
+  evs.push(e);
+  switch (e.kind) {
+    case "snapshot": st.snaps++; if (e.changed) st.changed++; break;
+    case "stt": txState.text = e.text; render(); break;
+    case "commit": txState.committed = true; txState.text = e.text; render(); log(`commit (${e.why}) “${e.text}”`); break;
+    case "task_new": txState = { text: "", committed: false }; render(); break;
+    case "counter":
+      if (e.name === "llm_calls") st.llm = e.value;
+      if (e.name === "llm_cancelled") st.cancelled = e.value;
+      if (e.name === "dropped_stale_ui") st.staleUI = e.value;
+      if (e.name === "dropped_stale_intent") st.staleIntent = e.value;
+      if (e.name === "followed_moved_target") st.followed = e.value;
+      break;
+    case "frames": st.frames = e.value; break;
+    case "stream": if (e.cost) st.cost += e.cost; break;
+    case "act": log(e.ok ? `✓ ${e.cmd.a} ${e.cmd.l || e.cmd.k || ""}${e.moved > 4 ? `  (followed target ${e.moved.toFixed(0)}pt)` : ""}` :
+                          `✗ dropped ${e.cmd.a} ${e.cmd.l || ""}: ${e.stale}`, e.ok ? "good" : "bad"); break;
+    case "fastpath": log(`fast path: ${e.via}`); break;
+    case "task_done": st.tasks++; showTask(e); break;
+    case "held": st.held++; break;
+    case "correction": log(`intent changed mid-task → “${e.text}”`); break;
+    case "drop": log(`✗ dropped ${e.cmd.a}: ${e.reason}`, "bad"); break;
+  }
+  tiles();
+}
+
+function render() {
+  tx.innerHTML = txState.text ? `<span class="${txState.committed ? "com" : "vol"}">${escapeHtml(txState.text)}</span>` : `<span class="vol">listening…</span>`;
+}
+function escapeHtml(s) { return s.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c])); }
+function log(s, cls = "") {
+  const el = document.getElementById("log");
+  const d = document.createElement("div"); d.className = cls; d.textContent = s; el.prepend(d);
+  while (el.childNodes.length > 60) el.lastChild.remove();
+}
+
+function showTask(e) {
+  const lat = e.first_action_latency;
+  document.getElementById("lat").innerHTML = lat != null ? `${Math.round(lat)}<small>ms</small>` : `${e.status}<small></small>`;
+  document.getElementById("via").textContent = `via ${e.via} · ${e.llm_calls} model call${e.llm_calls === 1 ? "" : "s"}` +
+    (e.llm_cancelled ? ` (${e.llm_cancelled} cancelled)` : "") + ` · ${e.ok} action${e.ok === 1 ? "" : "s"}` +
+    (e.stale ? ` · ${e.stale} stale dropped` : "") + ` · $${(e.cost || 0).toFixed(5)}`;
+  const se = e.speech_end, rows = [];
+  if (se && e.t_commit) rows.push(["endpoint", 0, e.t_commit - se, "--listen"]);
+  const ttft = (e.ttfts || [])[0];
+  if (se && e.t_first_action) rows.push(["first action", 0, e.t_first_action - se, "--execute"]);
+  if (ttft) rows.push(["model TTFT", 0, ttft, "--infer"]);
+  const max = Math.max(1000, ...rows.map(r => r[2]));
+  document.getElementById("wf").innerHTML = rows.map(([k, a, b, c]) =>
+    `<div class="row">${k}<div class="bar"><span style="left:${Math.max(0, a) / max * 100}%;width:${Math.max(0, b) / max * 100}%;background:var(${c})"></span></div><b>${Math.round(b)}ms</b></div>`).join("") +
+    `<div class="row" style="color:var(--faint)">1 s budget<div class="bar" style="background:none;border-right:1px dashed var(--faint)"></div><b></b></div>`;
+}
+
+function tiles() {
+  const t = [
+    [st.llm, "model calls"], [st.cancelled, "cancelled (intent changed)"],
+    [st.staleUI, "stale clicks prevented"], [st.followed, "moved targets followed"],
+    [st.staleIntent, "superseded actions dropped"], [`$${st.cost.toFixed(4)}`, "spent this session"],
+  ];
+  document.getElementById("tiles").innerHTML = t.map(([v, k]) => `<div class="tile"><div class="v">${v}</div><div class="k">${k}</div></div>`).join("");
+  const f = st.funnel || { dirty: 0, signal: 0, snapshots: 0, ui: 0 };
+  const rows = [["captured", 30], ["pixels changed", f.dirty], ["not noise", f.signal], ["AX snapshots", f.snapshots],
+                ["new UI states", f.ui], ["model calls", st.callRate || 0]];
+  document.getElementById("funnel").innerHTML = rows.map(([k, v]) =>
+    `<div class="f"><div style="width:${Math.max(0.5, v / 30 * 100)}%"></div><span>${v}/s ${k}</span></div>`).join("") +
+    `<div style="font:11px var(--mono);color:var(--dim)">idle screen ⇒ 0 model calls ⇒ $0</div>`;
+}
+
+// ------------------------------------------------------------------ timeline canvas
+const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+function resize() { const r = cv.getBoundingClientRect(); cv.width = r.width * devicePixelRatio; cv.height = r.height * devicePixelRatio; }
+addEventListener("resize", resize); resize();
+
+function draw() {
+  const W = cv.width, H = cv.height, dpr = devicePixelRatio;
+  ctx.clearRect(0, 0, W, H);
+  const n = now(), left = 92 * dpr, right = W - 16 * dpr, top = 18 * dpr;
+  const laneH = (H - top - 28 * dpr) / LANES.length;
+  const x = t => left + (t - (n - WINDOW_MS)) / WINDOW_MS * (right - left);
+  ctx.font = `${11 * dpr}px ui-monospace, Menlo, monospace`;
+  // grid
+  for (let s = Math.ceil((n - WINDOW_MS) / 1000) * 1000; s < n; s += 1000) {
+    ctx.strokeStyle = css("--line"); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x(s), top); ctx.lineTo(x(s), H - 22 * dpr); ctx.stroke();
+    ctx.fillStyle = css("--faint"); ctx.fillText(`${((s - n) / 1000).toFixed(0)}s`, x(s) + 3 * dpr, H - 8 * dpr);
+  }
+  LANES.forEach((L, i) => {
+    const y0 = top + i * laneH;
+    ctx.fillStyle = css(L.color); ctx.fillText(L.label, 14 * dpr, y0 + laneH / 2 + 4 * dpr);
+    ctx.strokeStyle = css("--line"); ctx.beginPath(); ctx.moveTo(left, y0 + laneH); ctx.lineTo(right, y0 + laneH); ctx.stroke();
+  });
+  const lane = id => LANES.findIndex(l => l.id === id);
+  const yMid = id => top + lane(id) * laneH + laneH / 2;
+  const lh = laneH * 0.42;
+  // frame density in OBSERVE lane
+  const frameEvs = evs.filter(e => e.kind === "frame_tick" && e.t > n - WINDOW_MS);
+  for (const e of frameEvs) { ctx.fillStyle = css("--faint"); ctx.fillRect(x(e.t), yMid("observe") + lh * 0.55, 1 * dpr, lh * 0.4); }
+  let vadStart = null;
+  for (const e of evs) {
+    if (e.t < n - WINDOW_MS - 15000) continue;
+    const c = css(`--${e.lane}`) || css("--dim");
+    if (e.kind === "vad_speech") vadStart = e.t;
+    if (e.kind === "vad_silence" && vadStart) { bar("listen", vadStart, e.speech_end || e.t, css("--listen"), 0.25); vadStart = null; }
+    if (e.kind === "stt") tick("listen", e.t, e.kind === "stt" && e.text ? css("--listen") : css("--dim"), 0.6, e.kind === "stt" ? 0.5 : 1);
+    if (e.kind === "commit") flag("listen", e.t, "commit", css("--text"));
+    if (e.kind === "snapshot") tick("observe", e.t, e.changed ? css("--observe") : css("--faint"), e.changed ? 1 : 0.45, 1);
+    if (e.kind === "stream" && e.t0) bar("infer", e.t0, e.t, e.cancelled ? css("--bad") : css("--infer"), e.cancelled ? 0.35 : 0.7, e.spec ? "spec" : "");
+    if (e.kind === "first_cmd") tick("infer", e.t, css("--text"), 1, 1);
+    if (e.kind === "act") { tick("execute", e.t, e.ok ? css("--good") : css("--bad"), 1, 1.3); if (e.cmd) label("execute", e.t, (e.ok ? "" : "✗ ") + (e.cmd.l || e.cmd.a), e.ok ? css("--execute") : css("--bad")); }
+    if (e.kind === "task_done" && e.first_action_latency != null) flag("execute", e.t, `${Math.round(e.first_action_latency)} ms`, css("--good"));
+  }
+  if (vadStart) bar("listen", vadStart, n, css("--listen"), 0.25);
+  // now line
+  ctx.strokeStyle = css("--dim"); ctx.setLineDash([4 * dpr, 4 * dpr]); ctx.beginPath(); ctx.moveTo(right, top); ctx.lineTo(right, H - 22 * dpr); ctx.stroke(); ctx.setLineDash([]);
+  requestAnimationFrame(draw);
+
+  function bar(id, a, b, col, alpha, txt) {
+    ctx.globalAlpha = alpha; ctx.fillStyle = col; const y = yMid(id) - lh / 2;
+    ctx.fillRect(x(a), y, Math.max(2 * dpr, x(b) - x(a)), lh); ctx.globalAlpha = 1;
+    if (txt) { ctx.fillStyle = css("--text"); ctx.fillText(txt, x(a) + 4 * dpr, y + lh / 2 + 4 * dpr); }
+  }
+  function tick(id, t, col, alpha, scale) {
+    ctx.globalAlpha = alpha; ctx.fillStyle = col; ctx.fillRect(x(t), yMid(id) - lh * 0.5 * scale, 2 * dpr, lh * scale); ctx.globalAlpha = 1;
+  }
+  function flag(id, t, txt, col) {
+    ctx.fillStyle = col; ctx.fillRect(x(t), yMid(id) - laneH * 0.42, 1.5 * dpr, laneH * 0.84);
+    ctx.fillText(txt, x(t) + 4 * dpr, yMid(id) - laneH * 0.3);
+  }
+  function label(id, t, txt, col) { ctx.fillStyle = col; ctx.fillText(txt, x(t) + 4 * dpr, yMid(id) + laneH * 0.36); }
+}
+requestAnimationFrame(draw);
+setInterval(tiles, 500);
+
+// ------------------------------------------------------------------ socket
+let ws;
+function connect() {
+  ws = new WebSocket(`ws://${location.host}/ws`);
+  ws.onopen = () => { document.getElementById("live").className = "live on"; document.getElementById("live").innerHTML = "<i></i>live"; };
+  ws.onclose = () => { document.getElementById("live").className = "live"; document.getElementById("live").innerHTML = "<i></i>offline"; setTimeout(connect, 1000); };
+  ws.onmessage = m => {
+    for (const e of JSON.parse(m.data)) {
+      if (e.kind === "funnel") { st.funnel = e; if (st.lastCalls === undefined) st.lastCalls = e.calls; st.callRate = e.calls - st.lastCalls; st.lastCalls = e.calls; continue; }
+      ingest(e);
+    }
+    const cut = now() - WINDOW_MS - 20000;
+    while (evs.length && evs[0].t < cut) evs.shift();
+  };
+}
+connect();
+document.getElementById("cmd").addEventListener("keydown", e => {
+  if (e.key === "Enter" && e.target.value.trim()) { ws.send(JSON.stringify({ type: "command", text: e.target.value.trim() })); e.target.value = ""; }
+});
+</script>
+</body>
+</html>

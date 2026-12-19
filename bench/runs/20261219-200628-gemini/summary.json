@@ -1,0 +1,423 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "gemini",
+ "reps": 3,
+ "rungs": {
+  "L0": "Traditional: final transcript \u2192 screenshot \u2192 model \u2192 1 action \u2192 repeat",
+  "L1": "+ accessibility grounding (element ids, live re-resolution, validation)",
+  "L2": "+ streamed multi-action execution, warm connection, prompt cache",
+  "L3": "+ concurrent perception (screen model always fresh)",
+  "L4": "+ VAD endpointing with transcript-coverage check (don't wait for the final)",
+  "L5": "+ speculative inference on partial transcripts",
+  "L6": "+ reflexes and macro cache (full Blinker)"
+ },
+ "tasks": {
+  "click": "click the save button",
+  "semantic": "archive this email",
+  "checkbox": "turn on notify me",
+  "compose": "enter hello world in the message box and send it",
+  "correction": "click refresh, actually click archive",
+  "moving": "click the export button",
+  "modal": "click reply"
+ },
+ "started": "2026-12-19 20:06:30",
+ "idle": {
+  "seconds": 20.0,
+  "frames_delivered": 586,
+  "frames_with_new_pixels": 586,
+  "frames_announced": 586,
+  "noise_skipped": 573,
+  "ax_snapshots": 13,
+  "ui_changes": 0,
+  "llm_calls": 0
+ },
+ "summary": {
+  "L0": {
+   "n": 21,
+   "success_rate": 0.7619047619047619,
+   "p50_first_ms": 3701.0967922210693,
+   "p95_first_ms": 8002.082156777382,
+   "mean_first_ms": 4498.202313005924,
+   "p50_complete_ms": 4216.581042289734,
+   "p50_commit_ms": 985.6832089424133,
+   "p50_ttft_ms": 1842.4241662025452,
+   "wrong_clicks": 0,
+   "stale_prevented": 0,
+   "llm_calls_per_task": 1.8571428571428572,
+   "cancelled_calls": 17,
+   "cost_per_task": 0.0,
+   "sub_1s_rate": 0.0,
+   "per_task": {
+    "checkbox": {
+     "success": 2,
+     "n": 3,
+     "p50_first_ms": 4099.728083610535
+    },
+    "click": {
+     "success": 2,
+     "n": 3,
+     "p50_first_ms": 3701.0967922210693
+    },
+    "compose": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 7571.960958957672
+    },
+    "correction": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 4725.409167289734
+    },
+    "modal": {
+     "success": 1,
+     "n": 3,
+     "p50_first_ms": 2954.369791984558
+    },
+    "moving": {
+     "success": 2,
+     "n": 3,
+     "p50_first_ms": 3875.9969584941864
+    },
+    "semantic": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 3294.7253341674805
+    }
+   }
+  },
+  "L1": {
+   "n": 21,
+   "success_rate": 0.9523809523809523,
+   "p50_first_ms": 2048.6497716903687,
+   "p95_first_ms": 3117.9784111738204,
+   "mean_first_ms": 2010.691500544548,
+   "p50_complete_ms": 2101.5016255378723,
+   "p50_commit_ms": 1082.0305843353271,
+   "p50_ttft_ms": 678.2673330307007,
+   "wrong_clicks": 1,
+   "stale_prevented": 0,
+   "llm_calls_per_task": 1.2857142857142858,
+   "cancelled_calls": 2,
+   "cost_per_task": 0.0,
+   "sub_1s_rate": 0.047619047619047616,
+   "per_task": {
+    "checkbox": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 2066.7576670646667
+    },
+    "click": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 2126.505208969116
+    },
+    "compose": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 3114.764459133148
+    },
+    "correction": {
+     "success": 2,
+     "n": 3,
+     "p50_first_ms": 1480.6558966636658
+    },
+    "modal": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1646.1506252288818
+    },
+    "moving": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1999.5420002937317
+    },
+    "semantic": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 2056.327208995819
+    }
+   }
+  },
+  "L2": {
+   "n": 21,
+   "success_rate": 0.9047619047619048,
+   "p50_first_ms": 1712.65629196167,
+   "p95_first_ms": 2184.2177752971647,
+   "mean_first_ms": 1717.7265376793712,
+   "p50_complete_ms": 1779.390917301178,
+   "p50_commit_ms": 1009.8876252174377,
+   "p50_ttft_ms": 620.3853750228882,
+   "wrong_clicks": 2,
+   "stale_prevented": 0,
+   "llm_calls_per_task": 1,
+   "cancelled_calls": 3,
+   "cost_per_task": 0.0,
+   "sub_1s_rate": 0.047619047619047616,
+   "per_task": {
+    "checkbox": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1679.670292377472
+    },
+    "click": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1225.9812922477722
+    },
+    "compose": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 2170.7915000915527
+    },
+    "correction": {
+     "success": 1,
+     "n": 3,
+     "p50_first_ms": 866.7468342781067
+    },
+    "modal": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1712.65629196167
+    },
+    "moving": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1972.7936253547668
+    },
+    "semantic": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1692.783417224884
+    }
+   }
+  },
+  "L3": {
+   "n": 21,
+   "success_rate": 0.9523809523809523,
+   "p50_first_ms": 1924.4978334903717,
+   "p95_first_ms": 2337.9851457834243,
+   "mean_first_ms": 1921.3382172107697,
+   "p50_complete_ms": 1954.466500043869,
+   "p50_commit_ms": 1120.4227089881897,
+   "p50_ttft_ms": 553.6454167366028,
+   "wrong_clicks": 0,
+   "stale_prevented": 3,
+   "llm_calls_per_task": 1.2380952380952381,
+   "cancelled_calls": 2,
+   "cost_per_task": 0.0,
+   "sub_1s_rate": 0.0,
+   "per_task": {
+    "checkbox": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1982.9686250686646
+    },
+    "click": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1866.0270419120789
+    },
+    "compose": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 2052.568417072296
+    },
+    "correction": {
+     "success": 2,
+     "n": 3,
+     "p50_first_ms": 1746.620313167572
+    },
+    "modal": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1859.1666250228882
+    },
+    "moving": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1702.8445839881897
+    },
+    "semantic": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 2002.6654591560364
+    }
+   }
+  },
+  "L4": {
+   "n": 21,
+   "success_rate": 1.0,
+   "p50_first_ms": 980.3922500610352,
+   "p95_first_ms": 1652.528625011444,
+   "mean_first_ms": 1053.1425540560767,
+   "p50_complete_ms": 980.3922500610352,
+   "p50_commit_ms": 245.2703342437744,
+   "p50_ttft_ms": 573.9057083129883,
+   "wrong_clicks": 0,
+   "stale_prevented": 3,
+   "llm_calls_per_task": 1.1428571428571428,
+   "cancelled_calls": 0,
+   "cost_per_task": 0.0,
+   "sub_1s_rate": 0.5714285714285714,
+   "per_task": {
+    "checkbox": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 822.7782921791077
+    },
+    "click": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 845.9694170951843
+    },
+    "compose": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1352.4815001487732
+    },
+    "correction": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 869.2452092170715
+    },
+    "modal": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1652.528625011444
+    },
+    "moving": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 972.4851670265198
+    },
+    "semantic": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 856.0335421562195
+    }
+   }
+  },
+  "L5": {
+   "n": 21,
+   "success_rate": 1.0,
+   "p50_first_ms": 1006.0660843849182,
+   "p95_first_ms": 1535.5028343200684,
+   "mean_first_ms": 1062.7828041485377,
+   "p50_complete_ms": 1006.0660843849182,
+   "p50_commit_ms": 245.96400022506714,
+   "p50_ttft_ms": 620.6917500495911,
+   "wrong_clicks": 0,
+   "stale_prevented": 3,
+   "llm_calls_per_task": 1.8571428571428572,
+   "cancelled_calls": 12,
+   "cost_per_task": 0.0,
+   "sub_1s_rate": 0.47619047619047616,
+   "per_task": {
+    "checkbox": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1006.0660843849182
+    },
+    "click": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 989.4513339996338
+    },
+    "compose": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1138.901584148407
+    },
+    "correction": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 920.2046251296997
+    },
+    "modal": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1535.5028343200684
+    },
+    "moving": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 842.7557501792908
+    },
+    "semantic": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 909.0359592437744
+    }
+   }
+  },
+  "L6": {
+   "n": 21,
+   "success_rate": 1.0,
+   "p50_first_ms": 269.9900002479553,
+   "p95_first_ms": 1118.689625263214,
+   "mean_first_ms": 543.3167225746881,
+   "p50_complete_ms": 269.9900002479553,
+   "p50_commit_ms": 246.5775842666626,
+   "p50_ttft_ms": 640.5975408554077,
+   "wrong_clicks": 0,
+   "stale_prevented": 3,
+   "llm_calls_per_task": 1.2380952380952381,
+   "cancelled_calls": 13,
+   "cost_per_task": 0.0,
+   "sub_1s_rate": 0.7619047619047619,
+   "per_task": {
+    "checkbox": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 235.4925422668457
+    },
+    "click": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 268.68995904922485
+    },
+    "compose": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1118.689625263214
+    },
+    "correction": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 269.9900002479553
+    },
+    "modal": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 1006.063000202179
+    },
+    "moving": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 242.75854206085205
+    },
+    "semantic": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 255.37616729736328
+    }
+   }
+  }
+ },
+ "arena_restarts": 0,
+ "quota": {
+  "rpm": 15.0,
+  "tpm": 250000.0,
+  "rpd": 1000.0,
+  "last_min": 7,
+  "today": 267,
+  "skipped": 0,
+  "rate_limited": 0,
+  "waits": 3,
+  "wait_ms_total": 101
+ },
+ "throttle_ms_in_trials": 126.15574290975928,
+ "notes": [
+  "L0 was re-run after two harness fixes that only affect screenshot grounding: Gemini reports image points on a 0-1000 scale (they were read as pixels), and screenshot-grounded typing now uses the same text delivery as the other rungs. The original L0 rows are kept in L0-rerun/trials-original-run.jsonl."
+ ]
+}

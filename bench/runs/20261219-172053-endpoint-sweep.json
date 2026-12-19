@@ -1,0 +1,1074 @@
+[
+ {
+  "commits": [
+   {
+    "t": 259.4925420284271,
+    "text": "Click the archive button."
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 259.4925420284271,
+  "final_commit_ms": 259.4925420284271,
+  "endpoint_ms": 150,
+  "pause_ms": null,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 190.82224988937378,
+    "text": "Cl.. archive button"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 190.82224988937378,
+  "final_commit_ms": 190.82224988937378,
+  "endpoint_ms": 150,
+  "pause_ms": null,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 196.0531668663025,
+    "text": "Click refresh. Actually, click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 196.0531668663025,
+  "final_commit_ms": 196.0531668663025,
+  "endpoint_ms": 150,
+  "pause_ms": 150,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 218.47404193878174,
+    "text": "Click refresh. Actually, click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 218.47404193878174,
+  "final_commit_ms": 218.47404193878174,
+  "endpoint_ms": 150,
+  "pause_ms": 150,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1393.8765830993652,
+    "text": "Click refresh."
+   },
+   {
+    "t": 211.82845783233643,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1393.8765830993652,
+  "final_commit_ms": 211.82845783233643,
+  "endpoint_ms": 150,
+  "pause_ms": 250,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1413.776957988739,
+    "text": "Click refresh."
+   },
+   {
+    "t": 217.7881247997284,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1413.776957988739,
+  "final_commit_ms": 217.7881247997284,
+  "endpoint_ms": 150,
+  "pause_ms": 250,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1505.5589580535889,
+    "text": "Click refresh."
+   },
+   {
+    "t": 195.75762486457825,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1505.5589580535889,
+  "final_commit_ms": 195.75762486457825,
+  "endpoint_ms": 150,
+  "pause_ms": 350,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1497.7435829639435,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 193.43674993515015,
+    "text": "Cl, refresh. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1497.7435829639435,
+  "final_commit_ms": 193.43674993515015,
+  "endpoint_ms": 150,
+  "pause_ms": 350,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1653.821417093277,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 207.70462489128113,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1653.821417093277,
+  "final_commit_ms": 207.70462489128113,
+  "endpoint_ms": 150,
+  "pause_ms": 500,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1651.154582977295,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 209.4536669254303,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1651.154582977295,
+  "final_commit_ms": 209.4536669254303,
+  "endpoint_ms": 150,
+  "pause_ms": 500,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1771.0927081108093,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 217.01170802116394,
+    "text": "Cl, refresh. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1771.0927081108093,
+  "final_commit_ms": 217.01170802116394,
+  "endpoint_ms": 150,
+  "pause_ms": 700,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1774.1217920780182,
+    "text": "Click refresh."
+   },
+   {
+    "t": 196.35487484931946,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1774.1217920780182,
+  "final_commit_ms": 196.35487484931946,
+  "endpoint_ms": 150,
+  "pause_ms": 700,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 209.49945783615112,
+    "text": "Cl the archive button."
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 209.49945783615112,
+  "final_commit_ms": 209.49945783615112,
+  "endpoint_ms": 220,
+  "pause_ms": null,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 227.21024990081787,
+    "text": "Click the archive button"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 227.21024990081787,
+  "final_commit_ms": 227.21024990081787,
+  "endpoint_ms": 220,
+  "pause_ms": null,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 234.23512482643127,
+    "text": "Cl ref.. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 234.23512482643127,
+  "final_commit_ms": 234.23512482643127,
+  "endpoint_ms": 220,
+  "pause_ms": 150,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 234.82095789909363,
+    "text": "Cl ref.. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 234.82095789909363,
+  "final_commit_ms": 234.82095789909363,
+  "endpoint_ms": 220,
+  "pause_ms": 150,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1392.9364171028137,
+    "text": "Cl ref.."
+   },
+   {
+    "t": 232.45933294296265,
+    "text": "Cl ref.. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1392.9364171028137,
+  "final_commit_ms": 232.45933294296265,
+  "endpoint_ms": 220,
+  "pause_ms": 250,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1397.7067501544952,
+    "text": "Click refresh."
+   },
+   {
+    "t": 232.27033281326294,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1397.7067501544952,
+  "final_commit_ms": 232.27033281326294,
+  "endpoint_ms": 220,
+  "pause_ms": 250,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1486.7080001831055,
+    "text": "Click refresh."
+   },
+   {
+    "t": 215.6354169845581,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1486.7080001831055,
+  "final_commit_ms": 215.6354169845581,
+  "endpoint_ms": 220,
+  "pause_ms": 350,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1482.7236251831055,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 216.65199995040894,
+    "text": "Cl, refresh. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1482.7236251831055,
+  "final_commit_ms": 216.65199995040894,
+  "endpoint_ms": 220,
+  "pause_ms": 350,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1632.8553750514984,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 227.12370800971985,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1632.8553750514984,
+  "final_commit_ms": 227.12370800971985,
+  "endpoint_ms": 220,
+  "pause_ms": 500,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1621.388750076294,
+    "text": "Click refresh."
+   },
+   {
+    "t": 235.70529198646545,
+    "text": "Click refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1621.388750076294,
+  "final_commit_ms": 235.70529198646545,
+  "endpoint_ms": 220,
+  "pause_ms": 500,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1737.5917081832886,
+    "text": "Click refresh."
+   },
+   {
+    "t": 234.4727499485016,
+    "text": "Click refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1737.5917081832886,
+  "final_commit_ms": 234.4727499485016,
+  "endpoint_ms": 220,
+  "pause_ms": 700,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1754.2605831623077,
+    "text": "Click refresh."
+   },
+   {
+    "t": 236.63670802116394,
+    "text": "Click refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1754.2605831623077,
+  "final_commit_ms": 236.63670802116394,
+  "endpoint_ms": 220,
+  "pause_ms": 700,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 283.05399990081787,
+    "text": "Cl.. archive button"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 283.05399990081787,
+  "final_commit_ms": 283.05399990081787,
+  "endpoint_ms": 300,
+  "pause_ms": null,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 283.0317919254303,
+    "text": "Click the archive button"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 283.0317919254303,
+  "final_commit_ms": 283.0317919254303,
+  "endpoint_ms": 300,
+  "pause_ms": null,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 303.04929184913635,
+    "text": "Cl, refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 303.04929184913635,
+  "final_commit_ms": 303.04929184913635,
+  "endpoint_ms": 300,
+  "pause_ms": 150,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 303.0491669178009,
+    "text": "Cl, refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 303.0491669178009,
+  "final_commit_ms": 303.0491669178009,
+  "endpoint_ms": 300,
+  "pause_ms": 150,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 293.0448749065399,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 293.0448749065399,
+  "final_commit_ms": 293.0448749065399,
+  "endpoint_ms": 300,
+  "pause_ms": 250,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 293.0418748855591,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 293.0418748855591,
+  "final_commit_ms": 293.0418748855591,
+  "endpoint_ms": 300,
+  "pause_ms": 250,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1416.957750082016,
+    "text": "Click refresh."
+   },
+   {
+    "t": 283.0459578037262,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1416.957750082016,
+  "final_commit_ms": 283.0459578037262,
+  "endpoint_ms": 300,
+  "pause_ms": 350,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1416.9461250305176,
+    "text": "Click refresh."
+   },
+   {
+    "t": 283.04491686820984,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1416.9461250305176,
+  "final_commit_ms": 283.04491686820984,
+  "endpoint_ms": 300,
+  "pause_ms": 350,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1566.946583032608,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 293.02937483787537,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1566.946583032608,
+  "final_commit_ms": 293.02937483787537,
+  "endpoint_ms": 300,
+  "pause_ms": 500,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1566.9474999904633,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 293.04237484931946,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1566.9474999904633,
+  "final_commit_ms": 293.04237484931946,
+  "endpoint_ms": 300,
+  "pause_ms": 500,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1686.9501249790192,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 293.0540828704834,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1686.9501249790192,
+  "final_commit_ms": 293.0540828704834,
+  "endpoint_ms": 300,
+  "pause_ms": 700,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1686.9566249847412,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 293.04549980163574,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1686.9566249847412,
+  "final_commit_ms": 293.04549980163574,
+  "endpoint_ms": 300,
+  "pause_ms": 700,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 433.089457988739,
+    "text": "Cl.. archive button"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 433.089457988739,
+  "final_commit_ms": 433.089457988739,
+  "endpoint_ms": 450,
+  "pause_ms": null,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 433.11004185676575,
+    "text": "Click the archive button"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 433.11004185676575,
+  "final_commit_ms": 433.11004185676575,
+  "endpoint_ms": 450,
+  "pause_ms": null,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 453.07570791244507,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 453.07570791244507,
+  "final_commit_ms": 453.07570791244507,
+  "endpoint_ms": 450,
+  "pause_ms": 150,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 453.07529187202454,
+    "text": "Cl, refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 453.07529187202454,
+  "final_commit_ms": 453.07529187202454,
+  "endpoint_ms": 450,
+  "pause_ms": 150,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 442.30245780944824,
+    "text": "Cl, refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 442.30245780944824,
+  "final_commit_ms": 442.30245780944824,
+  "endpoint_ms": 450,
+  "pause_ms": 250,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 442.7149169445038,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 442.7149169445038,
+  "final_commit_ms": 442.7149169445038,
+  "endpoint_ms": 450,
+  "pause_ms": 250,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 433.1113748550415,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 433.1113748550415,
+  "final_commit_ms": 433.1113748550415,
+  "endpoint_ms": 450,
+  "pause_ms": 350,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 432.39854192733765,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 432.39854192733765,
+  "final_commit_ms": 432.39854192733765,
+  "endpoint_ms": 450,
+  "pause_ms": 350,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1416.8922080993652,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 443.08383297920227,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1416.8922080993652,
+  "final_commit_ms": 443.08383297920227,
+  "endpoint_ms": 450,
+  "pause_ms": 500,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1416.8768751621246,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 443.0862498283386,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1416.8768751621246,
+  "final_commit_ms": 443.0862498283386,
+  "endpoint_ms": 450,
+  "pause_ms": 500,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1536.915875196457,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 443.0912079811096,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1536.915875196457,
+  "final_commit_ms": 443.0912079811096,
+  "endpoint_ms": 450,
+  "pause_ms": 700,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1536.9213750362396,
+    "text": "Cl, refresh."
+   },
+   {
+    "t": 442.3049168586731,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1536.9213750362396,
+  "final_commit_ms": 442.3049168586731,
+  "endpoint_ms": 450,
+  "pause_ms": 700,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 583.0952498912811,
+    "text": "Cl.. archive button"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 583.0952498912811,
+  "final_commit_ms": 583.0952498912811,
+  "endpoint_ms": 600,
+  "pause_ms": null,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 583.0892918109894,
+    "text": "Click the archive button"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 583.0892918109894,
+  "final_commit_ms": 583.0892918109894,
+  "endpoint_ms": 600,
+  "pause_ms": null,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 603.0936670303345,
+    "text": "Cl ref.. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 603.0936670303345,
+  "final_commit_ms": 603.0936670303345,
+  "endpoint_ms": 600,
+  "pause_ms": 150,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 603.0667078495026,
+    "text": "Cl ref.. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 603.0667078495026,
+  "final_commit_ms": 603.0667078495026,
+  "endpoint_ms": 600,
+  "pause_ms": 150,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 593.1011669635773,
+    "text": "Cl ref.. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 593.1011669635773,
+  "final_commit_ms": 593.1011669635773,
+  "endpoint_ms": 600,
+  "pause_ms": 250,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 592.2915418148041,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 592.2915418148041,
+  "final_commit_ms": 592.2915418148041,
+  "endpoint_ms": 600,
+  "pause_ms": 250,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 583.0858750343323,
+    "text": "Click refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 583.0858750343323,
+  "final_commit_ms": 583.0858750343323,
+  "endpoint_ms": 600,
+  "pause_ms": 350,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 582.7602498531342,
+    "text": "Cl, refresh. Actually click archive"
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 582.7602498531342,
+  "final_commit_ms": 582.7602498531342,
+  "endpoint_ms": 600,
+  "pause_ms": 350,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": 592.8037919998169,
+    "text": "Cl, refresh. Actually click archive."
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 592.8037919998169,
+  "final_commit_ms": 592.8037919998169,
+  "endpoint_ms": 600,
+  "pause_ms": 500,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": 592.8709168434143,
+    "text": "Click refresh. Actually click archive."
+   }
+  ],
+  "premature": false,
+  "recovered": false,
+  "reopen_gap_ms": null,
+  "commit_ms": 592.8709168434143,
+  "final_commit_ms": 592.8709168434143,
+  "endpoint_ms": 600,
+  "pause_ms": 500,
+  "rep": 1
+ },
+ {
+  "commits": [
+   {
+    "t": -1386.9397921562195,
+    "text": "Click refresh."
+   },
+   {
+    "t": 592.9097080230713,
+    "text": "Click refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1386.9397921562195,
+  "final_commit_ms": 592.9097080230713,
+  "endpoint_ms": 600,
+  "pause_ms": 700,
+  "rep": 0
+ },
+ {
+  "commits": [
+   {
+    "t": -1387.18954205513,
+    "text": "Click refresh."
+   },
+   {
+    "t": 593.1218748092651,
+    "text": "Click refresh. Actually click archive."
+   }
+  ],
+  "premature": true,
+  "recovered": true,
+  "reopen_gap_ms": null,
+  "commit_ms": -1387.18954205513,
+  "final_commit_ms": 593.1218748092651,
+  "endpoint_ms": 600,
+  "pause_ms": 700,
+  "rep": 1
+ }
+]

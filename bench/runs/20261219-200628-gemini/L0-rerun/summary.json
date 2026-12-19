@@ -1,0 +1,87 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "kind": "gemini",
+ "reps": 3,
+ "rungs": {
+  "L0": "Traditional: final transcript \u2192 screenshot \u2192 model \u2192 1 action \u2192 repeat"
+ },
+ "tasks": {
+  "click": "click the save button",
+  "semantic": "archive this email",
+  "checkbox": "turn on notify me",
+  "compose": "enter hello world in the message box and send it",
+  "correction": "click refresh, actually click archive",
+  "moving": "click the export button",
+  "modal": "click reply"
+ },
+ "started": "2026-12-19 20:36:11",
+ "idle": {},
+ "summary": {
+  "L0": {
+   "n": 21,
+   "success_rate": 0.7619047619047619,
+   "p50_first_ms": 3701.0967922210693,
+   "p95_first_ms": 8002.082156777382,
+   "mean_first_ms": 4498.202313005924,
+   "p50_complete_ms": 4216.581042289734,
+   "p50_commit_ms": 985.6832089424133,
+   "p50_ttft_ms": 1842.4241662025452,
+   "wrong_clicks": 0,
+   "stale_prevented": 0,
+   "llm_calls_per_task": 1.8571428571428572,
+   "cancelled_calls": 17,
+   "cost_per_task": 0.0,
+   "sub_1s_rate": 0.0,
+   "per_task": {
+    "checkbox": {
+     "success": 2,
+     "n": 3,
+     "p50_first_ms": 4099.728083610535
+    },
+    "click": {
+     "success": 2,
+     "n": 3,
+     "p50_first_ms": 3701.0967922210693
+    },
+    "compose": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 7571.960958957672
+    },
+    "correction": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 4725.409167289734
+    },
+    "modal": {
+     "success": 1,
+     "n": 3,
+     "p50_first_ms": 2954.369791984558
+    },
+    "moving": {
+     "success": 2,
+     "n": 3,
+     "p50_first_ms": 3875.9969584941864
+    },
+    "semantic": {
+     "success": 3,
+     "n": 3,
+     "p50_first_ms": 3294.7253341674805
+    }
+   }
+  }
+ },
+ "arena_restarts": 0,
+ "quota": {
+  "rpm": 15.0,
+  "tpm": 250000.0,
+  "rpd": 1000.0,
+  "last_min": 11,
+  "today": 399,
+  "skipped": 0,
+  "rate_limited": 0,
+  "waits": 4,
+  "wait_ms_total": 28
+ },
+ "throttle_ms_in_trials": 27.77941757813096
+}

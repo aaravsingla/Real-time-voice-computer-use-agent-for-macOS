@@ -1,0 +1,1063 @@
+{"t": 2156107164.817, "lane": "infer", "kind": "warm", "ms": 254.8374171257019, "status": 200, "quota": {"rpm": 15.0, "tpm": 250000.0, "rpd": 1000.0, "last_min": 12, "today": 241, "skipped": 0, "rate_limited": 0, "waits": 3, "wait_ms_total": 97}}
+{"t": 2156107176.089, "lane": "observe", "kind": "snapshot", "t0": 2156107164.824916, "dur": 11.264084339141846, "epoch": 1, "n": 27, "ax_ms": 10.113499641418457, "app": "arena", "changed": true}
+{"t": 2156107216.049458, "lane": "observe", "kind": "snapshot", "t0": 2156107201.283166, "dur": 14.766292095184326, "epoch": 1, "changed": false, "ax_ms": 14.061874866485596}
+{"t": 2156107250.768416, "lane": "observe", "kind": "snapshot", "t0": 2156107242.178291, "dur": 8.59012508392334, "epoch": 1, "changed": false, "ax_ms": 7.789416790008545}
+{"t": 2156107285.801791, "lane": "observe", "kind": "snapshot", "t0": 2156107276.372916, "dur": 9.428874969482422, "epoch": 1, "changed": false, "ax_ms": 8.582375049591064}
+{"t": 2156108177.361458, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 3, "snapshots": 3, "ui": 0, "calls": 0}
+{"t": 2156109177.551791, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 0}
+{"t": 2156110178.746166, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 0}
+{"t": 2156111178.963458, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 0}
+{"t": 2156111308.732416, "lane": "observe", "kind": "snapshot", "t0": 2156111297.491708, "dur": 11.240708351135254, "epoch": 1, "changed": false, "ax_ms": 10.455207824707031}
+{"t": 2156111345.524083, "lane": "observe", "kind": "snapshot", "t0": 2156111334.032083, "dur": 11.492000102996826, "epoch": 1, "changed": false, "ax_ms": 10.642916679382324}
+{"t": 2156111382.599625, "lane": "observe", "kind": "snapshot", "t0": 2156111371.284666, "dur": 11.314959049224854, "epoch": 1, "changed": false, "ax_ms": 10.609624862670898}
+{"t": 2156112180.197, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 3, "snapshots": 3, "ui": 0, "calls": 0}
+{"t": 2156113180.60375, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 0}
+{"t": 2156114181.799791, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 0}
+{"t": 2156115183.040333, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 0}
+{"t": 2156115405.134125, "lane": "observe", "kind": "snapshot", "t0": 2156115394.506916, "dur": 10.627209186553955, "epoch": 1, "changed": false, "ax_ms": 9.846833229064941}
+{"t": 2156115439.563208, "lane": "observe", "kind": "snapshot", "t0": 2156115430.432666, "dur": 9.130542278289795, "epoch": 1, "changed": false, "ax_ms": 8.355833530426025}
+{"t": 2156115475.054708, "lane": "observe", "kind": "snapshot", "t0": 2156115465.024833, "dur": 10.029874801635742, "epoch": 1, "changed": false, "ax_ms": 9.306209087371826}
+{"t": 2156116183.753791, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 3, "snapshots": 3, "ui": 0, "calls": 0}
+{"t": 2156117184.686666, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 0}
+{"t": 2156118184.927833, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 0}
+{"t": 2156118194.25275, "lane": "listen", "kind": "audio_play", "speech_start": 2156118193.660916, "speech_end": 2156119213.660916, "source": "file"}
+{"t": 2156118194.440208, "lane": "listen", "kind": "task_new", "task": 127}
+{"t": 2156118194.443708, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156119185.618541, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 0}
+{"t": 2156119269.930208, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 127, "covered": 2156119273.660916}
+{"t": 2156119270.0695, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 127, "covered": 2156119273.660916}
+{"t": 2156119270.127333, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the", "task": 127, "covered": 2156119273.660916}
+{"t": 2156119270.177791, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the save", "task": 127, "covered": 2156119273.660916}
+{"t": 2156119270.344625, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the save button", "task": 127, "covered": 2156119273.660916}
+{"t": 2156119275.46175, "lane": "listen", "kind": "vad_silence", "speech_end": 2156119213.660916}
+{"t": 2156119326.615041, "lane": "observe", "kind": "snapshot", "t0": 2156119316.28375, "dur": 10.33129072189331, "epoch": 2, "n": 27, "ax_ms": 9.39129114151001, "app": "arena", "changed": true}
+{"t": 2156119365.842083, "lane": "observe", "kind": "snapshot", "t0": 2156119351.883791, "dur": 13.958292007446289, "epoch": 2, "changed": false, "ax_ms": 13.472707748413086}
+{"t": 2156119387.919041, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the save button.", "task": 127, "covered": 2156119393.660916}
+{"t": 2156119416.271583, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 1}
+{"t": 2156119416.276666, "lane": "infer", "kind": "start", "task": 127, "version": 5, "spec": true, "epoch": 2, "prep_ms": 0.1041250228881836, "turn": 0}
+{"t": 2156119450.555416, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click the save button.", "task": 127, "covered": 2156119393.660916}
+{"t": 2156119470.087666, "lane": "listen", "kind": "finalize", "t0": 2156119364.781958, "dur": 105.30570793151855, "task": 127}
+{"t": 2156119470.1065, "lane": "listen", "kind": "commit", "task": 127, "text": "Click the save button.", "why": "vad", "speech_end": 2156119213.660916, "held": 0}
+{"t": 2156119470.707333, "lane": "infer", "kind": "fastpath", "task": 127, "via": "reflex", "n": 2}
+{"t": 2156119470.9475, "lane": "infer", "kind": "stream", "t0": 2156119416.863791, "dur": 54.08370923995972, "task": 127, "cancelled": true, "ttft": null}
+{"t": 2156119474.831166, "lane": "execute", "kind": "act", "t0": 2156119470.745875, "dur": 4.085290908813477, "task": 127, "cmd": {"a": "click", "id": "bma", "l": "Save"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 3.500332832336426, "t_emit": 2156119470.710083, "t_exec": 2156119474.635875}
+{"t": 2156119474.897083, "lane": "execute", "kind": "task_done", "task": 127, "status": "done", "via": "reflex", "text": "Click the save button.", "speech_end": 2156119213.660916, "t_commit": 2156119470.104041, "t_first_action": 2156119474.635875, "llm_calls": 1, "llm_cancelled": 1, "cost": 0.0, "ttfts": [], "ok": 1, "stale": 0, "first_action_latency": 260.9749593734741}
+{"t": 2156119478.832333, "lane": "observe", "kind": "snapshot", "t0": 2156119474.93, "dur": 3.9023332595825195, "epoch": 2, "changed": false, "ax_ms": 3.6090831756591797}
+{"t": 2156119530.227166, "lane": "observe", "kind": "snapshot", "t0": 2156119519.004333, "dur": 11.222833156585693, "epoch": 3, "n": 27, "ax_ms": 10.810957908630371, "app": "arena", "changed": true}
+{"t": 2156119562.967166, "lane": "observe", "kind": "snapshot", "t0": 2156119555.685625, "dur": 7.281540870666504, "epoch": 3, "changed": false, "ax_ms": 6.8238749504089355}
+{"t": 2156119599.859458, "lane": "observe", "kind": "snapshot", "t0": 2156119592.742375, "dur": 7.1170830726623535, "epoch": 3, "changed": false, "ax_ms": 6.630958080291748}
+{"t": 2156119634.399958, "lane": "observe", "kind": "snapshot", "t0": 2156119626.944916, "dur": 7.455042362213135, "epoch": 3, "changed": false, "ax_ms": 6.9498748779296875}
+{"t": 2156119667.674666, "lane": "observe", "kind": "snapshot", "t0": 2156119660.452166, "dur": 7.222499847412109, "epoch": 3, "changed": false, "ax_ms": 6.699124813079834}
+{"t": 2156119702.523083, "lane": "observe", "kind": "snapshot", "t0": 2156119694.012125, "dur": 8.510958194732666, "epoch": 3, "changed": false, "ax_ms": 7.64329195022583}
+{"t": 2156119738.631, "lane": "observe", "kind": "snapshot", "t0": 2156119728.300583, "dur": 10.330417156219482, "epoch": 3, "changed": false, "ax_ms": 9.572166919708252}
+{"t": 2156119772.865041, "lane": "observe", "kind": "snapshot", "t0": 2156119763.7955, "dur": 9.069540977478027, "epoch": 3, "changed": false, "ax_ms": 8.31391716003418}
+{"t": 2156119809.673625, "lane": "observe", "kind": "snapshot", "t0": 2156119798.030666, "dur": 11.642959117889404, "epoch": 3, "changed": false, "ax_ms": 10.588416576385498}
+{"t": 2156119851.209333, "lane": "observe", "kind": "snapshot", "t0": 2156119835.036166, "dur": 16.173166751861572, "epoch": 3, "changed": false, "ax_ms": 15.395249843597412}
+{"t": 2156119884.898208, "lane": "observe", "kind": "snapshot", "t0": 2156119877.324708, "dur": 7.573500156402588, "epoch": 3, "changed": false, "ax_ms": 6.847541809082031}
+{"t": 2156119942.97225, "lane": "observe", "kind": "snapshot", "t0": 2156119932.592208, "dur": 10.38004207611084, "epoch": 3, "changed": false, "ax_ms": 9.392709255218506}
+{"t": 2156119981.552291, "lane": "observe", "kind": "snapshot", "t0": 2156119968.253333, "dur": 13.298957824707031, "epoch": 3, "changed": false, "ax_ms": 12.275834083557129}
+{"t": 2156120017.000166, "lane": "observe", "kind": "snapshot", "t0": 2156120006.721458, "dur": 10.27870798110962, "epoch": 3, "changed": false, "ax_ms": 9.244832992553711}
+{"t": 2156120051.026708, "lane": "observe", "kind": "snapshot", "t0": 2156120042.807333, "dur": 8.219375133514404, "epoch": 3, "changed": false, "ax_ms": 7.473999977111816}
+{"t": 2156120088.226416, "lane": "observe", "kind": "snapshot", "t0": 2156120077.134791, "dur": 11.091625213623047, "epoch": 3, "changed": false, "ax_ms": 9.794041633605957}
+{"t": 2156120123.999375, "lane": "observe", "kind": "snapshot", "t0": 2156120114.351708, "dur": 9.647666931152344, "epoch": 3, "changed": false, "ax_ms": 8.758334159851074}
+{"t": 2156120160.12225, "lane": "observe", "kind": "snapshot", "t0": 2156120150.131458, "dur": 9.990792274475098, "epoch": 3, "changed": false, "ax_ms": 9.039166927337646}
+{"t": 2156120185.869916, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 21, "snapshots": 21, "ui": 2, "calls": 1}
+{"t": 2156120198.738875, "lane": "observe", "kind": "snapshot", "t0": 2156120185.596375, "dur": 13.142499923706055, "epoch": 3, "changed": false, "ax_ms": 12.360540866851807}
+{"t": 2156120251.481333, "lane": "observe", "kind": "snapshot", "t0": 2156120242.143041, "dur": 9.338291645050049, "epoch": 3, "changed": false, "ax_ms": 8.754833221435547}
+{"t": 2156120285.460333, "lane": "observe", "kind": "snapshot", "t0": 2156120276.575291, "dur": 8.8850417137146, "epoch": 3, "changed": false, "ax_ms": 8.262750148773193}
+{"t": 2156120319.317333, "lane": "observe", "kind": "snapshot", "t0": 2156120310.60325, "dur": 8.714083194732666, "epoch": 3, "changed": false, "ax_ms": 8.022792339324951}
+{"t": 2156120354.349875, "lane": "observe", "kind": "snapshot", "t0": 2156120344.390666, "dur": 9.959208965301514, "epoch": 3, "changed": false, "ax_ms": 9.143959045410156}
+{"t": 2156120390.256041, "lane": "observe", "kind": "snapshot", "t0": 2156120379.564625, "dur": 10.691416263580322, "epoch": 3, "changed": false, "ax_ms": 9.591540813446045}
+{"t": 2156120425.750708, "lane": "observe", "kind": "snapshot", "t0": 2156120415.638125, "dur": 10.11258316040039, "epoch": 3, "changed": false, "ax_ms": 9.109166622161865}
+{"t": 2156121186.399041, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 6, "snapshots": 7, "ui": 0, "calls": 1}
+{"t": 2156121615.392833, "lane": "listen", "kind": "audio_play", "speech_start": 2156121613.660916, "speech_end": 2156122633.660916, "source": "file"}
+{"t": 2156121615.597166, "lane": "listen", "kind": "task_new", "task": 128}
+{"t": 2156121615.606333, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156122186.760708, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 1}
+{"t": 2156122349.250416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Ar", "task": 128, "covered": 2156122353.660916}
+{"t": 2156122349.425958, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Arch", "task": 128, "covered": 2156122353.660916}
+{"t": 2156122349.606125, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Archive", "task": 128, "covered": 2156122353.660916}
+{"t": 2156122695.458125, "lane": "listen", "kind": "vad_silence", "speech_end": 2156122633.660916}
+{"t": 2156122807.286458, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Archive this", "task": 128, "covered": 2156122813.660916}
+{"t": 2156122807.458333, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Archive this email", "task": 128, "covered": 2156122813.660916}
+{"t": 2156122869.162708, "lane": "listen", "kind": "stt", "stt": "final", "text": "Archive this email", "task": 128, "covered": 2156122813.660916}
+{"t": 2156122884.551, "lane": "listen", "kind": "finalize", "t0": 2156122784.621333, "dur": 99.9296669960022, "task": 128}
+{"t": 2156122884.563791, "lane": "listen", "kind": "commit", "task": 128, "text": "Archive this email", "why": "vad", "speech_end": 2156122633.660916, "held": 0}
+{"t": 2156122884.853833, "lane": "infer", "kind": "fastpath_miss", "task": 128, "text": "Archive this email", "app": "arena", "n": 27, "age": 2459.8544998168945}
+{"t": 2156122884.981666, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 2}
+{"t": 2156122884.984416, "lane": "infer", "kind": "start", "task": 128, "version": 5, "spec": false, "epoch": 3, "prep_ms": 0.06491708755493164, "turn": 0}
+{"t": 2156123187.884916, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 2}
+{"t": 2156123631.007833, "lane": "infer", "kind": "first_cmd", "task": 128, "ttft": 689.5798749923706}
+{"t": 2156123631.015458, "lane": "infer", "kind": "cmd", "task": 128, "cmd": {"a": "click", "id": "kay", "l": "Archive"}, "version": 5}
+{"t": 2156123631.038041, "lane": "infer", "kind": "cmd", "task": 128, "cmd": {"a": "done"}, "version": 5}
+{"t": 2156123631.615958, "lane": "infer", "kind": "stream", "t0": 2156122885.417666, "dur": 746.1982922554016, "task": 128, "ttft": 689.5798749923706, "usage": {"input_tokens": 1526, "cache_read_input_tokens": 0, "output_tokens": 19}, "n_cmds": 2, "cost": 0.0, "spec": false}
+{"t": 2156123633.064541, "lane": "execute", "kind": "act", "t0": 2156123631.171708, "dur": 1.8928327560424805, "task": 128, "cmd": {"a": "click", "id": "kay", "l": "Archive"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 1.3386659622192383, "t_emit": 2156123630.989916, "t_exec": 2156123632.8335}
+{"t": 2156123633.134958, "lane": "execute", "kind": "task_done", "task": 128, "status": "done", "via": "model", "text": "Archive this email", "speech_end": 2156122633.660916, "t_commit": 2156122884.561583, "t_first_action": 2156123632.8335, "llm_calls": 1, "llm_cancelled": 0, "cost": 0.0, "ttfts": [689.5798749923706], "ok": 1, "stale": 0, "first_action_latency": 999.1725840568542}
+{"t": 2156123646.901083, "lane": "observe", "kind": "snapshot", "t0": 2156123634.00025, "dur": 12.900833129882812, "epoch": 4, "n": 27, "ax_ms": 12.200624942779541, "app": "arena", "changed": true}
+{"t": 2156123682.971125, "lane": "observe", "kind": "snapshot", "t0": 2156123673.075166, "dur": 9.89595890045166, "epoch": 4, "changed": false, "ax_ms": 8.92091703414917}
+{"t": 2156124188.097916, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 2, "ui": 1, "calls": 2}
+{"t": 2156124415.8935, "lane": "observe", "kind": "snapshot", "t0": 2156124403.149916, "dur": 12.743583679199219, "epoch": 4, "changed": false, "ax_ms": 11.826625347137451}
+{"t": 2156124450.05425, "lane": "observe", "kind": "snapshot", "t0": 2156124441.56275, "dur": 8.491499900817871, "epoch": 4, "changed": false, "ax_ms": 7.7441253662109375}
+{"t": 2156124483.786375, "lane": "observe", "kind": "snapshot", "t0": 2156124475.853541, "dur": 7.932834148406982, "epoch": 4, "changed": false, "ax_ms": 7.273582935333252}
+{"t": 2156124517.16775, "lane": "observe", "kind": "snapshot", "t0": 2156124508.902916, "dur": 8.264833927154541, "epoch": 4, "changed": false, "ax_ms": 7.634792327880859}
+{"t": 2156124551.197791, "lane": "observe", "kind": "snapshot", "t0": 2156124542.693166, "dur": 8.50462532043457, "epoch": 4, "changed": false, "ax_ms": 7.988749980926514}
+{"t": 2156125189.287375, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 5, "snapshots": 5, "ui": 0, "calls": 2}
+{"t": 2156125749.154583, "lane": "observe", "kind": "snapshot", "t0": 2156125736.047958, "dur": 13.106625080108643, "epoch": 4, "changed": false, "ax_ms": 12.460750102996826}
+{"t": 2156126190.25675, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 1, "snapshots": 1, "ui": 0, "calls": 2}
+{"t": 2156127191.434083, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 2}
+{"t": 2156128192.638958, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 2}
+{"t": 2156129193.811166, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 2}
+{"t": 2156129354.631375, "lane": "listen", "kind": "audio_play", "speech_start": 2156129353.660916, "speech_end": 2156130533.660916, "source": "file"}
+{"t": 2156129354.783416, "lane": "listen", "kind": "task_new", "task": 129}
+{"t": 2156129354.790083, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156129772.979666, "lane": "observe", "kind": "snapshot", "t0": 2156129763.473291, "dur": 9.506375312805176, "epoch": 5, "n": 27, "ax_ms": 8.71608304977417, "app": "arena", "changed": true}
+{"t": 2156129808.249791, "lane": "observe", "kind": "snapshot", "t0": 2156129798.124916, "dur": 10.12487506866455, "epoch": 5, "changed": false, "ax_ms": 9.424665927886963}
+{"t": 2156129844.724333, "lane": "observe", "kind": "snapshot", "t0": 2156129833.506625, "dur": 11.217707633972168, "epoch": 5, "changed": false, "ax_ms": 10.327958106994629}
+{"t": 2156129881.169416, "lane": "observe", "kind": "snapshot", "t0": 2156129870.228, "dur": 10.941415786743164, "epoch": 5, "changed": false, "ax_ms": 10.265207767486572}
+{"t": 2156130195.0165, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 4, "snapshots": 4, "ui": 1, "calls": 2}
+{"t": 2156130569.432166, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn", "task": 129, "covered": 2156130573.660916}
+{"t": 2156130569.600916, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on", "task": 129, "covered": 2156130573.660916}
+{"t": 2156130569.672666, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Not", "task": 129, "covered": 2156130573.660916}
+{"t": 2156130569.796375, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Notify", "task": 129, "covered": 2156130573.660916}
+{"t": 2156130574.166583, "lane": "listen", "kind": "vad_silence", "speech_end": 2156130513.660916}
+{"t": 2156130624.256291, "lane": "observe", "kind": "snapshot", "t0": 2156130615.562333, "dur": 8.693957805633545, "epoch": 5, "changed": false, "ax_ms": 7.836207866668701}
+{"t": 2156130687.387375, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Notify me", "task": 129, "covered": 2156130693.660916}
+{"t": 2156130687.53975, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Notify me.", "task": 129, "covered": 2156130693.660916}
+{"t": 2156130742.898666, "lane": "listen", "kind": "stt", "stt": "final", "text": "Turn on Notify me.", "task": 129, "covered": 2156130693.660916}
+{"t": 2156130758.4315, "lane": "listen", "kind": "finalize", "t0": 2156130664.571666, "dur": 93.85983419418335, "task": 129}
+{"t": 2156130758.458791, "lane": "listen", "kind": "commit", "task": 129, "text": "Turn on Notify me.", "why": "vad", "speech_end": 2156130513.660916, "held": 0}
+{"t": 2156130758.703458, "lane": "infer", "kind": "fastpath", "task": 129, "via": "reflex", "n": 2}
+{"t": 2156130759.866666, "lane": "execute", "kind": "act", "t0": 2156130758.789666, "dur": 1.0769996643066406, "task": 129, "cmd": {"a": "click", "id": "a2b", "l": "Notify me"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 0.5944161415100098, "t_emit": 2156130758.708208, "t_exec": 2156130759.747666}
+{"t": 2156130759.967625, "lane": "execute", "kind": "task_done", "task": 129, "status": "done", "via": "reflex", "text": "Turn on Notify me.", "speech_end": 2156130513.660916, "t_commit": 2156130758.453958, "t_first_action": 2156130759.747666, "llm_calls": 0, "llm_cancelled": 0, "cost": 0.0, "ttfts": [], "ok": 1, "stale": 0, "first_action_latency": 246.08675003051758}
+{"t": 2156130764.651208, "lane": "observe", "kind": "snapshot", "t0": 2156130760.0235, "dur": 4.6277079582214355, "epoch": 5, "changed": false, "ax_ms": 4.337459087371826}
+{"t": 2156130832.590666, "lane": "observe", "kind": "snapshot", "t0": 2156130819.586958, "dur": 13.003707885742188, "epoch": 6, "n": 27, "ax_ms": 12.555791854858398, "app": "arena", "changed": true}
+{"t": 2156130865.468791, "lane": "observe", "kind": "snapshot", "t0": 2156130858.315291, "dur": 7.153500080108643, "epoch": 6, "changed": false, "ax_ms": 6.602667331695557}
+{"t": 2156130967.0155, "lane": "observe", "kind": "snapshot", "t0": 2156130958.329166, "dur": 8.686334133148193, "epoch": 6, "changed": false, "ax_ms": 7.874834060668945}
+{"t": 2156131000.036666, "lane": "observe", "kind": "snapshot", "t0": 2156130992.076291, "dur": 7.96037483215332, "epoch": 6, "changed": false, "ax_ms": 7.301333904266357}
+{"t": 2156131034.393166, "lane": "observe", "kind": "snapshot", "t0": 2156131025.89575, "dur": 8.497416019439697, "epoch": 6, "changed": false, "ax_ms": 8.038749694824219}
+{"t": 2156131068.05725, "lane": "observe", "kind": "snapshot", "t0": 2156131059.738833, "dur": 8.318417072296143, "epoch": 6, "changed": false, "ax_ms": 7.802917003631592}
+{"t": 2156131102.435708, "lane": "observe", "kind": "snapshot", "t0": 2156131093.754458, "dur": 8.681250095367432, "epoch": 6, "changed": false, "ax_ms": 8.051958084106445}
+{"t": 2156131137.607125, "lane": "observe", "kind": "snapshot", "t0": 2156131127.494375, "dur": 10.112749576568604, "epoch": 6, "changed": false, "ax_ms": 9.45504093170166}
+{"t": 2156131173.390166, "lane": "observe", "kind": "snapshot", "t0": 2156131162.809333, "dur": 10.580832958221436, "epoch": 6, "changed": false, "ax_ms": 9.670875072479248}
+{"t": 2156131195.891333, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 10, "snapshots": 11, "ui": 1, "calls": 2}
+{"t": 2156131274.657083, "lane": "observe", "kind": "snapshot", "t0": 2156131263.728666, "dur": 10.928417205810547, "epoch": 6, "changed": false, "ax_ms": 9.999082565307617}
+{"t": 2156131309.376625, "lane": "observe", "kind": "snapshot", "t0": 2156131299.98825, "dur": 9.388375282287598, "epoch": 6, "changed": false, "ax_ms": 8.627458095550537}
+{"t": 2156131348.658708, "lane": "observe", "kind": "snapshot", "t0": 2156131334.845583, "dur": 13.813125133514404, "epoch": 6, "changed": false, "ax_ms": 13.109749794006348}
+{"t": 2156131383.802875, "lane": "observe", "kind": "snapshot", "t0": 2156131374.830541, "dur": 8.972333908081055, "epoch": 6, "changed": false, "ax_ms": 7.894499778747559}
+{"t": 2156131421.222583, "lane": "observe", "kind": "snapshot", "t0": 2156131409.938916, "dur": 11.283666610717773, "epoch": 6, "changed": false, "ax_ms": 9.892374992370605}
+{"t": 2156131458.906375, "lane": "observe", "kind": "snapshot", "t0": 2156131447.350083, "dur": 11.556292057037354, "epoch": 6, "changed": false, "ax_ms": 10.631332874298096}
+{"t": 2156131499.781125, "lane": "observe", "kind": "snapshot", "t0": 2156131484.412416, "dur": 15.368709087371826, "epoch": 6, "changed": false, "ax_ms": 14.360167026519775}
+{"t": 2156131581.423583, "lane": "observe", "kind": "snapshot", "t0": 2156131568.795208, "dur": 12.628375053405762, "epoch": 6, "changed": false, "ax_ms": 11.868457794189453}
+{"t": 2156131616.411666, "lane": "observe", "kind": "snapshot", "t0": 2156131607.209208, "dur": 9.202457904815674, "epoch": 6, "changed": false, "ax_ms": 8.46370792388916}
+{"t": 2156131661.512916, "lane": "observe", "kind": "snapshot", "t0": 2156131641.544916, "dur": 19.967999935150146, "epoch": 7, "n": 27, "ax_ms": 19.14441680908203, "app": "arena", "changed": true}
+{"t": 2156131699.118375, "lane": "observe", "kind": "snapshot", "t0": 2156131687.595791, "dur": 11.522583961486816, "epoch": 7, "changed": false, "ax_ms": 10.659790992736816}
+{"t": 2156131732.818208, "lane": "observe", "kind": "snapshot", "t0": 2156131725.239958, "dur": 7.578250408172607, "epoch": 7, "changed": false, "ax_ms": 6.715875148773193}
+{"t": 2156132196.826416, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 12, "snapshots": 12, "ui": 1, "calls": 2}
+{"t": 2156132555.320625, "lane": "listen", "kind": "audio_play", "speech_start": 2156132553.660916, "speech_end": 2156134853.660916, "source": "file"}
+{"t": 2156132555.456, "lane": "listen", "kind": "task_new", "task": 130}
+{"t": 2156132555.460833, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156133197.96775, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 2}
+{"t": 2156133649.721541, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "En", "task": 130, "covered": 2156133653.660916}
+{"t": 2156133649.978708, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter", "task": 130, "covered": 2156133653.660916}
+{"t": 2156133650.076041, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello", "task": 130, "covered": 2156133653.660916}
+{"t": 2156133650.61425, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World", "task": 130, "covered": 2156133653.660916}
+{"t": 2156133796.332791, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 3}
+{"t": 2156133796.341041, "lane": "infer", "kind": "start", "task": 130, "version": 4, "spec": true, "epoch": 7, "prep_ms": 0.18620824813842773, "turn": 0}
+{"t": 2156134198.255416, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 3}
+{"t": 2156134368.530458, "lane": "infer", "kind": "first_cmd", "task": 130, "ttft": 491.80737495422363}
+{"t": 2156134368.533958, "lane": "infer", "kind": "cmd", "task": 130, "cmd": {"a": "type", "id": "u5w", "l": "Message body", "text": "Hello World", "enter": false}, "version": 4}
+{"t": 2156134368.538416, "lane": "infer", "kind": "held", "task": 130, "cmd": {"a": "type", "id": "u5w", "l": "Message body", "text": "Hello World", "enter": false}}
+{"t": 2156134432.156458, "lane": "infer", "kind": "cmd", "task": 130, "cmd": {"a": "done"}, "version": 4}
+{"t": 2156134432.166583, "lane": "infer", "kind": "held", "task": 130, "cmd": {"a": "done"}}
+{"t": 2156134440.700583, "lane": "infer", "kind": "stream", "t0": 2156133797.089875, "dur": 643.6107077598572, "task": 130, "ttft": 491.80737495422363, "usage": {"input_tokens": 1525, "cache_read_input_tokens": 0, "output_tokens": 31}, "n_cmds": 2, "cost": 0.0, "spec": true}
+{"t": 2156134610.0, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in", "task": 130, "covered": 2156134613.660916}
+{"t": 2156134610.271791, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the", "task": 130, "covered": 2156134613.660916}
+{"t": 2156134610.363916, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message", "task": 130, "covered": 2156134613.660916}
+{"t": 2156134610.693541, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box", "task": 130, "covered": 2156134613.660916}
+{"t": 2156134684.1945, "lane": "observe", "kind": "snapshot", "t0": 2156134669.949125, "dur": 14.245375156402588, "epoch": 7, "changed": false, "ax_ms": 13.314666271209717}
+{"t": 2156134755.783458, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 4}
+{"t": 2156134755.790875, "lane": "infer", "kind": "start", "task": 130, "version": 8, "spec": true, "epoch": 7, "prep_ms": 0.17854070663452148, "turn": 0}
+{"t": 2156134894.443708, "lane": "listen", "kind": "vad_silence", "speech_end": 2156134833.660916}
+{"t": 2156135010.509666, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box and", "task": 130, "covered": 2156135013.660916}
+{"t": 2156135010.773041, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 1}
+{"t": 2156135011.214333, "lane": "infer", "kind": "stream", "t0": 2156134756.59875, "dur": 254.61558294296265, "task": 130, "cancelled": true, "ttft": null}
+{"t": 2156135011.316, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box and send", "task": 130, "covered": 2156135013.660916}
+{"t": 2156135011.544416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box and send it", "task": 130, "covered": 2156135013.660916}
+{"t": 2156135056.908458, "lane": "observe", "kind": "snapshot", "t0": 2156135047.2495, "dur": 9.658958435058594, "epoch": 7, "changed": false, "ax_ms": 9.117875099182129}
+{"t": 2156135100.352291, "lane": "listen", "kind": "stt", "stt": "final", "text": "in... Enter Hello World in the message box and send it.", "task": 130, "covered": 2156135013.660916}
+{"t": 2156135115.6835, "lane": "listen", "kind": "finalize", "t0": 2156134984.3605, "dur": 131.32299995422363, "task": 130}
+{"t": 2156135115.695958, "lane": "listen", "kind": "commit", "task": 130, "text": "in... Enter Hello World in the message box and send it.", "why": "vad", "speech_end": 2156134833.660916, "held": 2}
+{"t": 2156135115.787625, "lane": "infer", "kind": "fastpath_miss", "task": 130, "text": "in... Enter Hello World in the message box and send it.", "app": "arena", "n": 27, "age": 59.28429174423218}
+{"t": 2156135115.903416, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 5}
+{"t": 2156135115.905708, "lane": "infer", "kind": "start", "task": 130, "version": 12, "spec": false, "epoch": 7, "prep_ms": 0.06699991226196289, "turn": 0}
+{"t": 2156135153.677458, "lane": "observe", "kind": "snapshot", "t0": 2156135147.829375, "dur": 5.848083019256592, "epoch": 7, "changed": false, "ax_ms": 5.499583721160889}
+{"t": 2156135199.066166, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 3, "snapshots": 3, "ui": 0, "calls": 5}
+{"t": 2156135810.705625, "lane": "infer", "kind": "first_cmd", "task": 130, "ttft": 566.3904576301575}
+{"t": 2156135810.712708, "lane": "infer", "kind": "cmd", "task": 130, "cmd": {"a": "type", "id": "u5w", "l": "Message body", "text": "Hello World", "enter": false}, "version": 12}
+{"t": 2156135810.731875, "lane": "infer", "kind": "cmd", "task": 130, "cmd": {"a": "click", "id": "kax", "l": "Send"}, "version": 12}
+{"t": 2156135870.051875, "lane": "infer", "kind": "cmd", "task": 130, "cmd": {"a": "done"}, "version": 12}
+{"t": 2156135874.80225, "lane": "infer", "kind": "stream", "t0": 2156135116.398083, "dur": 758.4041666984558, "task": 130, "ttft": 566.3904576301575, "usage": {"input_tokens": 1532, "cache_read_input_tokens": 0, "output_tokens": 46}, "n_cmds": 3, "cost": 0.0, "spec": false}
+{"t": 2156135975.909666, "lane": "execute", "kind": "act", "t0": 2156135810.872458, "dur": 165.03720808029175, "task": 130, "cmd": {"a": "type", "id": "u5w", "l": "Message body", "text": "Hello World", "enter": false}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 1.5386667251586914, "t_emit": 2156135810.685458, "t_exec": 2156135975.684666}
+{"t": 2156135982.855708, "lane": "execute", "kind": "act", "t0": 2156135975.927208, "dur": 6.928500175476074, "task": 130, "cmd": {"a": "click", "id": "kax", "l": "Send"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 6.6755828857421875, "t_emit": 2156135810.729, "t_exec": 2156135982.721833}
+{"t": 2156135982.887166, "lane": "execute", "kind": "task_done", "task": 130, "status": "done", "via": "model", "text": "in... Enter Hello World in the message box and send it.", "speech_end": 2156134833.660916, "t_commit": 2156135115.693291, "t_first_action": 2156135975.684666, "llm_calls": 3, "llm_cancelled": 1, "cost": 0.0, "ttfts": [491.80737495422363, 566.3904576301575], "ok": 2, "stale": 0, "first_action_latency": 1142.0237503051758}
+{"t": 2156135994.318708, "lane": "observe", "kind": "snapshot", "t0": 2156135975.980916, "dur": 18.337791919708252, "epoch": 8, "n": 27, "ax_ms": 17.809792041778564, "app": "arena", "changed": true}
+{"t": 2156136027.802833, "lane": "observe", "kind": "snapshot", "t0": 2156136019.923208, "dur": 7.879624843597412, "epoch": 8, "changed": false, "ax_ms": 7.229207992553711}
+{"t": 2156136182.468041, "lane": "observe", "kind": "snapshot", "t0": 2156136168.511833, "dur": 13.956207752227783, "epoch": 8, "changed": false, "ax_ms": 13.092625141143799}
+{"t": 2156136200.165958, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 2, "snapshots": 3, "ui": 1, "calls": 5}
+{"t": 2156136217.631666, "lane": "observe", "kind": "snapshot", "t0": 2156136208.176833, "dur": 9.454833030700684, "epoch": 8, "changed": false, "ax_ms": 8.490292072296143}
+{"t": 2156136251.837458, "lane": "observe", "kind": "snapshot", "t0": 2156136243.561708, "dur": 8.275750160217285, "epoch": 8, "changed": false, "ax_ms": 7.6492919921875}
+{"t": 2156136287.038125, "lane": "observe", "kind": "snapshot", "t0": 2156136277.889291, "dur": 9.148834228515625, "epoch": 8, "changed": false, "ax_ms": 8.338582992553711}
+{"t": 2156136322.4545, "lane": "observe", "kind": "snapshot", "t0": 2156136313.16825, "dur": 9.286250114440918, "epoch": 8, "changed": false, "ax_ms": 8.482540607452393}
+{"t": 2156136358.031, "lane": "observe", "kind": "snapshot", "t0": 2156136348.287125, "dur": 9.74387502670288, "epoch": 8, "changed": false, "ax_ms": 8.915082931518555}
+{"t": 2156136393.671083, "lane": "observe", "kind": "snapshot", "t0": 2156136383.665375, "dur": 10.005707740783691, "epoch": 8, "changed": false, "ax_ms": 9.265833377838135}
+{"t": 2156136451.572666, "lane": "observe", "kind": "snapshot", "t0": 2156136443.843291, "dur": 7.72937536239624, "epoch": 8, "changed": false, "ax_ms": 7.073124885559082}
+{"t": 2156136488.759666, "lane": "observe", "kind": "snapshot", "t0": 2156136478.217958, "dur": 10.541707992553711, "epoch": 8, "changed": false, "ax_ms": 9.460791110992432}
+{"t": 2156136525.486833, "lane": "observe", "kind": "snapshot", "t0": 2156136514.097458, "dur": 11.38937520980835, "epoch": 8, "changed": false, "ax_ms": 10.42958402633667}
+{"t": 2156136564.049791, "lane": "observe", "kind": "snapshot", "t0": 2156136550.594875, "dur": 13.454916000366211, "epoch": 8, "changed": false, "ax_ms": 12.711541652679443}
+{"t": 2156136597.641708, "lane": "observe", "kind": "snapshot", "t0": 2156136590.154666, "dur": 7.48704195022583, "epoch": 8, "changed": false, "ax_ms": 6.757750034332275}
+{"t": 2156136633.085875, "lane": "observe", "kind": "snapshot", "t0": 2156136623.51075, "dur": 9.575125217437744, "epoch": 8, "changed": false, "ax_ms": 8.839250087738037}
+{"t": 2156136667.457, "lane": "observe", "kind": "snapshot", "t0": 2156136659.200708, "dur": 8.25629186630249, "epoch": 8, "changed": false, "ax_ms": 7.533124923706055}
+{"t": 2156136702.806541, "lane": "observe", "kind": "snapshot", "t0": 2156136693.548, "dur": 9.258541107177734, "epoch": 8, "changed": false, "ax_ms": 8.448957920074463}
+{"t": 2156136758.782458, "lane": "observe", "kind": "snapshot", "t0": 2156136748.407041, "dur": 10.37541675567627, "epoch": 8, "changed": false, "ax_ms": 9.474082946777344}
+{"t": 2156136798.688458, "lane": "observe", "kind": "snapshot", "t0": 2156136784.050416, "dur": 14.638041973114014, "epoch": 8, "changed": false, "ax_ms": 13.731125354766846}
+{"t": 2156136834.167291, "lane": "observe", "kind": "snapshot", "t0": 2156136824.252166, "dur": 9.915125370025635, "epoch": 8, "changed": false, "ax_ms": 8.964499950408936}
+{"t": 2156136871.20575, "lane": "observe", "kind": "snapshot", "t0": 2156136859.753708, "dur": 11.45204210281372, "epoch": 8, "changed": false, "ax_ms": 10.537790775299072}
+{"t": 2156136907.160166, "lane": "observe", "kind": "snapshot", "t0": 2156136897.352708, "dur": 9.80745792388916, "epoch": 8, "changed": false, "ax_ms": 8.787624835968018}
+{"t": 2156136943.262166, "lane": "observe", "kind": "snapshot", "t0": 2156136933.155541, "dur": 10.106625080108643, "epoch": 8, "changed": false, "ax_ms": 9.058499813079834}
+{"t": 2156137201.0375, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 20, "snapshots": 20, "ui": 0, "calls": 5}
+{"t": 2156138202.132125, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 5}
+{"t": 2156138755.063583, "lane": "listen", "kind": "audio_play", "speech_start": 2156138753.660916, "speech_end": 2156141053.660916, "source": "file"}
+{"t": 2156138755.215041, "lane": "listen", "kind": "task_new", "task": 131}
+{"t": 2156138755.22075, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156139195.310791, "lane": "listen", "kind": "vad_silence", "speech_end": 2156139133.660916}
+{"t": 2156139203.1265, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 5}
+{"t": 2156139214.242583, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156139635.435375, "lane": "listen", "kind": "vad_silence", "speech_end": 2156139573.660916}
+{"t": 2156139749.438291, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 131, "covered": 2156139753.660916}
+{"t": 2156139749.575875, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 131, "covered": 2156139753.660916}
+{"t": 2156139749.768125, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click ref", "task": 131, "covered": 2156139753.660916}
+{"t": 2156139749.874208, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refre", "task": 131, "covered": 2156139753.660916}
+{"t": 2156139750.02325, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh", "task": 131, "covered": 2156139753.660916}
+{"t": 2156139758.187541, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh.", "task": 131, "covered": 2156139753.660916}
+{"t": 2156139795.252625, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156139814.081083, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click refresh.", "task": 131, "covered": 2156139753.660916}
+{"t": 2156139829.457, "lane": "listen", "kind": "finalize", "t0": 2156139724.389041, "dur": 105.06795883178711, "task": 131}
+{"t": 2156139894.939916, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 6}
+{"t": 2156139894.94325, "lane": "infer", "kind": "start", "task": 131, "version": 5, "spec": true, "epoch": 8, "prep_ms": 0.0748748779296875, "turn": 0}
+{"t": 2156140203.799958, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 6}
+{"t": 2156140497.828208, "lane": "infer", "kind": "first_cmd", "task": 131, "ttft": 539.0093746185303}
+{"t": 2156140497.834875, "lane": "infer", "kind": "cmd", "task": 131, "cmd": {"a": "click", "id": "h4b", "l": "Refresh"}, "version": 5}
+{"t": 2156140497.842833, "lane": "infer", "kind": "held", "task": 131, "cmd": {"a": "click", "id": "h4b", "l": "Refresh"}}
+{"t": 2156140553.680875, "lane": "observe", "kind": "snapshot", "t0": 2156140543.820583, "dur": 9.860291957855225, "epoch": 9, "n": 27, "ax_ms": 9.307957649230957, "app": "arena", "changed": true}
+{"t": 2156140556.964083, "lane": "infer", "kind": "cmd", "task": 131, "cmd": {"a": "done"}, "version": 5}
+{"t": 2156140556.9715, "lane": "infer", "kind": "held", "task": 131, "cmd": {"a": "done"}}
+{"t": 2156140562.039041, "lane": "infer", "kind": "stream", "t0": 2156139895.39375, "dur": 666.645290851593, "task": 131, "ttft": 539.0093746185303, "usage": {"input_tokens": 1535, "cache_read_input_tokens": 0, "output_tokens": 21}, "n_cmds": 2, "cost": 0.0, "spec": true}
+{"t": 2156140588.078375, "lane": "observe", "kind": "snapshot", "t0": 2156140578.783791, "dur": 9.294583797454834, "epoch": 9, "changed": false, "ax_ms": 8.680333137512207}
+{"t": 2156140816.654458, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually", "task": 131, "covered": 2156140833.660916}
+{"t": 2156140816.991416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually,", "task": 131, "covered": 2156140833.660916}
+{"t": 2156140963.319666, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 7}
+{"t": 2156140963.329625, "lane": "infer", "kind": "start", "task": 131, "version": 6, "spec": true, "epoch": 9, "prep_ms": 0.20279169082641602, "turn": 0}
+{"t": 2156141115.58475, "lane": "listen", "kind": "vad_silence", "speech_end": 2156141053.660916}
+{"t": 2156141204.528625, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 2, "snapshots": 2, "ui": 1, "calls": 7}
+{"t": 2156141228.835416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, cl", "task": 131, "covered": 2156141233.660916}
+{"t": 2156141228.970708, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, click", "task": 131, "covered": 2156141233.660916}
+{"t": 2156141229.0295, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 2}
+{"t": 2156141229.060875, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, click Ar", "task": 131, "covered": 2156141233.660916}
+{"t": 2156141229.134125, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, click Arch", "task": 131, "covered": 2156141233.660916}
+{"t": 2156141229.622583, "lane": "infer", "kind": "stream", "t0": 2156140964.261958, "dur": 265.36062479019165, "task": 131, "cancelled": true, "ttft": null}
+{"t": 2156141284.981208, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click refresh. Actually, click archive", "task": 131, "covered": 2156141233.660916}
+{"t": 2156141300.221041, "lane": "listen", "kind": "finalize", "t0": 2156141204.4515, "dur": 95.76954126358032, "task": 131}
+{"t": 2156141300.24325, "lane": "listen", "kind": "commit", "task": 131, "text": "Click refresh. Actually, click archive", "why": "vad", "speech_end": 2156141053.660916, "held": 2}
+{"t": 2156141300.43025, "lane": "infer", "kind": "fastpath_miss", "task": 131, "text": "Click refresh. Actually, click archive", "app": "arena", "n": 27, "age": 712.7627501487732}
+{"t": 2156141300.70625, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 8}
+{"t": 2156141300.712583, "lane": "infer", "kind": "start", "task": 131, "version": 11, "spec": false, "epoch": 9, "prep_ms": 0.15829181671142578, "turn": 0}
+{"t": 2156141829.0715, "lane": "infer", "kind": "first_cmd", "task": 131, "ttft": 465.5683331489563}
+{"t": 2156141829.078166, "lane": "infer", "kind": "cmd", "task": 131, "cmd": {"a": "click", "id": "kay", "l": "Archive"}, "version": 11}
+{"t": 2156141829.1, "lane": "infer", "kind": "cmd", "task": 131, "cmd": {"a": "done"}, "version": 11}
+{"t": 2156141832.061208, "lane": "execute", "kind": "act", "t0": 2156141829.226458, "dur": 2.834749698638916, "task": 131, "cmd": {"a": "click", "id": "kay", "l": "Archive"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 1.4698753356933594, "t_emit": 2156141829.056375, "t_exec": 2156141831.710291}
+{"t": 2156141832.133708, "lane": "execute", "kind": "task_done", "task": 131, "status": "done", "via": "model", "text": "Click refresh. Actually, click archive", "speech_end": 2156141053.660916, "t_commit": 2156141300.2385, "t_first_action": 2156141831.710291, "llm_calls": 3, "llm_cancelled": 1, "cost": 0.0, "ttfts": [539.0093746185303, 465.5683331489563], "ok": 1, "stale": 0, "first_action_latency": 778.0493750572205}
+{"t": 2156141833.05325, "lane": "infer", "kind": "stream", "t0": 2156141301.448208, "dur": 531.6050419807434, "task": 131, "cancelled": true, "ttft": 465.5683331489563}
+{"t": 2156141845.513833, "lane": "observe", "kind": "snapshot", "t0": 2156141832.802875, "dur": 12.710958003997803, "epoch": 10, "n": 27, "ax_ms": 12.216415882110596, "app": "arena", "changed": true}
+{"t": 2156141888.656833, "lane": "observe", "kind": "snapshot", "t0": 2156141878.154541, "dur": 10.502292156219482, "epoch": 10, "changed": false, "ax_ms": 9.325208187103271}
+{"t": 2156142205.693958, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 2, "ui": 1, "calls": 8}
+{"t": 2156142604.797958, "lane": "observe", "kind": "snapshot", "t0": 2156142593.806833, "dur": 10.991125106811523, "epoch": 10, "changed": false, "ax_ms": 10.293874740600586}
+{"t": 2156142641.757541, "lane": "observe", "kind": "snapshot", "t0": 2156142630.164458, "dur": 11.593083381652832, "epoch": 10, "changed": false, "ax_ms": 10.22529125213623}
+{"t": 2156142677.593458, "lane": "observe", "kind": "snapshot", "t0": 2156142667.533208, "dur": 10.060250282287598, "epoch": 10, "changed": false, "ax_ms": 9.092125415802002}
+{"t": 2156142715.864791, "lane": "observe", "kind": "snapshot", "t0": 2156142703.707166, "dur": 12.1576247215271, "epoch": 10, "changed": false, "ax_ms": 11.337875366210938}
+{"t": 2156142751.763916, "lane": "observe", "kind": "snapshot", "t0": 2156142741.994416, "dur": 9.769499778747559, "epoch": 10, "changed": false, "ax_ms": 9.00587511062622}
+{"t": 2156142785.439583, "lane": "observe", "kind": "snapshot", "t0": 2156142777.473083, "dur": 7.9664998054504395, "epoch": 10, "changed": false, "ax_ms": 7.206999778747559}
+{"t": 2156143206.418583, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 6, "snapshots": 6, "ui": 0, "calls": 8}
+{"t": 2156144207.618583, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 8}
+{"t": 2156145208.796041, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 8}
+{"t": 2156146209.661458, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 8}
+{"t": 2156146832.179541, "lane": "observe", "kind": "snapshot", "t0": 2156146818.448083, "dur": 13.731458187103271, "epoch": 10, "changed": false, "ax_ms": 12.935625076293945}
+{"t": 2156146865.859791, "lane": "observe", "kind": "snapshot", "t0": 2156146857.970125, "dur": 7.889665603637695, "epoch": 10, "changed": false, "ax_ms": 7.207791805267334}
+{"t": 2156146899.38625, "lane": "observe", "kind": "snapshot", "t0": 2156146891.575833, "dur": 7.810417175292969, "epoch": 10, "changed": false, "ax_ms": 7.1548752784729}
+{"t": 2156147210.491125, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 3, "snapshots": 3, "ui": 0, "calls": 8}
+{"t": 2156148211.654916, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 8}
+{"t": 2156149212.5755, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 8}
+{"t": 2156150213.7325, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 8}
+{"t": 2156150927.76025, "lane": "observe", "kind": "snapshot", "t0": 2156150916.690333, "dur": 11.06991720199585, "epoch": 10, "changed": false, "ax_ms": 10.402250289916992}
+{"t": 2156150964.862666, "lane": "observe", "kind": "snapshot", "t0": 2156150953.157666, "dur": 11.704999923706055, "epoch": 10, "changed": false, "ax_ms": 11.013999938964844}
+{"t": 2156150999.122291, "lane": "observe", "kind": "snapshot", "t0": 2156150990.743375, "dur": 8.378916263580322, "epoch": 10, "changed": false, "ax_ms": 7.708416938781738}
+{"t": 2156151214.965791, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 3, "snapshots": 3, "ui": 0, "calls": 8}
+{"t": 2156152215.394166, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 8}
+{"t": 2156153216.075, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 8}
+{"t": 2156154217.27925, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 8}
+{"t": 2156155024.647375, "lane": "observe", "kind": "snapshot", "t0": 2156155013.282, "dur": 11.36537504196167, "epoch": 10, "changed": false, "ax_ms": 10.531457901000977}
+{"t": 2156155060.694958, "lane": "observe", "kind": "snapshot", "t0": 2156155049.914083, "dur": 10.780875205993652, "epoch": 10, "changed": false, "ax_ms": 9.942666053771973}
+{"t": 2156155098.463208, "lane": "observe", "kind": "snapshot", "t0": 2156155086.222625, "dur": 12.240583419799805, "epoch": 10, "changed": false, "ax_ms": 11.595250129699707}
+{"t": 2156155217.462791, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 3, "snapshots": 3, "ui": 0, "calls": 8}
+{"t": 2156156217.771166, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 8}
+{"t": 2156156613.902458, "lane": "listen", "kind": "audio_play", "speech_start": 2156156613.660916, "speech_end": 2156157893.660916, "source": "file"}
+{"t": 2156156614.070541, "lane": "listen", "kind": "task_new", "task": 132}
+{"t": 2156156614.076458, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156156702.952791, "lane": "listen", "kind": "stt", "stt": "final", "text": "", "task": 132, "covered": 2156156233.660916}
+{"t": 2156156759.92675, "lane": "observe", "kind": "snapshot", "t0": 2156156750.356541, "dur": 9.57020902633667, "epoch": 11, "n": 27, "ax_ms": 8.931749820709229, "app": "arena", "changed": true}
+{"t": 2156156797.973458, "lane": "observe", "kind": "snapshot", "t0": 2156156784.956375, "dur": 13.017082691192627, "epoch": 11, "changed": false, "ax_ms": 12.465875148773193}
+{"t": 2156157035.176833, "lane": "observe", "kind": "snapshot", "t0": 2156157027.088708, "dur": 8.088125228881836, "epoch": 11, "changed": false, "ax_ms": 7.391624927520752}
+{"t": 2156157218.127083, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 3, "snapshots": 3, "ui": 1, "calls": 8}
+{"t": 2156157629.354333, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 132, "covered": 2156157633.660916}
+{"t": 2156157629.539583, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 132, "covered": 2156157633.660916}
+{"t": 2156157629.703416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the", "task": 132, "covered": 2156157633.660916}
+{"t": 2156157629.78675, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the exp", "task": 132, "covered": 2156157633.660916}
+{"t": 2156157630.220333, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the export", "task": 132, "covered": 2156157633.660916}
+{"t": 2156157776.0205, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 9}
+{"t": 2156157776.028833, "lane": "infer", "kind": "start", "task": 132, "version": 5, "spec": true, "epoch": 11, "prep_ms": 0.17329120635986328, "turn": 0}
+{"t": 2156157934.948208, "lane": "listen", "kind": "vad_silence", "speech_end": 2156157873.660916}
+{"t": 2156158048.066333, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the export button", "task": 132, "covered": 2156158053.660916}
+{"t": 2156158048.224333, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 3}
+{"t": 2156158048.705125, "lane": "infer", "kind": "stream", "t0": 2156157776.956125, "dur": 271.74900007247925, "task": 132, "cancelled": true, "ttft": null}
+{"t": 2156158048.844416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the export button.", "task": 132, "covered": 2156158053.660916}
+{"t": 2156158093.007041, "lane": "observe", "kind": "snapshot", "t0": 2156158081.741833, "dur": 11.265207767486572, "epoch": 11, "changed": false, "ax_ms": 10.563750267028809}
+{"t": 2156158097.583375, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click the export button.", "task": 132, "covered": 2156158053.660916}
+{"t": 2156158119.0795, "lane": "listen", "kind": "finalize", "t0": 2156158024.84, "dur": 94.23950004577637, "task": 132}
+{"t": 2156158119.1125, "lane": "listen", "kind": "commit", "task": 132, "text": "Click the export button.", "why": "vad", "speech_end": 2156157873.660916, "held": 0}
+{"t": 2156158119.433708, "lane": "infer", "kind": "fastpath", "task": 132, "via": "reflex", "n": 2}
+{"t": 2156158123.703958, "lane": "execute", "kind": "act", "t0": 2156158119.531291, "dur": 4.172667026519775, "task": 132, "cmd": {"a": "click", "id": "cks", "l": "Export"}, "ok": true, "stale": null, "moved": 159.42396306703708, "resolve_ms": 3.3269591331481934, "t_emit": 2156158119.43925, "t_exec": 2156158123.427625}
+{"t": 2156158123.712416, "lane": "stats", "kind": "counter", "name": "followed_moved_target", "value": 1}
+{"t": 2156158123.754333, "lane": "execute", "kind": "task_done", "task": 132, "status": "done", "via": "reflex", "text": "Click the export button.", "speech_end": 2156157873.660916, "t_commit": 2156158119.106833, "t_first_action": 2156158123.427625, "llm_calls": 1, "llm_cancelled": 1, "cost": 0.0, "ttfts": [], "ok": 1, "stale": 0, "first_action_latency": 249.76670932769775}
+{"t": 2156158128.394833, "lane": "observe", "kind": "snapshot", "t0": 2156158123.786833, "dur": 4.6080002784729, "epoch": 11, "changed": false, "ax_ms": 4.339541912078857}
+{"t": 2156158218.460208, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 1, "snapshots": 2, "ui": 0, "calls": 9}
+{"t": 2156159219.590541, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 9}
+{"t": 2156159955.325375, "lane": "listen", "kind": "audio_play", "speech_start": 2156159953.660916, "speech_end": 2156160713.660916, "source": "file"}
+{"t": 2156159955.387291, "lane": "listen", "kind": "task_new", "task": 133}
+{"t": 2156159955.398541, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156160220.466708, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 9}
+{"t": 2156160774.524041, "lane": "listen", "kind": "vad_silence", "speech_end": 2156160713.660916}
+{"t": 2156160888.754916, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 133, "covered": 2156160893.660916}
+{"t": 2156160888.845416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 133, "covered": 2156160893.660916}
+{"t": 2156160888.917166, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click reply", "task": 133, "covered": 2156160893.660916}
+{"t": 2156160896.591208, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click reply.", "task": 133, "covered": 2156160893.660916}
+{"t": 2156160942.04, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click reply.", "task": 133, "covered": 2156160893.660916}
+{"t": 2156160957.584166, "lane": "listen", "kind": "finalize", "t0": 2156160864.195208, "dur": 93.38895797729492, "task": 133}
+{"t": 2156160957.609416, "lane": "listen", "kind": "commit", "task": 133, "text": "Click reply.", "why": "vad", "speech_end": 2156160713.660916, "held": 0}
+{"t": 2156160957.794458, "lane": "infer", "kind": "fastpath", "task": 133, "via": "reflex", "n": 2}
+{"t": 2156160958.965375, "lane": "execute", "kind": "act", "t0": 2156160957.834625, "dur": 1.1307501792907715, "task": 133, "cmd": {"a": "click", "id": "am3", "l": "Reply"}, "ok": false, "stale": "occluded", "moved": 0.0, "resolve_ms": null, "t_emit": 2156160957.796166, "t_exec": null}
+{"t": 2156160958.97275, "lane": "stats", "kind": "counter", "name": "dropped_stale_ui", "value": 1}
+{"t": 2156160965.488166, "lane": "observe", "kind": "snapshot", "t0": 2156160958.975958, "dur": 6.512207984924316, "epoch": 12, "n": 29, "ax_ms": 6.141958236694336, "app": "arena", "changed": true}
+{"t": 2156160965.547291, "lane": "execute", "kind": "drop", "task": 133, "cmd": {"a": "done"}, "reason": "stale_intent"}
+{"t": 2156160965.549416, "lane": "stats", "kind": "counter", "name": "dropped_stale_intent", "value": 1}
+{"t": 2156160965.697083, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 10}
+{"t": 2156160965.700166, "lane": "infer", "kind": "start", "task": 133, "version": 5, "spec": false, "epoch": 12, "prep_ms": 0.0640411376953125, "turn": 1}
+{"t": 2156160999.137125, "lane": "observe", "kind": "snapshot", "t0": 2156160990.841291, "dur": 8.295834064483643, "epoch": 12, "changed": false, "ax_ms": 7.722167015075684}
+{"t": 2156161220.723083, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 1, "snapshots": 2, "ui": 1, "calls": 10}
+{"t": 2156161712.911, "lane": "infer", "kind": "first_cmd", "task": 133, "ttft": 683.7695827484131}
+{"t": 2156161712.918083, "lane": "infer", "kind": "cmd", "task": 133, "cmd": {"a": "click", "id": "a2z", "l": "Dismiss"}, "version": 5}
+{"t": 2156161715.3685, "lane": "execute", "kind": "act", "t0": 2156161713.085458, "dur": 2.2830424308776855, "task": 133, "cmd": {"a": "click", "id": "a2z", "l": "Dismiss"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 1.4812922477722168, "t_emit": 2156161712.895583, "t_exec": 2156161714.916625}
+{"t": 2156161729.833791, "lane": "observe", "kind": "snapshot", "t0": 2156161715.457, "dur": 14.376791000366211, "epoch": 13, "n": 26, "ax_ms": 13.476250171661377, "app": "arena", "changed": true}
+{"t": 2156161765.331125, "lane": "observe", "kind": "snapshot", "t0": 2156161756.085041, "dur": 9.246083736419678, "epoch": 14, "n": 27, "ax_ms": 8.303874969482422, "app": "arena", "changed": true}
+{"t": 2156161778.931791, "lane": "infer", "kind": "cmd", "task": 133, "cmd": {"a": "click", "id": "am3", "l": "Reply"}, "version": 5}
+{"t": 2156161778.956083, "lane": "infer", "kind": "cmd", "task": 133, "cmd": {"a": "done"}, "version": 5}
+{"t": 2156161780.692375, "lane": "execute", "kind": "act", "t0": 2156161779.054708, "dur": 1.637667179107666, "task": 133, "cmd": {"a": "click", "id": "am3", "l": "Reply"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 1.133833885192871, "t_emit": 2156161778.915791, "t_exec": 2156161780.435333}
+{"t": 2156161780.764125, "lane": "execute", "kind": "task_done", "task": 133, "status": "done", "via": "model", "text": "Click reply.", "speech_end": 2156160713.660916, "t_commit": 2156160957.60675, "t_first_action": 2156161714.916625, "llm_calls": 1, "llm_cancelled": 0, "cost": 0.0, "ttfts": [683.7695827484131], "ok": 2, "stale": 1, "first_action_latency": 1001.2557091712952}
+{"t": 2156161781.097166, "lane": "infer", "kind": "stream", "t0": 2156160966.124083, "dur": 814.9730830192566, "task": 133, "cancelled": true, "ttft": 683.7695827484131}
+{"t": 2156161799.504541, "lane": "observe", "kind": "snapshot", "t0": 2156161790.817916, "dur": 8.686625003814697, "epoch": 15, "n": 27, "ax_ms": 7.976250171661377, "app": "arena", "changed": true}
+{"t": 2156161834.408041, "lane": "observe", "kind": "snapshot", "t0": 2156161825.756041, "dur": 8.651999950408936, "epoch": 15, "changed": false, "ax_ms": 7.884333610534668}
+{"t": 2156161869.684208, "lane": "observe", "kind": "snapshot", "t0": 2156161859.730666, "dur": 9.95354175567627, "epoch": 15, "changed": false, "ax_ms": 8.7885422706604}
+{"t": 2156162221.856875, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 4, "snapshots": 5, "ui": 3, "calls": 10}
+{"t": 2156163223.236, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 10}
+{"t": 2156164224.411291, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 10}
+{"t": 2156165224.781666, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 10}
+{"t": 2156165815.2995, "lane": "listen", "kind": "audio_play", "speech_start": 2156165813.660916, "speech_end": 2156166833.660916, "source": "file"}
+{"t": 2156165815.524333, "lane": "listen", "kind": "task_new", "task": 134}
+{"t": 2156165815.534583, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156165907.760666, "lane": "observe", "kind": "snapshot", "t0": 2156165896.051583, "dur": 11.709083080291748, "epoch": 16, "n": 27, "ax_ms": 10.890208721160889, "app": "arena", "changed": true}
+{"t": 2156165942.984791, "lane": "observe", "kind": "snapshot", "t0": 2156165933.300541, "dur": 9.684249877929688, "epoch": 16, "changed": false, "ax_ms": 8.953792095184326}
+{"t": 2156165981.544708, "lane": "observe", "kind": "snapshot", "t0": 2156165968.109708, "dur": 13.434999942779541, "epoch": 16, "changed": false, "ax_ms": 12.778167247772217}
+{"t": 2156166015.823416, "lane": "observe", "kind": "snapshot", "t0": 2156166006.846083, "dur": 8.977333068847656, "epoch": 16, "changed": false, "ax_ms": 8.199583053588867}
+{"t": 2156166225.491875, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 4, "snapshots": 4, "ui": 1, "calls": 10}
+{"t": 2156166729.055041, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 134, "covered": 2156166733.660916}
+{"t": 2156166729.21675, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 134, "covered": 2156166733.660916}
+{"t": 2156166729.385041, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the", "task": 134, "covered": 2156166733.660916}
+{"t": 2156166729.472625, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the save", "task": 134, "covered": 2156166733.660916}
+{"t": 2156166759.961041, "lane": "observe", "kind": "snapshot", "t0": 2156166749.452666, "dur": 10.50837516784668, "epoch": 16, "changed": false, "ax_ms": 9.645833015441895}
+{"t": 2156166875.723958, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 11}
+{"t": 2156166875.732958, "lane": "infer", "kind": "start", "task": 134, "version": 4, "spec": true, "epoch": 16, "prep_ms": 0.1899580955505371, "turn": 0}
+{"t": 2156166895.415041, "lane": "listen", "kind": "vad_silence", "speech_end": 2156166833.660916}
+{"t": 2156167007.025708, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the save button", "task": 134, "covered": 2156167013.660916}
+{"t": 2156167007.127, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 4}
+{"t": 2156167007.381708, "lane": "infer", "kind": "stream", "t0": 2156166876.540041, "dur": 130.84166717529297, "task": 134, "cancelled": true, "ttft": null}
+{"t": 2156167075.421083, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click the save button", "task": 134, "covered": 2156167013.660916}
+{"t": 2156167090.954416, "lane": "listen", "kind": "finalize", "t0": 2156166983.784625, "dur": 107.1697907447815, "task": 134}
+{"t": 2156167090.986625, "lane": "listen", "kind": "commit", "task": 134, "text": "Click the save button", "why": "vad", "speech_end": 2156166833.660916, "held": 0}
+{"t": 2156167091.335375, "lane": "infer", "kind": "fastpath", "task": 134, "via": "reflex", "n": 2}
+{"t": 2156167092.482333, "lane": "execute", "kind": "act", "t0": 2156167091.421625, "dur": 1.0607080459594727, "task": 134, "cmd": {"a": "click", "id": "bma", "l": "Save"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 0.6032919883728027, "t_emit": 2156167091.339875, "t_exec": 2156167092.374666}
+{"t": 2156167092.519125, "lane": "execute", "kind": "task_done", "task": 134, "status": "done", "via": "reflex", "text": "Click the save button", "speech_end": 2156166833.660916, "t_commit": 2156167090.98075, "t_first_action": 2156167092.374666, "llm_calls": 1, "llm_cancelled": 1, "cost": 0.0, "ttfts": [], "ok": 1, "stale": 0, "first_action_latency": 258.71375036239624}
+{"t": 2156167097.228458, "lane": "observe", "kind": "snapshot", "t0": 2156167092.549125, "dur": 4.679332733154297, "epoch": 16, "changed": false, "ax_ms": 4.397375106811523}
+{"t": 2156167226.129583, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 2, "ui": 0, "calls": 11}
+{"t": 2156167272.058666, "lane": "observe", "kind": "snapshot", "t0": 2156167262.928166, "dur": 9.130500316619873, "epoch": 17, "n": 27, "ax_ms": 8.509790897369385, "app": "arena", "changed": true}
+{"t": 2156167306.832583, "lane": "observe", "kind": "snapshot", "t0": 2156167297.106666, "dur": 9.725916862487793, "epoch": 17, "changed": false, "ax_ms": 9.013666152954102}
+{"t": 2156167342.005166, "lane": "observe", "kind": "snapshot", "t0": 2156167331.933875, "dur": 10.071290969848633, "epoch": 17, "changed": false, "ax_ms": 9.315249919891357}
+{"t": 2156167377.198791, "lane": "observe", "kind": "snapshot", "t0": 2156167367.27775, "dur": 9.921041011810303, "epoch": 17, "changed": false, "ax_ms": 9.109333038330078}
+{"t": 2156167416.120583, "lane": "observe", "kind": "snapshot", "t0": 2156167402.7665, "dur": 13.354083061218262, "epoch": 17, "changed": false, "ax_ms": 12.63995885848999}
+{"t": 2156167450.832083, "lane": "observe", "kind": "snapshot", "t0": 2156167442.088708, "dur": 8.743375301361084, "epoch": 17, "changed": false, "ax_ms": 8.010042190551758}
+{"t": 2156167485.325291, "lane": "observe", "kind": "snapshot", "t0": 2156167476.749291, "dur": 8.576000213623047, "epoch": 17, "changed": false, "ax_ms": 7.645166873931885}
+{"t": 2156167520.552208, "lane": "observe", "kind": "snapshot", "t0": 2156167510.7335, "dur": 9.818707942962646, "epoch": 17, "changed": false, "ax_ms": 8.787583351135254}
+{"t": 2156167582.09525, "lane": "observe", "kind": "snapshot", "t0": 2156167568.810333, "dur": 13.28491735458374, "epoch": 17, "changed": false, "ax_ms": 12.56262493133545}
+{"t": 2156167617.191625, "lane": "observe", "kind": "snapshot", "t0": 2156167607.7855, "dur": 9.40612506866455, "epoch": 17, "changed": false, "ax_ms": 8.681749820709229}
+{"t": 2156167652.430083, "lane": "observe", "kind": "snapshot", "t0": 2156167643.0835, "dur": 9.346582889556885, "epoch": 17, "changed": false, "ax_ms": 8.42004108428955}
+{"t": 2156167688.2125, "lane": "observe", "kind": "snapshot", "t0": 2156167678.482291, "dur": 9.73020887374878, "epoch": 17, "changed": false, "ax_ms": 9.046000003814697}
+{"t": 2156167723.289541, "lane": "observe", "kind": "snapshot", "t0": 2156167713.389208, "dur": 9.900332927703857, "epoch": 17, "changed": false, "ax_ms": 8.844208717346191}
+{"t": 2156167759.457791, "lane": "observe", "kind": "snapshot", "t0": 2156167749.045416, "dur": 10.41237497329712, "epoch": 17, "changed": false, "ax_ms": 9.65037488937378}
+{"t": 2156167798.95025, "lane": "observe", "kind": "snapshot", "t0": 2156167784.939375, "dur": 14.010875225067139, "epoch": 17, "changed": false, "ax_ms": 13.141125202178955}
+{"t": 2156167887.562458, "lane": "observe", "kind": "snapshot", "t0": 2156167877.77275, "dur": 9.789708137512207, "epoch": 17, "changed": false, "ax_ms": 8.885833740234375}
+{"t": 2156167923.009791, "lane": "observe", "kind": "snapshot", "t0": 2156167912.628541, "dur": 10.381249904632568, "epoch": 17, "changed": false, "ax_ms": 9.36916732788086}
+{"t": 2156167976.096666, "lane": "observe", "kind": "snapshot", "t0": 2156167948.184625, "dur": 27.91204071044922, "epoch": 18, "n": 27, "ax_ms": 27.059125423431396, "app": "arena", "changed": true}
+{"t": 2156168014.874666, "lane": "observe", "kind": "snapshot", "t0": 2156168001.733833, "dur": 13.140833377838135, "epoch": 18, "changed": false, "ax_ms": 12.348207950592041}
+{"t": 2156168050.253541, "lane": "observe", "kind": "snapshot", "t0": 2156168041.027958, "dur": 9.22558307647705, "epoch": 18, "changed": false, "ax_ms": 8.497000217437744}
+{"t": 2156168227.372458, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 20, "snapshots": 20, "ui": 2, "calls": 11}
+{"t": 2156168855.096083, "lane": "listen", "kind": "audio_play", "speech_start": 2156168853.660916, "speech_end": 2156169873.660916, "source": "file"}
+{"t": 2156168855.254291, "lane": "listen", "kind": "task_new", "task": 135}
+{"t": 2156168855.260666, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156169227.662291, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 11}
+{"t": 2156169934.476166, "lane": "listen", "kind": "vad_silence", "speech_end": 2156169873.660916}
+{"t": 2156169988.288333, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Ar", "task": 135, "covered": 2156169993.660916}
+{"t": 2156169988.437458, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Arch", "task": 135, "covered": 2156169993.660916}
+{"t": 2156169988.5605, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Archive", "task": 135, "covered": 2156169993.660916}
+{"t": 2156169988.615833, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Archive this", "task": 135, "covered": 2156169993.660916}
+{"t": 2156170046.439666, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Archive this email", "task": 135, "covered": 2156170053.660916}
+{"t": 2156170046.698166, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Archive this email.", "task": 135, "covered": 2156170053.660916}
+{"t": 2156170098.669208, "lane": "listen", "kind": "stt", "stt": "final", "text": "Archive this email.", "task": 135, "covered": 2156170053.660916}
+{"t": 2156170114.088083, "lane": "listen", "kind": "finalize", "t0": 2156170024.860958, "dur": 89.22712469100952, "task": 135}
+{"t": 2156170114.114333, "lane": "listen", "kind": "commit", "task": 135, "text": "Archive this email.", "why": "vad", "speech_end": 2156169873.660916, "held": 0}
+{"t": 2156170114.2595, "lane": "infer", "kind": "fastpath", "task": 135, "via": "macro", "n": 2}
+{"t": 2156170115.262166, "lane": "execute", "kind": "act", "t0": 2156170114.323458, "dur": 0.9387078285217285, "task": 135, "cmd": {"a": "click", "id": "kay", "l": "Archive"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 0.7359170913696289, "t_emit": 2156170114.263791, "t_exec": 2156170115.148541}
+{"t": 2156170115.294708, "lane": "execute", "kind": "task_done", "task": 135, "status": "done", "via": "macro", "text": "Archive this email.", "speech_end": 2156169873.660916, "t_commit": 2156170114.109333, "t_first_action": 2156170115.148541, "llm_calls": 0, "llm_cancelled": 0, "cost": 0.0, "ttfts": [], "ok": 1, "stale": 0, "first_action_latency": 241.4876251220703}
+{"t": 2156170123.690333, "lane": "observe", "kind": "snapshot", "t0": 2156170115.324916, "dur": 8.365417003631592, "epoch": 19, "n": 27, "ax_ms": 7.9392499923706055, "app": "arena", "changed": true}
+{"t": 2156170157.018333, "lane": "observe", "kind": "snapshot", "t0": 2156170149.806291, "dur": 7.212041854858398, "epoch": 19, "changed": false, "ax_ms": 6.7078752517700195}
+{"t": 2156170228.244375, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 2, "ui": 1, "calls": 11}
+{"t": 2156170900.059291, "lane": "observe", "kind": "snapshot", "t0": 2156170886.429041, "dur": 13.630249977111816, "epoch": 19, "changed": false, "ax_ms": 12.880291938781738}
+{"t": 2156170933.641958, "lane": "observe", "kind": "snapshot", "t0": 2156170925.191458, "dur": 8.450500011444092, "epoch": 19, "changed": false, "ax_ms": 7.658541202545166}
+{"t": 2156170968.117166, "lane": "observe", "kind": "snapshot", "t0": 2156170959.316791, "dur": 8.800374984741211, "epoch": 19, "changed": false, "ax_ms": 7.982415676116943}
+{"t": 2156171008.5195, "lane": "observe", "kind": "snapshot", "t0": 2156170993.186583, "dur": 15.332916736602783, "epoch": 20, "n": 27, "ax_ms": 14.49162483215332, "app": "arena", "changed": true}
+{"t": 2156171049.011333, "lane": "observe", "kind": "snapshot", "t0": 2156171034.350375, "dur": 14.66095781326294, "epoch": 20, "changed": false, "ax_ms": 13.890417098999023}
+{"t": 2156171229.462416, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 5, "snapshots": 5, "ui": 1, "calls": 11}
+{"t": 2156171895.35975, "lane": "listen", "kind": "audio_play", "speech_start": 2156171893.660916, "speech_end": 2156173073.660916, "source": "file"}
+{"t": 2156171895.554583, "lane": "listen", "kind": "task_new", "task": 136}
+{"t": 2156171895.564666, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156172230.537166, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 11}
+{"t": 2156173009.699583, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn", "task": 136, "covered": 2156173013.660916}
+{"t": 2156173009.817333, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on", "task": 136, "covered": 2156173013.660916}
+{"t": 2156173009.918958, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Not", "task": 136, "covered": 2156173013.660916}
+{"t": 2156173114.547083, "lane": "listen", "kind": "vad_silence", "speech_end": 2156173053.660916}
+{"t": 2156173155.621041, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 12}
+{"t": 2156173155.626166, "lane": "infer", "kind": "start", "task": 136, "version": 3, "spec": true, "epoch": 20, "prep_ms": 0.11212491989135742, "turn": 0}
+{"t": 2156173221.414583, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Notify", "task": 136, "covered": 2156173233.660916}
+{"t": 2156173221.485041, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Notify Me", "task": 136, "covered": 2156173233.660916}
+{"t": 2156173221.52425, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 5}
+{"t": 2156173221.637875, "lane": "infer", "kind": "stream", "t0": 2156173156.184041, "dur": 65.45383405685425, "task": 136, "cancelled": true, "ttft": null}
+{"t": 2156173221.666625, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Notify Me.", "task": 136, "covered": 2156173233.660916}
+{"t": 2156173231.714708, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 12}
+{"t": 2156173276.456833, "lane": "listen", "kind": "stt", "stt": "final", "text": "Turn on Notify Me.", "task": 136, "covered": 2156173233.660916}
+{"t": 2156173291.937583, "lane": "listen", "kind": "finalize", "t0": 2156173203.889291, "dur": 88.04829216003418, "task": 136}
+{"t": 2156173291.952666, "lane": "listen", "kind": "commit", "task": 136, "text": "Turn on Notify Me.", "why": "vad", "speech_end": 2156173053.660916, "held": 0}
+{"t": 2156173292.145958, "lane": "infer", "kind": "fastpath", "task": 136, "via": "reflex", "n": 2}
+{"t": 2156173293.365625, "lane": "execute", "kind": "act", "t0": 2156173292.242625, "dur": 1.122999668121338, "task": 136, "cmd": {"a": "click", "id": "a2b", "l": "Notify me"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 0.6876249313354492, "t_emit": 2156173292.151583, "t_exec": 2156173293.244125}
+{"t": 2156173293.399375, "lane": "execute", "kind": "task_done", "task": 136, "status": "done", "via": "reflex", "text": "Turn on Notify Me.", "speech_end": 2156173053.660916, "t_commit": 2156173291.950625, "t_first_action": 2156173293.244125, "llm_calls": 1, "llm_cancelled": 1, "cost": 0.0, "ttfts": [], "ok": 1, "stale": 0, "first_action_latency": 239.58320903778076}
+{"t": 2156173299.271291, "lane": "observe", "kind": "snapshot", "t0": 2156173293.424291, "dur": 5.846999645233154, "epoch": 20, "changed": false, "ax_ms": 5.549499988555908}
+{"t": 2156173354.86025, "lane": "observe", "kind": "snapshot", "t0": 2156173346.557791, "dur": 8.302458763122559, "epoch": 21, "n": 27, "ax_ms": 7.7787089347839355, "app": "arena", "changed": true}
+{"t": 2156173389.474666, "lane": "observe", "kind": "snapshot", "t0": 2156173380.216125, "dur": 9.258541107177734, "epoch": 21, "changed": false, "ax_ms": 8.62179183959961}
+{"t": 2156173488.942458, "lane": "observe", "kind": "snapshot", "t0": 2156173482.223333, "dur": 6.719125270843506, "epoch": 21, "changed": false, "ax_ms": 6.219583034515381}
+{"t": 2156173522.284666, "lane": "observe", "kind": "snapshot", "t0": 2156173515.985833, "dur": 6.298832893371582, "epoch": 21, "changed": false, "ax_ms": 5.771958827972412}
+{"t": 2156173557.317125, "lane": "observe", "kind": "snapshot", "t0": 2156173549.651208, "dur": 7.665916919708252, "epoch": 21, "changed": false, "ax_ms": 6.761125087738037}
+{"t": 2156173592.053458, "lane": "observe", "kind": "snapshot", "t0": 2156173583.503083, "dur": 8.550374984741211, "epoch": 21, "changed": false, "ax_ms": 7.746458053588867}
+{"t": 2156173626.865291, "lane": "observe", "kind": "snapshot", "t0": 2156173617.374166, "dur": 9.491125106811523, "epoch": 21, "changed": false, "ax_ms": 8.699666976928711}
+{"t": 2156173664.507708, "lane": "observe", "kind": "snapshot", "t0": 2156173651.919791, "dur": 12.587916851043701, "epoch": 21, "changed": false, "ax_ms": 11.801499843597412}
+{"t": 2156173698.274125, "lane": "observe", "kind": "snapshot", "t0": 2156173690.045208, "dur": 8.228917121887207, "epoch": 21, "changed": false, "ax_ms": 7.346250057220459}
+{"t": 2156173833.182708, "lane": "observe", "kind": "snapshot", "t0": 2156173824.659291, "dur": 8.523416996002197, "epoch": 21, "changed": false, "ax_ms": 7.805000305175781}
+{"t": 2156173866.930833, "lane": "observe", "kind": "snapshot", "t0": 2156173858.38725, "dur": 8.543582916259766, "epoch": 21, "changed": false, "ax_ms": 7.8353753089904785}
+{"t": 2156173902.855083, "lane": "observe", "kind": "snapshot", "t0": 2156173893.11025, "dur": 9.744832992553711, "epoch": 21, "changed": false, "ax_ms": 8.651709079742432}
+{"t": 2156173938.735958, "lane": "observe", "kind": "snapshot", "t0": 2156173928.089208, "dur": 10.64674997329712, "epoch": 21, "changed": false, "ax_ms": 9.548165798187256}
+{"t": 2156173974.611791, "lane": "observe", "kind": "snapshot", "t0": 2156173964.174625, "dur": 10.437166213989258, "epoch": 21, "changed": false, "ax_ms": 9.392374992370605}
+{"t": 2156174010.4965, "lane": "observe", "kind": "snapshot", "t0": 2156174000.280416, "dur": 10.216084003448486, "epoch": 21, "changed": false, "ax_ms": 9.174915790557861}
+{"t": 2156174105.867666, "lane": "observe", "kind": "snapshot", "t0": 2156174096.179458, "dur": 9.688207626342773, "epoch": 21, "changed": false, "ax_ms": 8.67858362197876}
+{"t": 2156174141.604083, "lane": "observe", "kind": "snapshot", "t0": 2156174131.030458, "dur": 10.573625087738037, "epoch": 21, "changed": false, "ax_ms": 9.630208015441895}
+{"t": 2156174176.70625, "lane": "observe", "kind": "snapshot", "t0": 2156174166.943375, "dur": 9.762875080108643, "epoch": 21, "changed": false, "ax_ms": 8.813416957855225}
+{"t": 2156174215.204458, "lane": "observe", "kind": "snapshot", "t0": 2156174201.816583, "dur": 13.387875080108643, "epoch": 21, "changed": false, "ax_ms": 12.517000198364258}
+{"t": 2156174232.943166, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 20, "snapshots": 20, "ui": 1, "calls": 12}
+{"t": 2156174250.576208, "lane": "observe", "kind": "snapshot", "t0": 2156174241.248833, "dur": 9.327374935150146, "epoch": 21, "changed": false, "ax_ms": 8.553874969482422}
+{"t": 2156175233.845416, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 1, "ui": 0, "calls": 12}
+{"t": 2156176235.039333, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 12}
+{"t": 2156177236.063958, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 12}
+{"t": 2156178237.11275, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 12}
+{"t": 2156178272.9235, "lane": "observe", "kind": "snapshot", "t0": 2156178261.605583, "dur": 11.317916870117188, "epoch": 21, "changed": false, "ax_ms": 10.449290752410889}
+{"t": 2156178308.515916, "lane": "observe", "kind": "snapshot", "t0": 2156178298.327666, "dur": 10.188250064849854, "epoch": 21, "changed": false, "ax_ms": 9.457874774932861}
+{"t": 2156178343.9915, "lane": "observe", "kind": "snapshot", "t0": 2156178334.123541, "dur": 9.867959022521973, "epoch": 21, "changed": false, "ax_ms": 9.1492919921875}
+{"t": 2156179238.164083, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 3, "snapshots": 3, "ui": 0, "calls": 12}
+{"t": 2156180239.42325, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 12}
+{"t": 2156180375.277583, "lane": "listen", "kind": "audio_play", "speech_start": 2156180373.660916, "speech_end": 2156182673.660916, "source": "file"}
+{"t": 2156180375.541416, "lane": "listen", "kind": "task_new", "task": 137}
+{"t": 2156180375.548041, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156180987.668041, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "En", "task": 137, "covered": 2156180993.660916}
+{"t": 2156180987.795166, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter", "task": 137, "covered": 2156180993.660916}
+{"t": 2156181039.039583, "lane": "observe", "kind": "snapshot", "t0": 2156181028.556083, "dur": 10.483500003814697, "epoch": 22, "n": 27, "ax_ms": 9.80275011062622, "app": "arena", "changed": true}
+{"t": 2156181074.680083, "lane": "observe", "kind": "snapshot", "t0": 2156181064.228, "dur": 10.452082633972168, "epoch": 22, "changed": false, "ax_ms": 9.406458854675293}
+{"t": 2156181239.827583, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 2, "snapshots": 2, "ui": 1, "calls": 12}
+{"t": 2156181948.18875, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello", "task": 137, "covered": 2156181953.660916}
+{"t": 2156181948.395, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World", "task": 137, "covered": 2156181953.660916}
+{"t": 2156181948.446791, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in", "task": 137, "covered": 2156181953.660916}
+{"t": 2156181948.54575, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the", "task": 137, "covered": 2156181953.660916}
+{"t": 2156181948.604458, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message", "task": 137, "covered": 2156181953.660916}
+{"t": 2156181993.537083, "lane": "observe", "kind": "snapshot", "t0": 2156181983.346416, "dur": 10.190667152404785, "epoch": 22, "changed": false, "ax_ms": 9.095582962036133}
+{"t": 2156182094.899625, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 13}
+{"t": 2156182094.90825, "lane": "infer", "kind": "start", "task": 137, "version": 7, "spec": true, "epoch": 22, "prep_ms": 0.1684579849243164, "turn": 0}
+{"t": 2156182241.03175, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 1, "ui": 0, "calls": 13}
+{"t": 2156182714.655916, "lane": "listen", "kind": "vad_silence", "speech_end": 2156182653.660916}
+{"t": 2156182829.654833, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box", "task": 137, "covered": 2156182833.660916}
+{"t": 2156182829.8125, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 6}
+{"t": 2156182830.136958, "lane": "infer", "kind": "stream", "t0": 2156182095.982458, "dur": 734.1545000076294, "task": 137, "cancelled": true, "ttft": 663.6859998703003}
+{"t": 2156182830.21825, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box and", "task": 137, "covered": 2156182833.660916}
+{"t": 2156182830.311375, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box and send", "task": 137, "covered": 2156182833.660916}
+{"t": 2156182830.492833, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box and send it", "task": 137, "covered": 2156182833.660916}
+{"t": 2156182836.93975, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box and send it.", "task": 137, "covered": 2156182833.660916}
+{"t": 2156182882.663625, "lane": "observe", "kind": "snapshot", "t0": 2156182868.786083, "dur": 13.877541542053223, "epoch": 22, "changed": false, "ax_ms": 13.35295820236206}
+{"t": 2156182913.471625, "lane": "observe", "kind": "snapshot", "t0": 2156182908.512083, "dur": 4.9595417976379395, "epoch": 22, "changed": false, "ax_ms": 4.38462495803833}
+{"t": 2156182920.816125, "lane": "listen", "kind": "stt", "stt": "final", "text": "in. Enter Hello World in the message box and send it.", "task": 137, "covered": 2156182833.660916}
+{"t": 2156182936.0135, "lane": "listen", "kind": "finalize", "t0": 2156182804.171291, "dur": 131.84220933914185, "task": 137}
+{"t": 2156182936.02875, "lane": "listen", "kind": "commit", "task": 137, "text": "in. Enter Hello World in the message box and send it.", "why": "vad", "speech_end": 2156182653.660916, "held": 0}
+{"t": 2156182936.112, "lane": "infer", "kind": "fastpath", "task": 137, "via": "macro", "n": 3}
+{"t": 2156182943.41075, "lane": "observe", "kind": "snapshot", "t0": 2156182938.8395, "dur": 4.571249961853027, "epoch": 22, "changed": false, "ax_ms": 4.1237077713012695}
+{"t": 2156182986.913875, "lane": "observe", "kind": "snapshot", "t0": 2156182969.237583, "dur": 17.676291942596436, "epoch": 22, "changed": false, "ax_ms": 17.252249717712402}
+{"t": 2156183101.574083, "lane": "execute", "kind": "act", "t0": 2156182936.159916, "dur": 165.41416692733765, "task": 137, "cmd": {"a": "type", "id": "u5w", "l": "Message body", "text": "Hello World", "enter": false}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 3.361708164215088, "t_emit": 2156182936.113583, "t_exec": 2156183101.273875}
+{"t": 2156183108.591416, "lane": "execute", "kind": "act", "t0": 2156183101.600958, "dur": 6.990458011627197, "task": 137, "cmd": {"a": "click", "id": "kax", "l": "Send"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 6.731208801269531, "t_emit": 2156182936.1195, "t_exec": 2156183108.45075}
+{"t": 2156183108.64075, "lane": "execute", "kind": "task_done", "task": 137, "status": "done", "via": "macro", "text": "in. Enter Hello World in the message box and send it.", "speech_end": 2156182653.660916, "t_commit": 2156182936.026375, "t_first_action": 2156183101.273875, "llm_calls": 1, "llm_cancelled": 1, "cost": 0.0, "ttfts": [663.6859998703003], "ok": 2, "stale": 0, "first_action_latency": 447.6129593849182}
+{"t": 2156183113.165958, "lane": "observe", "kind": "snapshot", "t0": 2156183101.68775, "dur": 11.478208065032959, "epoch": 23, "n": 27, "ax_ms": 11.121624946594238, "app": "arena", "changed": true}
+{"t": 2156183145.270458, "lane": "observe", "kind": "snapshot", "t0": 2156183139.228666, "dur": 6.041792392730713, "epoch": 24, "n": 27, "ax_ms": 5.719207763671875, "app": "arena", "changed": true}
+{"t": 2156183178.503625, "lane": "observe", "kind": "snapshot", "t0": 2156183171.446208, "dur": 7.057416915893555, "epoch": 24, "changed": false, "ax_ms": 6.686832904815674}
+{"t": 2156183211.892166, "lane": "observe", "kind": "snapshot", "t0": 2156183204.634041, "dur": 7.258125305175781, "epoch": 24, "changed": false, "ax_ms": 6.836165904998779}
+{"t": 2156183242.177291, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 6, "snapshots": 8, "ui": 2, "calls": 13}
+{"t": 2156183287.437333, "lane": "observe", "kind": "snapshot", "t0": 2156183279.303083, "dur": 8.134250164031982, "epoch": 24, "changed": false, "ax_ms": 7.636291980743408}
+{"t": 2156183320.594958, "lane": "observe", "kind": "snapshot", "t0": 2156183312.98575, "dur": 7.609207630157471, "epoch": 24, "changed": false, "ax_ms": 7.107374668121338}
+{"t": 2156183354.848791, "lane": "observe", "kind": "snapshot", "t0": 2156183346.381458, "dur": 8.467333316802979, "epoch": 24, "changed": false, "ax_ms": 7.627791404724121}
+{"t": 2156183387.920541, "lane": "observe", "kind": "snapshot", "t0": 2156183379.900416, "dur": 8.020124912261963, "epoch": 24, "changed": false, "ax_ms": 7.501708984375}
+{"t": 2156183422.416666, "lane": "observe", "kind": "snapshot", "t0": 2156183414.224041, "dur": 8.192625045776367, "epoch": 24, "changed": false, "ax_ms": 7.744250297546387}
+{"t": 2156183457.239458, "lane": "observe", "kind": "snapshot", "t0": 2156183448.579875, "dur": 8.65958309173584, "epoch": 24, "changed": false, "ax_ms": 7.895833969116211}
+{"t": 2156183490.533625, "lane": "observe", "kind": "snapshot", "t0": 2156183482.708833, "dur": 7.82479190826416, "epoch": 24, "changed": false, "ax_ms": 7.121167182922363}
+{"t": 2156183522.416291, "lane": "observe", "kind": "snapshot", "t0": 2156183516.561375, "dur": 5.854916095733643, "epoch": 24, "changed": false, "ax_ms": 5.233249664306641}
+{"t": 2156183596.820875, "lane": "observe", "kind": "snapshot", "t0": 2156183584.437875, "dur": 12.383000373840332, "epoch": 24, "changed": false, "ax_ms": 11.59629201889038}
+{"t": 2156183630.451041, "lane": "observe", "kind": "snapshot", "t0": 2156183622.256916, "dur": 8.194125175476074, "epoch": 24, "changed": false, "ax_ms": 7.627458095550537}
+{"t": 2156183664.905458, "lane": "observe", "kind": "snapshot", "t0": 2156183655.794291, "dur": 9.111166954040527, "epoch": 24, "changed": false, "ax_ms": 8.256832599639893}
+{"t": 2156183698.337333, "lane": "observe", "kind": "snapshot", "t0": 2156183690.366791, "dur": 7.9705424308776855, "epoch": 24, "changed": false, "ax_ms": 7.140250205993652}
+{"t": 2156183731.672958, "lane": "observe", "kind": "snapshot", "t0": 2156183723.426708, "dur": 8.246249675750732, "epoch": 24, "changed": false, "ax_ms": 7.459208011627197}
+{"t": 2156183765.35375, "lane": "observe", "kind": "snapshot", "t0": 2156183757.154708, "dur": 8.199042320251465, "epoch": 24, "changed": false, "ax_ms": 7.451541423797607}
+{"t": 2156183799.231541, "lane": "observe", "kind": "snapshot", "t0": 2156183792.160583, "dur": 7.070958137512207, "epoch": 25, "n": 27, "ax_ms": 6.442249774932861, "app": "arena", "changed": true}
+{"t": 2156183833.456666, "lane": "observe", "kind": "snapshot", "t0": 2156183825.97075, "dur": 7.4859161376953125, "epoch": 25, "changed": false, "ax_ms": 6.747790813446045}
+{"t": 2156183936.311916, "lane": "observe", "kind": "snapshot", "t0": 2156183928.393208, "dur": 7.918707847595215, "epoch": 25, "changed": false, "ax_ms": 6.917041778564453}
+{"t": 2156183973.210125, "lane": "observe", "kind": "snapshot", "t0": 2156183962.271291, "dur": 10.938834190368652, "epoch": 25, "changed": false, "ax_ms": 9.844624996185303}
+{"t": 2156184008.669958, "lane": "observe", "kind": "snapshot", "t0": 2156183998.460291, "dur": 10.209667205810547, "epoch": 25, "changed": false, "ax_ms": 9.486250400543213}
+{"t": 2156184043.815125, "lane": "observe", "kind": "snapshot", "t0": 2156184034.064458, "dur": 9.750667095184326, "epoch": 25, "changed": false, "ax_ms": 8.851292133331299}
+{"t": 2156184081.0685, "lane": "observe", "kind": "snapshot", "t0": 2156184069.565333, "dur": 11.503167152404785, "epoch": 25, "changed": false, "ax_ms": 10.600624561309814}
+{"t": 2156184243.152875, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 21, "snapshots": 21, "ui": 1, "calls": 13}
+{"t": 2156184695.498541, "lane": "listen", "kind": "audio_play", "speech_start": 2156184693.660916, "speech_end": 2156186993.660916, "source": "file"}
+{"t": 2156184695.711666, "lane": "listen", "kind": "task_new", "task": 138}
+{"t": 2156184695.720125, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156185135.506666, "lane": "listen", "kind": "vad_silence", "speech_end": 2156185073.660916}
+{"t": 2156185155.347666, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156185244.40925, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 13}
+{"t": 2156185574.979041, "lane": "listen", "kind": "vad_silence", "speech_end": 2156185513.660916}
+{"t": 2156185689.408166, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 138, "covered": 2156185693.660916}
+{"t": 2156185689.514208, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 138, "covered": 2156185693.660916}
+{"t": 2156185689.564416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click ref", "task": 138, "covered": 2156185693.660916}
+{"t": 2156185689.683416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refre", "task": 138, "covered": 2156185693.660916}
+{"t": 2156185689.752458, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh", "task": 138, "covered": 2156185693.660916}
+{"t": 2156185697.456958, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh.", "task": 138, "covered": 2156185693.660916}
+{"t": 2156185735.374916, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156185742.573083, "lane": "observe", "kind": "snapshot", "t0": 2156185732.961708, "dur": 9.611374855041504, "epoch": 25, "changed": false, "ax_ms": 8.96274995803833}
+{"t": 2156185766.754666, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click refresh.", "task": 138, "covered": 2156185693.660916}
+{"t": 2156185782.219916, "lane": "listen", "kind": "finalize", "t0": 2156185663.829708, "dur": 118.39020776748657, "task": 138}
+{"t": 2156185834.910125, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 14}
+{"t": 2156185834.914166, "lane": "infer", "kind": "start", "task": 138, "version": 5, "spec": true, "epoch": 25, "prep_ms": 0.08229207992553711, "turn": 0}
+{"t": 2156186244.595958, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 1, "snapshots": 1, "ui": 0, "calls": 14}
+{"t": 2156186670.717958, "lane": "infer", "kind": "first_cmd", "task": 138, "ttft": 774.6835422515869}
+{"t": 2156186670.721083, "lane": "infer", "kind": "cmd", "task": 138, "cmd": {"a": "click", "id": "h4b", "l": "Refresh"}, "version": 5}
+{"t": 2156186670.725791, "lane": "infer", "kind": "held", "task": 138, "cmd": {"a": "click", "id": "h4b", "l": "Refresh"}}
+{"t": 2156186731.637541, "lane": "observe", "kind": "snapshot", "t0": 2156186717.983791, "dur": 13.653749942779541, "epoch": 25, "changed": false, "ax_ms": 12.613958835601807}
+{"t": 2156186738.799083, "lane": "infer", "kind": "cmd", "task": 138, "cmd": {"a": "done"}, "version": 5}
+{"t": 2156186738.807666, "lane": "infer", "kind": "held", "task": 138, "cmd": {"a": "done"}}
+{"t": 2156186743.638541, "lane": "infer", "kind": "stream", "t0": 2156185835.355166, "dur": 908.2833752632141, "task": 138, "ttft": 774.6835422515869, "usage": {"input_tokens": 1524, "cache_read_input_tokens": 0, "output_tokens": 21}, "n_cmds": 2, "cost": 0.0, "spec": true}
+{"t": 2156186753.229333, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually", "task": 138, "covered": 2156186753.660916}
+{"t": 2156186753.313666, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually,", "task": 138, "covered": 2156186753.660916}
+{"t": 2156186899.634541, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 15}
+{"t": 2156186899.644916, "lane": "infer", "kind": "start", "task": 138, "version": 6, "spec": true, "epoch": 25, "prep_ms": 0.20116662979125977, "turn": 0}
+{"t": 2156187055.29, "lane": "listen", "kind": "vad_silence", "speech_end": 2156186993.660916}
+{"t": 2156187168.136666, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, cl", "task": 138, "covered": 2156187173.660916}
+{"t": 2156187168.260125, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 7}
+{"t": 2156187168.846625, "lane": "infer", "kind": "stream", "t0": 2156186900.581958, "dur": 268.26466703414917, "task": 138, "cancelled": true, "ttft": null}
+{"t": 2156187169.87725, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, click", "task": 138, "covered": 2156187173.660916}
+{"t": 2156187170.020041, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, click Ar", "task": 138, "covered": 2156187173.660916}
+{"t": 2156187170.077666, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, click Arch", "task": 138, "covered": 2156187173.660916}
+{"t": 2156187229.006375, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click refresh. actually., click archive.", "task": 138, "covered": 2156187173.660916}
+{"t": 2156187244.2105, "lane": "listen", "kind": "finalize", "t0": 2156187143.895291, "dur": 100.31520891189575, "task": 138}
+{"t": 2156187244.233291, "lane": "listen", "kind": "commit", "task": 138, "text": "Click refresh. actually., click archive.", "why": "vad", "speech_end": 2156186993.660916, "held": 2}
+{"t": 2156187244.3825, "lane": "infer", "kind": "fastpath", "task": 138, "via": "macro", "n": 2}
+{"t": 2156187244.721916, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 1, "ui": 0, "calls": 15}
+{"t": 2156187245.61925, "lane": "execute", "kind": "act", "t0": 2156187244.472458, "dur": 1.146791934967041, "task": 138, "cmd": {"a": "click", "id": "kay", "l": "Archive"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 0.9177083969116211, "t_emit": 2156187244.386791, "t_exec": 2156187245.480416}
+{"t": 2156187245.651666, "lane": "execute", "kind": "task_done", "task": 138, "status": "done", "via": "macro", "text": "Click refresh. actually., click archive.", "speech_end": 2156186993.660916, "t_commit": 2156187244.2285, "t_first_action": 2156187245.480416, "llm_calls": 2, "llm_cancelled": 1, "cost": 0.0, "ttfts": [774.6835422515869], "ok": 1, "stale": 0, "first_action_latency": 251.81949996948242}
+{"t": 2156187250.015291, "lane": "observe", "kind": "snapshot", "t0": 2156187245.673916, "dur": 4.341375350952148, "epoch": 25, "changed": false, "ax_ms": 4.05354118347168}
+{"t": 2156188245.323958, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 1, "ui": 0, "calls": 15}
+{"t": 2156189245.917416, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 15}
+{"t": 2156190247.120166, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 15}
+{"t": 2156191248.311833, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 15}
+{"t": 2156191260.500416, "lane": "observe", "kind": "snapshot", "t0": 2156191250.351791, "dur": 10.148624897003174, "epoch": 26, "n": 27, "ax_ms": 9.452000141143799, "app": "arena", "changed": true}
+{"t": 2156191297.714875, "lane": "observe", "kind": "snapshot", "t0": 2156191285.849291, "dur": 11.865584373474121, "epoch": 26, "changed": false, "ax_ms": 11.231082916259766}
+{"t": 2156191331.402083, "lane": "observe", "kind": "snapshot", "t0": 2156191323.446083, "dur": 7.955999851226807, "epoch": 26, "changed": false, "ax_ms": 7.295374870300293}
+{"t": 2156191364.821125, "lane": "observe", "kind": "snapshot", "t0": 2156191357.021958, "dur": 7.799167156219482, "epoch": 26, "changed": false, "ax_ms": 7.106332778930664}
+{"t": 2156192249.341083, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 4, "snapshots": 4, "ui": 1, "calls": 15}
+{"t": 2156193250.51275, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 15}
+{"t": 2156194250.80425, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 15}
+{"t": 2156195251.355208, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 15}
+{"t": 2156195392.89775, "lane": "observe", "kind": "snapshot", "t0": 2156195382.114833, "dur": 10.782917022705078, "epoch": 27, "n": 27, "ax_ms": 10.114583015441895, "app": "arena", "changed": true}
+{"t": 2156195432.173583, "lane": "observe", "kind": "snapshot", "t0": 2156195418.003291, "dur": 14.170291900634766, "epoch": 27, "changed": false, "ax_ms": 13.503915786743164}
+{"t": 2156195466.76275, "lane": "observe", "kind": "snapshot", "t0": 2156195458.287416, "dur": 8.475334167480469, "epoch": 27, "changed": false, "ax_ms": 7.780208110809326}
+{"t": 2156195500.823, "lane": "observe", "kind": "snapshot", "t0": 2156195492.915041, "dur": 7.907958984375, "epoch": 27, "changed": false, "ax_ms": 7.231584072113037}
+{"t": 2156195715.161583, "lane": "listen", "kind": "audio_play", "speech_start": 2156195713.660916, "speech_end": 2156196993.660916, "source": "file"}
+{"t": 2156195715.34775, "lane": "listen", "kind": "task_new", "task": 139}
+{"t": 2156195715.355166, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156196252.4195, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 4, "snapshots": 4, "ui": 1, "calls": 15}
+{"t": 2156196848.316, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 139, "covered": 2156196853.660916}
+{"t": 2156196848.423416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 139, "covered": 2156196853.660916}
+{"t": 2156196848.540583, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the", "task": 139, "covered": 2156196853.660916}
+{"t": 2156196848.611541, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the exp", "task": 139, "covered": 2156196853.660916}
+{"t": 2156196848.658083, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the export", "task": 139, "covered": 2156196853.660916}
+{"t": 2156196893.25975, "lane": "observe", "kind": "snapshot", "t0": 2156196883.262541, "dur": 9.997209072113037, "epoch": 27, "changed": false, "ax_ms": 9.098875045776367}
+{"t": 2156196994.968541, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 16}
+{"t": 2156196994.976833, "lane": "infer", "kind": "start", "task": 139, "version": 5, "spec": true, "epoch": 27, "prep_ms": 0.17137527465820312, "turn": 0}
+{"t": 2156197035.349291, "lane": "listen", "kind": "vad_silence", "speech_end": 2156196973.660916}
+{"t": 2156197148.311333, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the export button", "task": 139, "covered": 2156197153.660916}
+{"t": 2156197148.460083, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 8}
+{"t": 2156197148.861458, "lane": "infer", "kind": "stream", "t0": 2156196995.755416, "dur": 153.10604190826416, "task": 139, "cancelled": true, "ttft": null}
+{"t": 2156197149.478, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the export button.", "task": 139, "covered": 2156197153.660916}
+{"t": 2156197219.336125, "lane": "listen", "kind": "stt", "stt": "final", "text": "you. Click the export button.", "task": 139, "covered": 2156197153.660916}
+{"t": 2156197234.628041, "lane": "listen", "kind": "finalize", "t0": 2156197124.3315, "dur": 110.2965407371521, "task": 139}
+{"t": 2156197234.640416, "lane": "listen", "kind": "commit", "task": 139, "text": "you. Click the export button.", "why": "vad", "speech_end": 2156196973.660916, "held": 0}
+{"t": 2156197234.754541, "lane": "infer", "kind": "fastpath_miss", "task": 139, "text": "you. Click the export button.", "app": "arena", "n": 27, "age": 342.2406668663025}
+{"t": 2156197234.881208, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 17}
+{"t": 2156197234.884291, "lane": "infer", "kind": "start", "task": 139, "version": 7, "spec": false, "epoch": 27, "prep_ms": 0.07458305358886719, "turn": 0}
+{"t": 2156197252.581666, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 1, "ui": 0, "calls": 17}
+{"t": 2156197267.725875, "lane": "observe", "kind": "snapshot", "t0": 2156197261.665833, "dur": 6.060041904449463, "epoch": 27, "changed": false, "ax_ms": 5.696875095367432}
+{"t": 2156197873.430166, "lane": "infer", "kind": "first_cmd", "task": 139, "ttft": 577.3923330307007}
+{"t": 2156197873.437958, "lane": "infer", "kind": "cmd", "task": 139, "cmd": {"a": "click", "id": "cks", "l": "Export"}, "version": 7}
+{"t": 2156197873.461, "lane": "infer", "kind": "cmd", "task": 139, "cmd": {"a": "done"}, "version": 7}
+{"t": 2156197876.056833, "lane": "execute", "kind": "act", "t0": 2156197873.602375, "dur": 2.4544577598571777, "task": 139, "cmd": {"a": "click", "id": "cks", "l": "Export"}, "ok": true, "stale": null, "moved": 450.0, "resolve_ms": 1.252708911895752, "t_emit": 2156197873.413666, "t_exec": 2156197875.571666}
+{"t": 2156197876.071, "lane": "stats", "kind": "counter", "name": "followed_moved_target", "value": 2}
+{"t": 2156197876.129083, "lane": "execute", "kind": "task_done", "task": 139, "status": "done", "via": "model", "text": "you. Click the export button.", "speech_end": 2156196973.660916, "t_commit": 2156197234.638125, "t_first_action": 2156197875.571666, "llm_calls": 2, "llm_cancelled": 1, "cost": 0.0, "ttfts": [577.3923330307007], "ok": 1, "stale": 0, "first_action_latency": 901.910749912262}
+{"t": 2156197876.859375, "lane": "infer", "kind": "stream", "t0": 2156197235.317458, "dur": 641.541916847229, "task": 139, "cancelled": true, "ttft": 577.3923330307007}
+{"t": 2156197885.077708, "lane": "observe", "kind": "snapshot", "t0": 2156197876.655041, "dur": 8.422666549682617, "epoch": 27, "changed": false, "ax_ms": 7.770750045776367}
+{"t": 2156198253.428791, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 1, "snapshots": 2, "ui": 0, "calls": 17}
+{"t": 2156199254.579375, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 17}
+{"t": 2156200255.421291, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 17}
+{"t": 2156200855.321625, "lane": "listen", "kind": "audio_play", "speech_start": 2156200853.660916, "speech_end": 2156201613.660916, "source": "file"}
+{"t": 2156200855.514, "lane": "listen", "kind": "task_new", "task": 140}
+{"t": 2156200855.522791, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156201256.549083, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 17}
+{"t": 2156201675.471666, "lane": "listen", "kind": "vad_silence", "speech_end": 2156201613.660916}
+{"t": 2156201786.734291, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 140, "covered": 2156201793.660916}
+{"t": 2156201786.871625, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 140, "covered": 2156201793.660916}
+{"t": 2156201786.9125, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click reply", "task": 140, "covered": 2156201793.660916}
+{"t": 2156201794.110416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click reply.", "task": 140, "covered": 2156201793.660916}
+{"t": 2156201832.747958, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click reply.", "task": 140, "covered": 2156201793.660916}
+{"t": 2156201848.249958, "lane": "listen", "kind": "finalize", "t0": 2156201764.013, "dur": 84.23695802688599, "task": 140}
+{"t": 2156201848.266916, "lane": "listen", "kind": "commit", "task": 140, "text": "Click reply.", "why": "vad", "speech_end": 2156201613.660916, "held": 0}
+{"t": 2156201848.42025, "lane": "infer", "kind": "fastpath", "task": 140, "via": "reflex", "n": 2}
+{"t": 2156201849.59925, "lane": "execute", "kind": "act", "t0": 2156201848.458166, "dur": 1.1410837173461914, "task": 140, "cmd": {"a": "click", "id": "am3", "l": "Reply"}, "ok": false, "stale": "occluded", "moved": 0.0, "resolve_ms": null, "t_emit": 2156201848.421916, "t_exec": null}
+{"t": 2156201849.6085, "lane": "stats", "kind": "counter", "name": "dropped_stale_ui", "value": 2}
+{"t": 2156201858.277833, "lane": "observe", "kind": "snapshot", "t0": 2156201849.612083, "dur": 8.66575002670288, "epoch": 28, "n": 29, "ax_ms": 8.133917331695557, "app": "arena", "changed": true}
+{"t": 2156201858.342083, "lane": "execute", "kind": "drop", "task": 140, "cmd": {"a": "done"}, "reason": "stale_intent"}
+{"t": 2156201858.344083, "lane": "stats", "kind": "counter", "name": "dropped_stale_intent", "value": 2}
+{"t": 2156201858.47525, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 18}
+{"t": 2156201858.477208, "lane": "infer", "kind": "start", "task": 140, "version": 5, "spec": false, "epoch": 28, "prep_ms": 0.052165985107421875, "turn": 1}
+{"t": 2156201892.199583, "lane": "observe", "kind": "snapshot", "t0": 2156201883.876541, "dur": 8.323041915893555, "epoch": 28, "changed": false, "ax_ms": 7.609125137329102}
+{"t": 2156202257.897208, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 2, "ui": 1, "calls": 18}
+{"t": 2156202559.262666, "lane": "infer", "kind": "first_cmd", "task": 140, "ttft": 640.5975408554077}
+{"t": 2156202559.268791, "lane": "infer", "kind": "cmd", "task": 140, "cmd": {"a": "click", "id": "a2z", "l": "Dismiss"}, "version": 5}
+{"t": 2156202560.970583, "lane": "execute", "kind": "act", "t0": 2156202559.418791, "dur": 1.5517921447753906, "task": 140, "cmd": {"a": "click", "id": "a2z", "l": "Dismiss"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 1.134458065032959, "t_emit": 2156202559.250541, "t_exec": 2156202560.782875}
+{"t": 2156202567.788291, "lane": "observe", "kind": "snapshot", "t0": 2156202561.011833, "dur": 6.776457786560059, "epoch": 28, "changed": false, "ax_ms": 6.281958103179932}
+{"t": 2156202619.112916, "lane": "infer", "kind": "cmd", "task": 140, "cmd": {"a": "click", "id": "am3", "l": "Reply"}, "version": 5}
+{"t": 2156202619.126083, "lane": "infer", "kind": "cmd", "task": 140, "cmd": {"a": "done"}, "version": 5}
+{"t": 2156202625.028833, "lane": "infer", "kind": "stream", "t0": 2156201859.172875, "dur": 765.8559579849243, "task": 140, "ttft": 640.5975408554077, "usage": {"input_tokens": 1611, "cache_read_input_tokens": 0, "output_tokens": 36}, "n_cmds": 3, "cost": 0.0, "spec": false}
+{"t": 2156202625.578916, "lane": "execute", "kind": "act", "t0": 2156202619.209541, "dur": 6.369375228881836, "task": 140, "cmd": {"a": "click", "id": "am3", "l": "Reply"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 5.73804235458374, "t_emit": 2156202619.103375, "t_exec": 2156202625.172791}
+{"t": 2156202625.749541, "lane": "execute", "kind": "task_done", "task": 140, "status": "done", "via": "model", "text": "Click reply.", "speech_end": 2156201613.660916, "t_commit": 2156201848.2645, "t_first_action": 2156202560.782875, "llm_calls": 1, "llm_cancelled": 0, "cost": 0.0, "ttfts": [640.5975408554077], "ok": 2, "stale": 1, "first_action_latency": 947.1219592094421}
+{"t": 2156202634.288958, "lane": "observe", "kind": "snapshot", "t0": 2156202625.883333, "dur": 8.405624866485596, "epoch": 29, "n": 27, "ax_ms": 7.8892502784729, "app": "arena", "changed": true}
+{"t": 2156202670.426041, "lane": "observe", "kind": "snapshot", "t0": 2156202660.426083, "dur": 9.999958038330078, "epoch": 30, "n": 27, "ax_ms": 9.259999752044678, "app": "arena", "changed": true}
+{"t": 2156202706.141375, "lane": "observe", "kind": "snapshot", "t0": 2156202695.876333, "dur": 10.265041828155518, "epoch": 30, "changed": false, "ax_ms": 9.064125061035156}
+{"t": 2156203258.732958, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 2, "snapshots": 4, "ui": 2, "calls": 18}
+{"t": 2156204055.19725, "lane": "listen", "kind": "audio_play", "speech_start": 2156204053.660916, "speech_end": 2156205073.660916, "source": "file"}
+{"t": 2156204055.298416, "lane": "listen", "kind": "task_new", "task": 141}
+{"t": 2156204055.302333, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156204260.043041, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 18}
+{"t": 2156204750.131208, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 141, "covered": 2156204753.660916}
+{"t": 2156204750.323375, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 141, "covered": 2156204753.660916}
+{"t": 2156204750.491875, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the", "task": 141, "covered": 2156204753.660916}
+{"t": 2156204895.908083, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 19}
+{"t": 2156204895.916458, "lane": "infer", "kind": "start", "task": 141, "version": 3, "spec": true, "epoch": 30, "prep_ms": 0.17412471771240234, "turn": 0}
+{"t": 2156205135.137166, "lane": "listen", "kind": "vad_silence", "speech_end": 2156205073.660916}
+{"t": 2156205247.708708, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the save", "task": 141, "covered": 2156205253.660916}
+{"t": 2156205247.87, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 9}
+{"t": 2156205248.259708, "lane": "infer", "kind": "stream", "t0": 2156204897.14675, "dur": 351.11295795440674, "task": 141, "cancelled": true, "ttft": null}
+{"t": 2156205248.3565, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the save button", "task": 141, "covered": 2156205253.660916}
+{"t": 2156205260.970125, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 19}
+{"t": 2156205309.815, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click the save button", "task": 141, "covered": 2156205253.660916}
+{"t": 2156205325.485625, "lane": "listen", "kind": "finalize", "t0": 2156205224.835333, "dur": 100.65029191970825, "task": 141}
+{"t": 2156205325.529541, "lane": "listen", "kind": "commit", "task": 141, "text": "Click the save button", "why": "vad", "speech_end": 2156205073.660916, "held": 0}
+{"t": 2156205325.713875, "lane": "infer", "kind": "fastpath", "task": 141, "via": "reflex", "n": 2}
+{"t": 2156205326.841166, "lane": "execute", "kind": "act", "t0": 2156205325.762333, "dur": 1.0788331031799316, "task": 141, "cmd": {"a": "click", "id": "bma", "l": "Save"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 0.6043338775634766, "t_emit": 2156205325.715541, "t_exec": 2156205326.648875}
+{"t": 2156205326.910458, "lane": "execute", "kind": "task_done", "task": 141, "status": "done", "via": "reflex", "text": "Click the save button", "speech_end": 2156205073.660916, "t_commit": 2156205325.523, "t_first_action": 2156205326.648875, "llm_calls": 1, "llm_cancelled": 1, "cost": 0.0, "ttfts": [], "ok": 1, "stale": 0, "first_action_latency": 252.9879593849182}
+{"t": 2156205330.973916, "lane": "observe", "kind": "snapshot", "t0": 2156205326.945708, "dur": 4.028208255767822, "epoch": 31, "n": 27, "ax_ms": 3.747957706451416, "app": "arena", "changed": true}
+{"t": 2156205363.424208, "lane": "observe", "kind": "snapshot", "t0": 2156205357.172458, "dur": 6.2517499923706055, "epoch": 32, "n": 27, "ax_ms": 5.72112512588501, "app": "arena", "changed": true}
+{"t": 2156205396.192458, "lane": "observe", "kind": "snapshot", "t0": 2156205389.569458, "dur": 6.623000144958496, "epoch": 32, "changed": false, "ax_ms": 6.195957660675049}
+{"t": 2156205518.157375, "lane": "observe", "kind": "snapshot", "t0": 2156205509.944541, "dur": 8.212833881378174, "epoch": 32, "changed": false, "ax_ms": 7.6791253089904785}
+{"t": 2156205554.417041, "lane": "observe", "kind": "snapshot", "t0": 2156205544.028375, "dur": 10.388665676116943, "epoch": 32, "changed": false, "ax_ms": 9.63562536239624}
+{"t": 2156205589.007666, "lane": "observe", "kind": "snapshot", "t0": 2156205579.581458, "dur": 9.426208019256592, "epoch": 32, "changed": false, "ax_ms": 8.814791202545166}
+{"t": 2156205625.799625, "lane": "observe", "kind": "snapshot", "t0": 2156205614.245583, "dur": 11.554041862487793, "epoch": 32, "changed": false, "ax_ms": 10.782459259033203}
+{"t": 2156205665.126666, "lane": "observe", "kind": "snapshot", "t0": 2156205651.408208, "dur": 13.71845817565918, "epoch": 32, "changed": false, "ax_ms": 12.914417266845703}
+{"t": 2156205700.439958, "lane": "observe", "kind": "snapshot", "t0": 2156205690.734208, "dur": 9.705749988555908, "epoch": 32, "changed": false, "ax_ms": 8.649750232696533}
+{"t": 2156205735.714833, "lane": "observe", "kind": "snapshot", "t0": 2156205726.386916, "dur": 9.327916622161865, "epoch": 32, "changed": false, "ax_ms": 8.368582725524902}
+{"t": 2156205792.285625, "lane": "observe", "kind": "snapshot", "t0": 2156205781.571708, "dur": 10.713916778564453, "epoch": 32, "changed": false, "ax_ms": 9.87975025177002}
+{"t": 2156205833.290583, "lane": "observe", "kind": "snapshot", "t0": 2156205817.537416, "dur": 15.753167152404785, "epoch": 32, "changed": false, "ax_ms": 14.732249736785889}
+{"t": 2156205868.124166, "lane": "observe", "kind": "snapshot", "t0": 2156205859.421833, "dur": 8.702332973480225, "epoch": 32, "changed": false, "ax_ms": 7.894999980926514}
+{"t": 2156205901.801875, "lane": "observe", "kind": "snapshot", "t0": 2156205893.681041, "dur": 8.120834350585938, "epoch": 32, "changed": false, "ax_ms": 7.252959251403809}
+{"t": 2156205939.422333, "lane": "observe", "kind": "snapshot", "t0": 2156205927.906958, "dur": 11.515374660491943, "epoch": 32, "changed": false, "ax_ms": 10.100625038146973}
+{"t": 2156205976.571666, "lane": "observe", "kind": "snapshot", "t0": 2156205965.55375, "dur": 11.017915725708008, "epoch": 32, "changed": false, "ax_ms": 9.5999174118042}
+{"t": 2156206013.766791, "lane": "observe", "kind": "snapshot", "t0": 2156206002.709125, "dur": 11.057665824890137, "epoch": 32, "changed": false, "ax_ms": 10.229084014892578}
+{"t": 2156206050.541375, "lane": "observe", "kind": "snapshot", "t0": 2156206040.070625, "dur": 10.470750331878662, "epoch": 32, "changed": false, "ax_ms": 9.706707954406738}
+{"t": 2156206134.40025, "lane": "observe", "kind": "snapshot", "t0": 2156206126.001708, "dur": 8.398541927337646, "epoch": 32, "changed": false, "ax_ms": 7.6118340492248535}
+{"t": 2156206167.665458, "lane": "observe", "kind": "snapshot", "t0": 2156206160.336208, "dur": 7.329250335693359, "epoch": 32, "changed": false, "ax_ms": 6.752583026885986}
+{"t": 2156206205.984583, "lane": "observe", "kind": "snapshot", "t0": 2156206194.345, "dur": 11.639583110809326, "epoch": 33, "n": 27, "ax_ms": 10.903625011444092, "app": "arena", "changed": true}
+{"t": 2156206241.604041, "lane": "observe", "kind": "snapshot", "t0": 2156206231.2905, "dur": 10.313540935516357, "epoch": 33, "changed": false, "ax_ms": 9.360249996185303}
+{"t": 2156206261.125083, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 21, "snapshots": 22, "ui": 3, "calls": 19}
+{"t": 2156206276.30275, "lane": "observe", "kind": "snapshot", "t0": 2156206267.207083, "dur": 9.095666885375977, "epoch": 33, "changed": false, "ax_ms": 8.268499851226807}
+{"t": 2156207095.162708, "lane": "listen", "kind": "audio_play", "speech_start": 2156207093.660916, "speech_end": 2156208113.660916, "source": "file"}
+{"t": 2156207095.374208, "lane": "listen", "kind": "task_new", "task": 142}
+{"t": 2156207095.384708, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156207261.989583, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 1, "snapshots": 1, "ui": 0, "calls": 19}
+{"t": 2156208175.31375, "lane": "listen", "kind": "vad_silence", "speech_end": 2156208113.660916}
+{"t": 2156208209.373791, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Ar", "task": 142, "covered": 2156208213.660916}
+{"t": 2156208209.490416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Arch", "task": 142, "covered": 2156208213.660916}
+{"t": 2156208209.610916, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Archive", "task": 142, "covered": 2156208213.660916}
+{"t": 2156208209.6775, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Archive this", "task": 142, "covered": 2156208213.660916}
+{"t": 2156208263.179, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 19}
+{"t": 2156208286.090875, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Archive this email", "task": 142, "covered": 2156208293.660916}
+{"t": 2156208286.192416, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Archive this email.", "task": 142, "covered": 2156208293.660916}
+{"t": 2156208337.014625, "lane": "listen", "kind": "stt", "stt": "final", "text": "Archive this email.", "task": 142, "covered": 2156208293.660916}
+{"t": 2156208352.528791, "lane": "listen", "kind": "finalize", "t0": 2156208263.810333, "dur": 88.71845817565918, "task": 142}
+{"t": 2156208352.546708, "lane": "listen", "kind": "commit", "task": 142, "text": "Archive this email.", "why": "vad", "speech_end": 2156208113.660916, "held": 0}
+{"t": 2156208352.656291, "lane": "infer", "kind": "fastpath", "task": 142, "via": "macro", "n": 2}
+{"t": 2156208358.245833, "lane": "execute", "kind": "act", "t0": 2156208352.709708, "dur": 5.5361247062683105, "task": 142, "cmd": {"a": "click", "id": "kay", "l": "Archive"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 5.141458988189697, "t_emit": 2156208352.659166, "t_exec": 2156208357.938083}
+{"t": 2156208358.371166, "lane": "execute", "kind": "task_done", "task": 142, "status": "done", "via": "macro", "text": "Archive this email.", "speech_end": 2156208113.660916, "t_commit": 2156208352.5435, "t_first_action": 2156208357.938083, "llm_calls": 0, "llm_cancelled": 0, "cost": 0.0, "ttfts": [], "ok": 1, "stale": 0, "first_action_latency": 244.27716732025146}
+{"t": 2156208362.83225, "lane": "observe", "kind": "snapshot", "t0": 2156208358.407458, "dur": 4.424792289733887, "epoch": 33, "changed": false, "ax_ms": 4.0850419998168945}
+{"t": 2156209132.962625, "lane": "observe", "kind": "snapshot", "t0": 2156209119.837541, "dur": 13.125083923339844, "epoch": 34, "n": 27, "ax_ms": 12.424958229064941, "app": "arena", "changed": true}
+{"t": 2156209167.626541, "lane": "observe", "kind": "snapshot", "t0": 2156209158.103, "dur": 9.52354097366333, "epoch": 34, "changed": false, "ax_ms": 8.808332920074463}
+{"t": 2156209202.027833, "lane": "observe", "kind": "snapshot", "t0": 2156209192.761916, "dur": 9.26591682434082, "epoch": 34, "changed": false, "ax_ms": 8.589499950408936}
+{"t": 2156209241.709583, "lane": "observe", "kind": "snapshot", "t0": 2156209227.187333, "dur": 14.522249698638916, "epoch": 35, "n": 27, "ax_ms": 13.717999935150146, "app": "arena", "changed": true}
+{"t": 2156209263.6075, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 5, "snapshots": 5, "ui": 2, "calls": 19}
+{"t": 2156209278.353916, "lane": "observe", "kind": "snapshot", "t0": 2156209267.130791, "dur": 11.223124980926514, "epoch": 35, "changed": false, "ax_ms": 10.50333309173584}
+{"t": 2156209313.821791, "lane": "observe", "kind": "snapshot", "t0": 2156209304.4905, "dur": 9.331291198730469, "epoch": 35, "changed": false, "ax_ms": 8.59137487411499}
+{"t": 2156210134.8475, "lane": "listen", "kind": "audio_play", "speech_start": 2156210133.660916, "speech_end": 2156211313.660916, "source": "file"}
+{"t": 2156210134.947333, "lane": "listen", "kind": "task_new", "task": 143}
+{"t": 2156210134.951166, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156210264.407, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 2, "ui": 0, "calls": 19}
+{"t": 2156211249.112833, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn", "task": 143, "covered": 2156211253.660916}
+{"t": 2156211249.362375, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on", "task": 143, "covered": 2156211253.660916}
+{"t": 2156211249.554833, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Not", "task": 143, "covered": 2156211253.660916}
+{"t": 2156211264.802083, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 19}
+{"t": 2156211354.938458, "lane": "listen", "kind": "vad_silence", "speech_end": 2156211293.660916}
+{"t": 2156211395.588458, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 20}
+{"t": 2156211395.597333, "lane": "infer", "kind": "start", "task": 143, "version": 3, "spec": true, "epoch": 35, "prep_ms": 0.17479181289672852, "turn": 0}
+{"t": 2156211468.037291, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Notify", "task": 143, "covered": 2156211473.660916}
+{"t": 2156211468.119041, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 10}
+{"t": 2156211468.343416, "lane": "infer", "kind": "stream", "t0": 2156211396.42325, "dur": 71.920166015625, "task": 143, "cancelled": true, "ttft": null}
+{"t": 2156211468.487666, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Notify Me", "task": 143, "covered": 2156211473.660916}
+{"t": 2156211468.649083, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Turn on Notify Me.", "task": 143, "covered": 2156211473.660916}
+{"t": 2156211525.399916, "lane": "listen", "kind": "stt", "stt": "final", "text": "Turn on Notify Me.", "task": 143, "covered": 2156211473.660916}
+{"t": 2156211540.800041, "lane": "listen", "kind": "finalize", "t0": 2156211444.853958, "dur": 95.94608306884766, "task": 143}
+{"t": 2156211540.817541, "lane": "listen", "kind": "commit", "task": 143, "text": "Turn on Notify Me.", "why": "vad", "speech_end": 2156211293.660916, "held": 0}
+{"t": 2156211541.021708, "lane": "infer", "kind": "fastpath", "task": 143, "via": "reflex", "n": 2}
+{"t": 2156211542.685875, "lane": "execute", "kind": "act", "t0": 2156211541.138375, "dur": 1.5475001335144043, "task": 143, "cmd": {"a": "click", "id": "a2b", "l": "Notify me"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 1.0804996490478516, "t_emit": 2156211541.026041, "t_exec": 2156211542.554541}
+{"t": 2156211542.719166, "lane": "execute", "kind": "task_done", "task": 143, "status": "done", "via": "reflex", "text": "Turn on Notify Me.", "speech_end": 2156211293.660916, "t_commit": 2156211540.814833, "t_first_action": 2156211542.554541, "llm_calls": 1, "llm_cancelled": 1, "cost": 0.0, "ttfts": [], "ok": 1, "stale": 0, "first_action_latency": 248.8936252593994}
+{"t": 2156211546.608333, "lane": "observe", "kind": "snapshot", "t0": 2156211542.743583, "dur": 3.8647499084472656, "epoch": 35, "changed": false, "ax_ms": 3.5649590492248535}
+{"t": 2156212265.351166, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 1, "ui": 0, "calls": 20}
+{"t": 2156213266.569166, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 20}
+{"t": 2156214267.796958, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 20}
+{"t": 2156215268.849666, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 20}
+{"t": 2156215576.405958, "lane": "observe", "kind": "snapshot", "t0": 2156215564.89, "dur": 11.515958309173584, "epoch": 36, "n": 27, "ax_ms": 10.755958080291748, "app": "arena", "changed": true}
+{"t": 2156215614.395458, "lane": "observe", "kind": "snapshot", "t0": 2156215601.742458, "dur": 12.653000354766846, "epoch": 36, "changed": false, "ax_ms": 12.023791790008545}
+{"t": 2156215648.764916, "lane": "observe", "kind": "snapshot", "t0": 2156215640.405791, "dur": 8.359125137329102, "epoch": 36, "changed": false, "ax_ms": 7.673999786376953}
+{"t": 2156215683.223916, "lane": "observe", "kind": "snapshot", "t0": 2156215674.736125, "dur": 8.487791061401367, "epoch": 36, "changed": false, "ax_ms": 7.8559160232543945}
+{"t": 2156216270.000416, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 4, "snapshots": 4, "ui": 1, "calls": 20}
+{"t": 2156217270.601208, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 20}
+{"t": 2156218271.478583, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 20}
+{"t": 2156218734.397708, "lane": "listen", "kind": "audio_play", "speech_start": 2156218733.660916, "speech_end": 2156221033.660916, "source": "file"}
+{"t": 2156218734.601041, "lane": "listen", "kind": "task_new", "task": 144}
+{"t": 2156218734.6115, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156219229.501625, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "En", "task": 144, "covered": 2156219233.660916}
+{"t": 2156219257.712041, "lane": "observe", "kind": "snapshot", "t0": 2156219248.5865, "dur": 9.125540733337402, "epoch": 37, "n": 27, "ax_ms": 8.403082847595215, "app": "arena", "changed": true}
+{"t": 2156219271.7755, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 1, "ui": 1, "calls": 20}
+{"t": 2156219292.583666, "lane": "observe", "kind": "snapshot", "t0": 2156219282.823833, "dur": 9.759832859039307, "epoch": 37, "changed": false, "ax_ms": 8.570208072662354}
+{"t": 2156220187.151916, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter", "task": 144, "covered": 2156220193.660916}
+{"t": 2156220187.308458, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello", "task": 144, "covered": 2156220193.660916}
+{"t": 2156220187.436333, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World", "task": 144, "covered": 2156220193.660916}
+{"t": 2156220187.54875, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in", "task": 144, "covered": 2156220193.660916}
+{"t": 2156220187.618958, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the", "task": 144, "covered": 2156220193.660916}
+{"t": 2156220248.425083, "lane": "observe", "kind": "snapshot", "t0": 2156220236.004125, "dur": 12.420958042144775, "epoch": 37, "changed": false, "ax_ms": 11.867666721343994}
+{"t": 2156220272.239375, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 2, "snapshots": 2, "ui": 0, "calls": 20}
+{"t": 2156220333.518458, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 21}
+{"t": 2156220333.52825, "lane": "infer", "kind": "start", "task": 144, "version": 6, "spec": true, "epoch": 37, "prep_ms": 0.19362497329711914, "turn": 0}
+{"t": 2156221068.42375, "lane": "infer", "kind": "first_cmd", "task": 144, "ttft": 608.249792098999}
+{"t": 2156221068.428208, "lane": "infer", "kind": "cmd", "task": 144, "cmd": {"a": "type", "id": "u5w", "l": "Message body", "text": "Hello World", "enter": false}, "version": 6}
+{"t": 2156221068.433541, "lane": "infer", "kind": "held", "task": 144, "cmd": {"a": "type", "id": "u5w", "l": "Message body", "text": "Hello World", "enter": false}}
+{"t": 2156221068.492125, "lane": "infer", "kind": "cmd", "task": 144, "cmd": {"a": "done"}, "version": 6}
+{"t": 2156221068.494, "lane": "infer", "kind": "held", "task": 144, "cmd": {"a": "done"}}
+{"t": 2156221074.963791, "lane": "listen", "kind": "vad_silence", "speech_end": 2156221013.660916}
+{"t": 2156221075.306791, "lane": "infer", "kind": "stream", "t0": 2156220334.391083, "dur": 740.915708065033, "task": 144, "ttft": 608.249792098999, "usage": {"input_tokens": 1527, "cache_read_input_tokens": 0, "output_tokens": 31}, "n_cmds": 2, "cost": 0.0, "spec": true}
+{"t": 2156221150.430708, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message", "task": 144, "covered": 2156221153.660916}
+{"t": 2156221150.723083, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box", "task": 144, "covered": 2156221153.660916}
+{"t": 2156221150.910625, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box and", "task": 144, "covered": 2156221153.660916}
+{"t": 2156221151.362083, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box and send", "task": 144, "covered": 2156221153.660916}
+{"t": 2156221187.529375, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box and send it", "task": 144, "covered": 2156221193.660916}
+{"t": 2156221187.762916, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Enter Hello World in the message box and send it.", "task": 144, "covered": 2156221193.660916}
+{"t": 2156221206.604541, "lane": "observe", "kind": "snapshot", "t0": 2156221196.239791, "dur": 10.364749908447266, "epoch": 37, "changed": false, "ax_ms": 9.576042175292969}
+{"t": 2156221242.050583, "lane": "observe", "kind": "snapshot", "t0": 2156221231.762166, "dur": 10.288416862487793, "epoch": 37, "changed": false, "ax_ms": 9.261583805084229}
+{"t": 2156221273.147041, "lane": "listen", "kind": "stt", "stt": "final", "text": "Enter Hello World in the message box and send it.", "task": 144, "covered": 2156221193.660916}
+{"t": 2156221273.2885, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 2, "snapshots": 2, "ui": 0, "calls": 21}
+{"t": 2156221288.723041, "lane": "listen", "kind": "finalize", "t0": 2156221163.770541, "dur": 124.9524998664856, "task": 144}
+{"t": 2156221288.741541, "lane": "listen", "kind": "commit", "task": 144, "text": "Enter Hello World in the message box and send it.", "why": "vad", "speech_end": 2156221013.660916, "held": 2}
+{"t": 2156221288.869833, "lane": "infer", "kind": "fastpath_miss", "task": 144, "text": "Enter Hello World in the message box and send it.", "app": "arena", "n": 27, "age": 47.60941696166992}
+{"t": 2156221289.013083, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 22}
+{"t": 2156221289.01575, "lane": "infer", "kind": "start", "task": 144, "version": 11, "spec": false, "epoch": 37, "prep_ms": 0.10587501525878906, "turn": 0}
+{"t": 2156221956.0235, "lane": "infer", "kind": "first_cmd", "task": 144, "ttft": 546.6728749275208}
+{"t": 2156221956.039166, "lane": "infer", "kind": "cmd", "task": 144, "cmd": {"a": "type", "id": "u5w", "l": "Message body", "text": "Hello World", "enter": false}, "version": 11}
+{"t": 2156221956.062041, "lane": "infer", "kind": "cmd", "task": 144, "cmd": {"a": "click", "id": "kax", "l": "Send"}, "version": 11}
+{"t": 2156222008.689541, "lane": "infer", "kind": "cmd", "task": 144, "cmd": {"a": "done"}, "version": 11}
+{"t": 2156222014.098666, "lane": "infer", "kind": "stream", "t0": 2156221289.568708, "dur": 724.5299582481384, "task": 144, "ttft": 546.6728749275208, "usage": {"input_tokens": 1530, "cache_read_input_tokens": 0, "output_tokens": 46}, "n_cmds": 3, "cost": 0.0, "spec": false}
+{"t": 2156222128.932166, "lane": "execute", "kind": "act", "t0": 2156221956.179291, "dur": 172.75287532806396, "task": 144, "cmd": {"a": "type", "id": "u5w", "l": "Message body", "text": "Hello World", "enter": false}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 1.3716249465942383, "t_emit": 2156221956.012458, "t_exec": 2156222128.654458}
+{"t": 2156222147.513666, "lane": "execute", "kind": "act", "t0": 2156222128.962708, "dur": 18.550958156585693, "task": 144, "cmd": {"a": "click", "id": "kax", "l": "Send"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 18.138165950775146, "t_emit": 2156221956.059166, "t_exec": 2156222147.286916}
+{"t": 2156222147.568625, "lane": "execute", "kind": "task_done", "task": 144, "status": "done", "via": "model", "text": "Enter Hello World in the message box and send it.", "speech_end": 2156221013.660916, "t_commit": 2156221288.73875, "t_first_action": 2156222128.654458, "llm_calls": 2, "llm_cancelled": 0, "cost": 0.0, "ttfts": [608.249792098999, 546.6728749275208], "ok": 2, "stale": 0, "first_action_latency": 1114.9935421943665}
+{"t": 2156222161.496125, "lane": "observe", "kind": "snapshot", "t0": 2156222129.043, "dur": 32.453125, "epoch": 38, "n": 27, "ax_ms": 31.659708976745605, "app": "arena", "changed": true}
+{"t": 2156222195.875958, "lane": "observe", "kind": "snapshot", "t0": 2156222186.997958, "dur": 8.877999782562256, "epoch": 38, "changed": false, "ax_ms": 8.173583030700684}
+{"t": 2156222274.384041, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 2, "ui": 1, "calls": 22}
+{"t": 2156222366.591666, "lane": "observe", "kind": "snapshot", "t0": 2156222352.317333, "dur": 14.274333000183105, "epoch": 38, "changed": false, "ax_ms": 13.56345796585083}
+{"t": 2156222400.869416, "lane": "observe", "kind": "snapshot", "t0": 2156222392.331041, "dur": 8.53837537765503, "epoch": 38, "changed": false, "ax_ms": 7.575957775115967}
+{"t": 2156222437.188666, "lane": "observe", "kind": "snapshot", "t0": 2156222425.948791, "dur": 11.239874839782715, "epoch": 38, "changed": false, "ax_ms": 10.173416137695312}
+{"t": 2156222471.825833, "lane": "observe", "kind": "snapshot", "t0": 2156222462.727791, "dur": 9.098042011260986, "epoch": 38, "changed": false, "ax_ms": 8.463915824890137}
+{"t": 2156222509.00675, "lane": "observe", "kind": "snapshot", "t0": 2156222497.599666, "dur": 11.407083988189697, "epoch": 38, "changed": false, "ax_ms": 10.58441686630249}
+{"t": 2156222549.934958, "lane": "observe", "kind": "snapshot", "t0": 2156222535.046166, "dur": 14.888792037963867, "epoch": 38, "changed": false, "ax_ms": 14.117542266845703}
+{"t": 2156222604.3715, "lane": "observe", "kind": "snapshot", "t0": 2156222594.455125, "dur": 9.916375160217285, "epoch": 38, "changed": false, "ax_ms": 9.242291927337646}
+{"t": 2156222641.373541, "lane": "observe", "kind": "snapshot", "t0": 2156222629.524208, "dur": 11.849332809448242, "epoch": 38, "changed": false, "ax_ms": 11.040333271026611}
+{"t": 2156222676.498916, "lane": "observe", "kind": "snapshot", "t0": 2156222666.935625, "dur": 9.563291072845459, "epoch": 38, "changed": false, "ax_ms": 8.678791999816895}
+{"t": 2156222717.111541, "lane": "observe", "kind": "snapshot", "t0": 2156222702.114041, "dur": 14.997499942779541, "epoch": 38, "changed": false, "ax_ms": 14.041625022888184}
+{"t": 2156222752.700083, "lane": "observe", "kind": "snapshot", "t0": 2156222743.251833, "dur": 9.448249816894531, "epoch": 38, "changed": false, "ax_ms": 8.42854118347168}
+{"t": 2156222788.070875, "lane": "observe", "kind": "snapshot", "t0": 2156222777.935, "dur": 10.135875225067139, "epoch": 38, "changed": false, "ax_ms": 9.411416053771973}
+{"t": 2156222825.388375, "lane": "observe", "kind": "snapshot", "t0": 2156222814.220333, "dur": 11.168041706085205, "epoch": 38, "changed": false, "ax_ms": 10.170042037963867}
+{"t": 2156222865.731916, "lane": "observe", "kind": "snapshot", "t0": 2156222851.514958, "dur": 14.216958045959473, "epoch": 38, "changed": false, "ax_ms": 13.165333271026611}
+{"t": 2156222900.791083, "lane": "observe", "kind": "snapshot", "t0": 2156222891.861708, "dur": 8.929374694824219, "epoch": 38, "changed": false, "ax_ms": 8.396624565124512}
+{"t": 2156222934.842458, "lane": "observe", "kind": "snapshot", "t0": 2156222926.388333, "dur": 8.454124927520752, "epoch": 38, "changed": false, "ax_ms": 7.848875045776367}
+{"t": 2156222983.00825, "lane": "observe", "kind": "snapshot", "t0": 2156222969.086583, "dur": 13.921667098999023, "epoch": 38, "changed": false, "ax_ms": 13.217124938964844}
+{"t": 2156223017.633125, "lane": "observe", "kind": "snapshot", "t0": 2156223008.670458, "dur": 8.962666988372803, "epoch": 38, "changed": false, "ax_ms": 8.212207794189453}
+{"t": 2156223052.448541, "lane": "observe", "kind": "snapshot", "t0": 2156223043.524333, "dur": 8.924208164215088, "epoch": 38, "changed": false, "ax_ms": 8.07104206085205}
+{"t": 2156223085.874958, "lane": "observe", "kind": "snapshot", "t0": 2156223077.985, "dur": 7.889957904815674, "epoch": 38, "changed": false, "ax_ms": 7.178415775299072}
+{"t": 2156223275.648333, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 20, "snapshots": 20, "ui": 0, "calls": 22}
+{"t": 2156224275.969458, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 22}
+{"t": 2156225276.348916, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 22}
+{"t": 2156226277.545583, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 22}
+{"t": 2156227123.161791, "lane": "observe", "kind": "snapshot", "t0": 2156227112.249375, "dur": 10.912415981292725, "epoch": 39, "n": 27, "ax_ms": 10.171833992004395, "app": "arena", "changed": true}
+{"t": 2156227159.409166, "lane": "observe", "kind": "snapshot", "t0": 2156227148.241708, "dur": 11.167458057403564, "epoch": 39, "changed": false, "ax_ms": 10.448458194732666}
+{"t": 2156227198.675375, "lane": "observe", "kind": "snapshot", "t0": 2156227184.930375, "dur": 13.744999885559082, "epoch": 39, "changed": false, "ax_ms": 13.047458171844482}
+{"t": 2156227232.190416, "lane": "observe", "kind": "snapshot", "t0": 2156227224.77225, "dur": 7.418165683746338, "epoch": 39, "changed": false, "ax_ms": 6.733500003814697}
+{"t": 2156227278.726333, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 4, "snapshots": 4, "ui": 1, "calls": 22}
+{"t": 2156227833.994, "lane": "listen", "kind": "audio_play", "speech_start": 2156227833.660916, "speech_end": 2156230133.660916, "source": "file"}
+{"t": 2156227834.128958, "lane": "listen", "kind": "task_new", "task": 145}
+{"t": 2156227834.138125, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156228275.669541, "lane": "listen", "kind": "vad_silence", "speech_end": 2156228213.660916}
+{"t": 2156228279.24375, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 22}
+{"t": 2156228295.383458, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156228715.267083, "lane": "listen", "kind": "vad_silence", "speech_end": 2156228653.660916}
+{"t": 2156228827.304708, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 145, "covered": 2156228833.660916}
+{"t": 2156228827.472875, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 145, "covered": 2156228833.660916}
+{"t": 2156228827.644458, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click ref", "task": 145, "covered": 2156228833.660916}
+{"t": 2156228827.744916, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refre", "task": 145, "covered": 2156228833.660916}
+{"t": 2156228827.954375, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh", "task": 145, "covered": 2156228833.660916}
+{"t": 2156228835.999833, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh.", "task": 145, "covered": 2156228833.660916}
+{"t": 2156228871.086541, "lane": "observe", "kind": "snapshot", "t0": 2156228852.239583, "dur": 18.84695816040039, "epoch": 39, "changed": false, "ax_ms": 18.17033290863037}
+{"t": 2156228874.976541, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156228879.545583, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click refresh.", "task": 145, "covered": 2156228833.660916}
+{"t": 2156228894.972833, "lane": "listen", "kind": "finalize", "t0": 2156228804.046, "dur": 90.926833152771, "task": 145}
+{"t": 2156228973.927333, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 23}
+{"t": 2156228973.935666, "lane": "infer", "kind": "start", "task": 145, "version": 5, "spec": true, "epoch": 39, "prep_ms": 0.16820812225341797, "turn": 0}
+{"t": 2156229280.418166, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 1, "ui": 0, "calls": 23}
+{"t": 2156229579.027583, "lane": "infer", "kind": "first_cmd", "task": 145, "ttft": 541.1166663169861}
+{"t": 2156229579.033666, "lane": "infer", "kind": "cmd", "task": 145, "cmd": {"a": "click", "id": "h4b", "l": "Refresh"}, "version": 5}
+{"t": 2156229579.041375, "lane": "infer", "kind": "held", "task": 145, "cmd": {"a": "click", "id": "h4b", "l": "Refresh"}}
+{"t": 2156229642.583458, "lane": "infer", "kind": "cmd", "task": 145, "cmd": {"a": "done"}, "version": 5}
+{"t": 2156229642.587916, "lane": "infer", "kind": "held", "task": 145, "cmd": {"a": "done"}}
+{"t": 2156229646.033333, "lane": "infer", "kind": "stream", "t0": 2156228974.9125, "dur": 671.1208329200745, "task": 145, "ttft": 541.1166663169861, "usage": {"input_tokens": 1524, "cache_read_input_tokens": 0, "output_tokens": 21}, "n_cmds": 2, "cost": 0.0, "spec": true}
+{"t": 2156229650.303625, "lane": "observe", "kind": "snapshot", "t0": 2156229636.531708, "dur": 13.771917343139648, "epoch": 39, "changed": false, "ax_ms": 13.22204065322876}
+{"t": 2156229877.566458, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually", "task": 145, "covered": 2156229893.660916}
+{"t": 2156229877.826583, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually,", "task": 145, "covered": 2156229893.660916}
+{"t": 2156230024.15725, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 24}
+{"t": 2156230024.166583, "lane": "infer", "kind": "start", "task": 145, "version": 6, "spec": true, "epoch": 39, "prep_ms": 0.16316699981689453, "turn": 0}
+{"t": 2156230194.942041, "lane": "listen", "kind": "vad_silence", "speech_end": 2156230133.660916}
+{"t": 2156230280.830208, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 1, "snapshots": 1, "ui": 0, "calls": 24}
+{"t": 2156230308.920666, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, cl", "task": 145, "covered": 2156230313.660916}
+{"t": 2156230309.197458, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 11}
+{"t": 2156230309.688875, "lane": "infer", "kind": "stream", "t0": 2156230024.968333, "dur": 284.7205424308777, "task": 145, "cancelled": true, "ttft": null}
+{"t": 2156230309.821541, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, click", "task": 145, "covered": 2156230313.660916}
+{"t": 2156230309.944625, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, click Ar", "task": 145, "covered": 2156230313.660916}
+{"t": 2156230310.026, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click refresh. Actually, click Arch", "task": 145, "covered": 2156230313.660916}
+{"t": 2156230370.462541, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click refresh. actually., click archive.", "task": 145, "covered": 2156230313.660916}
+{"t": 2156230385.673083, "lane": "listen", "kind": "finalize", "t0": 2156230284.093041, "dur": 101.58004188537598, "task": 145}
+{"t": 2156230385.702833, "lane": "listen", "kind": "commit", "task": 145, "text": "Click refresh. actually., click archive.", "why": "vad", "speech_end": 2156230133.660916, "held": 2}
+{"t": 2156230385.900375, "lane": "infer", "kind": "fastpath", "task": 145, "via": "macro", "n": 2}
+{"t": 2156230390.327708, "lane": "execute", "kind": "act", "t0": 2156230386.049875, "dur": 4.277832984924316, "task": 145, "cmd": {"a": "click", "id": "kay", "l": "Archive"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 3.3998327255249023, "t_emit": 2156230385.907625, "t_exec": 2156230389.930833}
+{"t": 2156230390.399875, "lane": "execute", "kind": "task_done", "task": 145, "status": "done", "via": "macro", "text": "Click refresh. actually., click archive.", "speech_end": 2156230133.660916, "t_commit": 2156230385.697041, "t_first_action": 2156230389.930833, "llm_calls": 2, "llm_cancelled": 1, "cost": 0.0, "ttfts": [541.1166663169861], "ok": 1, "stale": 0, "first_action_latency": 256.269917011261}
+{"t": 2156230395.145958, "lane": "observe", "kind": "snapshot", "t0": 2156230390.426583, "dur": 4.719375133514404, "epoch": 39, "changed": false, "ax_ms": 4.386624813079834}
+{"t": 2156230568.239916, "lane": "observe", "kind": "snapshot", "t0": 2156230559.479708, "dur": 8.760207653045654, "epoch": 40, "n": 27, "ax_ms": 8.092166900634766, "app": "arena", "changed": true}
+{"t": 2156230602.205333, "lane": "observe", "kind": "snapshot", "t0": 2156230593.363041, "dur": 8.842292308807373, "epoch": 40, "changed": false, "ax_ms": 8.076833724975586}
+{"t": 2156230637.651666, "lane": "observe", "kind": "snapshot", "t0": 2156230627.309125, "dur": 10.342541217803955, "epoch": 40, "changed": false, "ax_ms": 9.404791831970215}
+{"t": 2156230673.087541, "lane": "observe", "kind": "snapshot", "t0": 2156230663.059333, "dur": 10.028208255767822, "epoch": 40, "changed": false, "ax_ms": 8.912167072296143}
+{"t": 2156230708.543541, "lane": "observe", "kind": "snapshot", "t0": 2156230698.71075, "dur": 9.832790851593018, "epoch": 40, "changed": false, "ax_ms": 8.96929121017456}
+{"t": 2156230750.092708, "lane": "observe", "kind": "snapshot", "t0": 2156230734.409583, "dur": 15.683125019073486, "epoch": 40, "changed": false, "ax_ms": 14.974791049957275}
+{"t": 2156230784.771125, "lane": "observe", "kind": "snapshot", "t0": 2156230776.203625, "dur": 8.56749963760376, "epoch": 40, "changed": false, "ax_ms": 7.8862080574035645}
+{"t": 2156230818.629666, "lane": "observe", "kind": "snapshot", "t0": 2156230809.921791, "dur": 8.707874774932861, "epoch": 40, "changed": false, "ax_ms": 7.8960418701171875}
+{"t": 2156230871.783791, "lane": "observe", "kind": "snapshot", "t0": 2156230862.815625, "dur": 8.968165874481201, "epoch": 40, "changed": false, "ax_ms": 8.272125244140625}
+{"t": 2156230905.601625, "lane": "observe", "kind": "snapshot", "t0": 2156230896.872, "dur": 8.72962474822998, "epoch": 40, "changed": false, "ax_ms": 8.126791954040527}
+{"t": 2156230941.532208, "lane": "observe", "kind": "snapshot", "t0": 2156230930.94625, "dur": 10.585958003997803, "epoch": 40, "changed": false, "ax_ms": 9.835041999816895}
+{"t": 2156230977.080458, "lane": "observe", "kind": "snapshot", "t0": 2156230966.840708, "dur": 10.239750385284424, "epoch": 40, "changed": false, "ax_ms": 9.287874698638916}
+{"t": 2156231013.88175, "lane": "observe", "kind": "snapshot", "t0": 2156231003.72525, "dur": 10.156500339508057, "epoch": 40, "changed": false, "ax_ms": 9.127875328063965}
+{"t": 2156231050.749208, "lane": "observe", "kind": "snapshot", "t0": 2156231039.813541, "dur": 10.935667037963867, "epoch": 40, "changed": false, "ax_ms": 9.81487512588501}
+{"t": 2156231087.169541, "lane": "observe", "kind": "snapshot", "t0": 2156231076.281666, "dur": 10.887875080108643, "epoch": 40, "changed": false, "ax_ms": 9.967832565307617}
+{"t": 2156231125.061791, "lane": "observe", "kind": "snapshot", "t0": 2156231113.333458, "dur": 11.728332996368408, "epoch": 40, "changed": false, "ax_ms": 10.648707866668701}
+{"t": 2156231181.324708, "lane": "observe", "kind": "snapshot", "t0": 2156231168.06775, "dur": 13.2569580078125, "epoch": 40, "changed": false, "ax_ms": 12.618207931518555}
+{"t": 2156231215.905583, "lane": "observe", "kind": "snapshot", "t0": 2156231207.055291, "dur": 8.850291728973389, "epoch": 40, "changed": false, "ax_ms": 8.116790771484375}
+{"t": 2156231249.38325, "lane": "observe", "kind": "snapshot", "t0": 2156231241.015916, "dur": 8.367334365844727, "epoch": 40, "changed": false, "ax_ms": 7.583333969116211}
+{"t": 2156231281.127833, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 20, "snapshots": 20, "ui": 1, "calls": 24}
+{"t": 2156231283.325416, "lane": "observe", "kind": "snapshot", "t0": 2156231275.048333, "dur": 8.277082920074463, "epoch": 40, "changed": false, "ax_ms": 7.623791694641113}
+{"t": 2156231316.575583, "lane": "observe", "kind": "snapshot", "t0": 2156231309.121875, "dur": 7.453708171844482, "epoch": 40, "changed": false, "ax_ms": 6.657417297363281}
+{"t": 2156231349.681958, "lane": "observe", "kind": "snapshot", "t0": 2156231341.981625, "dur": 7.700333118438721, "epoch": 40, "changed": false, "ax_ms": 7.018959045410156}
+{"t": 2156232282.376708, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 2, "snapshots": 3, "ui": 0, "calls": 24}
+{"t": 2156233283.444416, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 24}
+{"t": 2156234284.346708, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 24}
+{"t": 2156235285.563458, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 24}
+{"t": 2156235377.468625, "lane": "observe", "kind": "snapshot", "t0": 2156235366.530958, "dur": 10.937666893005371, "epoch": 40, "changed": false, "ax_ms": 10.23895788192749}
+{"t": 2156235415.052125, "lane": "observe", "kind": "snapshot", "t0": 2156235402.705375, "dur": 12.346749782562256, "epoch": 40, "changed": false, "ax_ms": 11.587958335876465}
+{"t": 2156235449.215625, "lane": "observe", "kind": "snapshot", "t0": 2156235440.932416, "dur": 8.283208847045898, "epoch": 40, "changed": false, "ax_ms": 7.526249885559082}
+{"t": 2156236286.19375, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 3, "snapshots": 3, "ui": 0, "calls": 24}
+{"t": 2156237287.195458, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 24}
+{"t": 2156238288.152875, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 24}
+{"t": 2156239289.336083, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 24}
+{"t": 2156239471.171833, "lane": "observe", "kind": "snapshot", "t0": 2156239461.606416, "dur": 9.565416812896729, "epoch": 40, "changed": false, "ax_ms": 8.911707878112793}
+{"t": 2156239506.049541, "lane": "observe", "kind": "snapshot", "t0": 2156239496.307375, "dur": 9.74216604232788, "epoch": 40, "changed": false, "ax_ms": 8.898125171661377}
+{"t": 2156239542.132333, "lane": "observe", "kind": "snapshot", "t0": 2156239531.340958, "dur": 10.791374683380127, "epoch": 40, "changed": false, "ax_ms": 10.028374671936035}
+{"t": 2156240290.502583, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 3, "snapshots": 3, "ui": 0, "calls": 24}
+{"t": 2156241291.507125, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 24}
+{"t": 2156242292.240583, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 24}
+{"t": 2156243054.92, "lane": "listen", "kind": "audio_play", "speech_start": 2156243053.660916, "speech_end": 2156244333.660916, "source": "file"}
+{"t": 2156243055.043958, "lane": "listen", "kind": "task_new", "task": 146}
+{"t": 2156243055.049291, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156243293.140875, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 0, "snapshots": 0, "ui": 0, "calls": 24}
+{"t": 2156243569.13275, "lane": "observe", "kind": "snapshot", "t0": 2156243559.991333, "dur": 9.141417026519775, "epoch": 41, "n": 27, "ax_ms": 8.448999881744385, "app": "arena", "changed": true}
+{"t": 2156243603.597041, "lane": "observe", "kind": "snapshot", "t0": 2156243594.19625, "dur": 9.40079116821289, "epoch": 41, "changed": false, "ax_ms": 8.692209243774414}
+{"t": 2156243638.441458, "lane": "observe", "kind": "snapshot", "t0": 2156243628.773333, "dur": 9.66812515258789, "epoch": 41, "changed": false, "ax_ms": 8.89204216003418}
+{"t": 2156243674.190041, "lane": "observe", "kind": "snapshot", "t0": 2156243663.750541, "dur": 10.439499855041504, "epoch": 41, "changed": false, "ax_ms": 9.665957927703857}
+{"t": 2156243828.296125, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 146, "covered": 2156243833.660916}
+{"t": 2156243828.383458, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 146, "covered": 2156243833.660916}
+{"t": 2156243828.411166, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the", "task": 146, "covered": 2156243833.660916}
+{"t": 2156243872.897458, "lane": "observe", "kind": "snapshot", "t0": 2156243865.188958, "dur": 7.708499908447266, "epoch": 41, "changed": false, "ax_ms": 7.207167148590088}
+{"t": 2156243973.811166, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 25}
+{"t": 2156243973.816458, "lane": "infer", "kind": "start", "task": 146, "version": 3, "spec": true, "epoch": 41, "prep_ms": 0.10337495803833008, "turn": 0}
+{"t": 2156244294.2015, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 5, "snapshots": 5, "ui": 1, "calls": 25}
+{"t": 2156244375.572041, "lane": "listen", "kind": "vad_silence", "speech_end": 2156244313.660916}
+{"t": 2156244487.471458, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the exp", "task": 146, "covered": 2156244493.660916}
+{"t": 2156244487.564458, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the export", "task": 146, "covered": 2156244493.660916}
+{"t": 2156244487.633125, "lane": "stats", "kind": "counter", "name": "llm_cancelled", "value": 12}
+{"t": 2156244487.65775, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the export button", "task": 146, "covered": 2156244493.660916}
+{"t": 2156244487.952458, "lane": "infer", "kind": "stream", "t0": 2156243974.571875, "dur": 513.3805828094482, "task": 146, "cancelled": true, "ttft": null}
+{"t": 2156244487.998833, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click the export button.", "task": 146, "covered": 2156244493.660916}
+{"t": 2156244546.069666, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click the export button.", "task": 146, "covered": 2156244493.660916}
+{"t": 2156244565.966958, "lane": "listen", "kind": "finalize", "t0": 2156244464.856958, "dur": 101.1100001335144, "task": 146}
+{"t": 2156244565.98175, "lane": "listen", "kind": "commit", "task": 146, "text": "Click the export button.", "why": "vad", "speech_end": 2156244313.660916, "held": 0}
+{"t": 2156244566.1255, "lane": "infer", "kind": "fastpath", "task": 146, "via": "reflex", "n": 2}
+{"t": 2156244567.47425, "lane": "execute", "kind": "act", "t0": 2156244566.170625, "dur": 1.3036246299743652, "task": 146, "cmd": {"a": "click", "id": "cks", "l": "Export"}, "ok": true, "stale": null, "moved": 602.4250990787153, "resolve_ms": 0.8344168663024902, "t_emit": 2156244566.127, "t_exec": 2156244567.334958}
+{"t": 2156244567.485, "lane": "stats", "kind": "counter", "name": "followed_moved_target", "value": 3}
+{"t": 2156244567.516916, "lane": "execute", "kind": "task_done", "task": 146, "status": "done", "via": "reflex", "text": "Click the export button.", "speech_end": 2156244313.660916, "t_commit": 2156244565.979458, "t_first_action": 2156244567.334958, "llm_calls": 1, "llm_cancelled": 1, "cost": 0.0, "ttfts": [], "ok": 1, "stale": 0, "first_action_latency": 253.67404222488403}
+{"t": 2156244575.679791, "lane": "observe", "kind": "snapshot", "t0": 2156244567.553666, "dur": 8.126124858856201, "epoch": 42, "n": 27, "ax_ms": 7.612458229064941, "app": "arena", "changed": true}
+{"t": 2156244611.013833, "lane": "observe", "kind": "snapshot", "t0": 2156244601.801791, "dur": 9.212041854858398, "epoch": 42, "changed": false, "ax_ms": 8.764541149139404}
+{"t": 2156244647.78225, "lane": "observe", "kind": "snapshot", "t0": 2156244636.523541, "dur": 11.258708953857422, "epoch": 42, "changed": false, "ax_ms": 10.708499908447266}
+{"t": 2156244730.24275, "lane": "observe", "kind": "snapshot", "t0": 2156244717.789625, "dur": 12.453125, "epoch": 42, "changed": false, "ax_ms": 11.79366683959961}
+{"t": 2156244764.333791, "lane": "observe", "kind": "snapshot", "t0": 2156244755.647708, "dur": 8.68608283996582, "epoch": 42, "changed": false, "ax_ms": 7.96637487411499}
+{"t": 2156244799.024875, "lane": "observe", "kind": "snapshot", "t0": 2156244789.815708, "dur": 9.209167003631592, "epoch": 42, "changed": false, "ax_ms": 8.453208923339844}
+{"t": 2156244832.824708, "lane": "observe", "kind": "snapshot", "t0": 2156244824.68125, "dur": 8.143457889556885, "epoch": 42, "changed": false, "ax_ms": 7.331292152404785}
+{"t": 2156244867.034, "lane": "observe", "kind": "snapshot", "t0": 2156244857.954916, "dur": 9.079083919525146, "epoch": 42, "changed": false, "ax_ms": 8.235125064849854}
+{"t": 2156244901.086625, "lane": "observe", "kind": "snapshot", "t0": 2156244892.160666, "dur": 8.92595911026001, "epoch": 42, "changed": false, "ax_ms": 8.094125270843506}
+{"t": 2156244934.564666, "lane": "observe", "kind": "snapshot", "t0": 2156244926.309041, "dur": 8.255624771118164, "epoch": 42, "changed": false, "ax_ms": 7.677124977111816}
+{"t": 2156245004.406083, "lane": "observe", "kind": "snapshot", "t0": 2156244993.084875, "dur": 11.321208000183105, "epoch": 42, "changed": false, "ax_ms": 10.414249897003174}
+{"t": 2156245039.79975, "lane": "observe", "kind": "snapshot", "t0": 2156245029.725791, "dur": 10.07395887374878, "epoch": 42, "changed": false, "ax_ms": 9.095333099365234}
+{"t": 2156245075.829875, "lane": "observe", "kind": "snapshot", "t0": 2156245065.306541, "dur": 10.52333402633667, "epoch": 42, "changed": false, "ax_ms": 9.815249919891357}
+{"t": 2156245116.225583, "lane": "observe", "kind": "snapshot", "t0": 2156245101.619708, "dur": 14.605875015258789, "epoch": 42, "changed": false, "ax_ms": 13.863625049591064}
+{"t": 2156245151.141833, "lane": "observe", "kind": "snapshot", "t0": 2156245142.074166, "dur": 9.067667007446289, "epoch": 42, "changed": false, "ax_ms": 8.375625133514404}
+{"t": 2156245188.355375, "lane": "observe", "kind": "snapshot", "t0": 2156245177.271958, "dur": 11.083416938781738, "epoch": 42, "changed": false, "ax_ms": 10.38200044631958}
+{"t": 2156245224.588708, "lane": "observe", "kind": "snapshot", "t0": 2156245214.179416, "dur": 10.409291744232178, "epoch": 42, "changed": false, "ax_ms": 9.33366584777832}
+{"t": 2156245265.816375, "lane": "observe", "kind": "snapshot", "t0": 2156245250.736583, "dur": 15.07979154586792, "epoch": 42, "changed": false, "ax_ms": 14.238499641418457}
+{"t": 2156245294.551125, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 18, "snapshots": 18, "ui": 1, "calls": 25}
+{"t": 2156245299.8605, "lane": "observe", "kind": "snapshot", "t0": 2156245291.95125, "dur": 7.909249782562256, "epoch": 42, "changed": false, "ax_ms": 7.371750354766846}
+{"t": 2156245343.744291, "lane": "observe", "kind": "snapshot", "t0": 2156245332.4585, "dur": 11.285790920257568, "epoch": 42, "changed": false, "ax_ms": 10.351333141326904}
+{"t": 2156245383.051875, "lane": "observe", "kind": "snapshot", "t0": 2156245368.893541, "dur": 14.158334255218506, "epoch": 42, "changed": false, "ax_ms": 13.431292057037354}
+{"t": 2156245419.320791, "lane": "observe", "kind": "snapshot", "t0": 2156245409.28275, "dur": 10.03804063796997, "epoch": 42, "changed": false, "ax_ms": 9.082208156585693}
+{"t": 2156245456.890083, "lane": "observe", "kind": "snapshot", "t0": 2156245445.459791, "dur": 11.430291652679443, "epoch": 42, "changed": false, "ax_ms": 10.423832893371582}
+{"t": 2156245492.576791, "lane": "observe", "kind": "snapshot", "t0": 2156245483.004916, "dur": 9.571874618530273, "epoch": 42, "changed": false, "ax_ms": 8.669209003448486}
+{"t": 2156245532.395083, "lane": "observe", "kind": "snapshot", "t0": 2156245518.728833, "dur": 13.666249752044678, "epoch": 42, "changed": false, "ax_ms": 12.786874771118164}
+{"t": 2156245721.771625, "lane": "observe", "kind": "snapshot", "t0": 2156245710.696333, "dur": 11.075292110443115, "epoch": 42, "changed": false, "ax_ms": 9.91962480545044}
+{"t": 2156246295.742666, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 7, "snapshots": 8, "ui": 0, "calls": 25}
+{"t": 2156246794.10225, "lane": "listen", "kind": "audio_play", "speech_start": 2156246793.660916, "speech_end": 2156247553.660916, "source": "file"}
+{"t": 2156246794.293791, "lane": "listen", "kind": "task_new", "task": 147}
+{"t": 2156246794.301875, "lane": "listen", "kind": "vad_speech"}
+{"t": 2156247296.951708, "lane": "stats", "kind": "funnel", "dirty": 29, "signal": 0, "snapshots": 0, "ui": 0, "calls": 25}
+{"t": 2156247450.185041, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Cl", "task": 147, "covered": 2156247453.660916}
+{"t": 2156247450.380333, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click", "task": 147, "covered": 2156247453.660916}
+{"t": 2156247614.172291, "lane": "listen", "kind": "vad_silence", "speech_end": 2156247553.660916}
+{"t": 2156247727.675208, "lane": "listen", "kind": "stt", "stt": "volatile", "text": "Click reply", "task": 147, "covered": 2156247733.660916}
+{"t": 2156247791.652833, "lane": "listen", "kind": "stt", "stt": "final", "text": "Click reply", "task": 147, "covered": 2156247733.660916}
+{"t": 2156247807.085166, "lane": "listen", "kind": "finalize", "t0": 2156247704.929458, "dur": 102.15570783615112, "task": 147}
+{"t": 2156247807.107583, "lane": "listen", "kind": "commit", "task": 147, "text": "Click reply", "why": "vad", "speech_end": 2156247553.660916, "held": 0}
+{"t": 2156247807.2775, "lane": "infer", "kind": "fastpath", "task": 147, "via": "reflex", "n": 2}
+{"t": 2156247808.277375, "lane": "execute", "kind": "act", "t0": 2156247807.317708, "dur": 0.9596672058105469, "task": 147, "cmd": {"a": "click", "id": "am3", "l": "Reply"}, "ok": false, "stale": "occluded", "moved": 450.0, "resolve_ms": null, "t_emit": 2156247807.279291, "t_exec": null}
+{"t": 2156247808.286041, "lane": "stats", "kind": "counter", "name": "dropped_stale_ui", "value": 3}
+{"t": 2156247814.143791, "lane": "observe", "kind": "snapshot", "t0": 2156247808.289708, "dur": 5.854083061218262, "epoch": 43, "n": 29, "ax_ms": 5.556082725524902, "app": "arena", "changed": true}
+{"t": 2156247814.191541, "lane": "execute", "kind": "drop", "task": 147, "cmd": {"a": "done"}, "reason": "stale_intent"}
+{"t": 2156247814.193458, "lane": "stats", "kind": "counter", "name": "dropped_stale_intent", "value": 3}
+{"t": 2156247814.335541, "lane": "stats", "kind": "counter", "name": "llm_calls", "value": 26}
+{"t": 2156247814.337875, "lane": "infer", "kind": "start", "task": 147, "version": 5, "spec": false, "epoch": 43, "prep_ms": 0.05500030517578125, "turn": 1}
+{"t": 2156247845.430333, "lane": "observe", "kind": "snapshot", "t0": 2156247840.289416, "dur": 5.1409173011779785, "epoch": 43, "changed": false, "ax_ms": 4.7221245765686035}
+{"t": 2156248297.872416, "lane": "stats", "kind": "funnel", "dirty": 30, "signal": 1, "snapshots": 2, "ui": 1, "calls": 26}
+{"t": 2156248586.808291, "lane": "infer", "kind": "first_cmd", "task": 147, "ttft": 704.6510000228882}
+{"t": 2156248586.811375, "lane": "infer", "kind": "cmd", "task": 147, "cmd": {"a": "click", "id": "a2z", "l": "Dismiss"}, "version": 5}
+{"t": 2156248592.1345, "lane": "execute", "kind": "act", "t0": 2156248586.896625, "dur": 5.237874984741211, "task": 147, "cmd": {"a": "click", "id": "a2z", "l": "Dismiss"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 4.179708957672119, "t_emit": 2156248586.800958, "t_exec": 2156248591.333833}
+{"t": 2156248601.6505, "lane": "observe", "kind": "snapshot", "t0": 2156248592.371125, "dur": 9.279374599456787, "epoch": 43, "changed": false, "ax_ms": 8.397416114807129}
+{"t": 2156248651.041416, "lane": "infer", "kind": "cmd", "task": 147, "cmd": {"a": "click", "id": "am3", "l": "Reply"}, "version": 5}
+{"t": 2156248651.062333, "lane": "infer", "kind": "cmd", "task": 147, "cmd": {"a": "done"}, "version": 5}
+{"t": 2156248653.568458, "lane": "infer", "kind": "stream", "t0": 2156247814.716708, "dur": 838.8517498970032, "task": 147, "ttft": 704.6510000228882, "usage": {"input_tokens": 1611, "cache_read_input_tokens": 0, "output_tokens": 36}, "n_cmds": 3, "cost": 0.0, "spec": false}
+{"t": 2156248658.460458, "lane": "execute", "kind": "act", "t0": 2156248651.152875, "dur": 7.307582855224609, "task": 147, "cmd": {"a": "click", "id": "am3", "l": "Reply"}, "ok": true, "stale": null, "moved": 0.0, "resolve_ms": 6.447457790374756, "t_emit": 2156248651.029041, "t_exec": 2156248657.867958}
+{"t": 2156248658.572041, "lane": "execute", "kind": "task_done", "task": 147, "status": "done", "via": "model", "text": "Click reply", "speech_end": 2156247553.660916, "t_commit": 2156247807.105291, "t_first_action": 2156248591.333833, "llm_calls": 1, "llm_cancelled": 0, "cost": 0.0, "ttfts": [704.6510000228882], "ok": 2, "stale": 1, "first_action_latency": 1037.6729173660278}
+{"t": 2156248666.754583, "lane": "observe", "kind": "snapshot", "t0": 2156248658.673541, "dur": 8.081041812896729, "epoch": 44, "n": 27, "ax_ms": 7.386500358581543, "app": "arena", "changed": true}
+{"t": 2156248701.908791, "lane": "observe", "kind": "snapshot", "t0": 2156248692.892958, "dur": 9.015832901000977, "epoch": 45, "n": 27, "ax_ms": 8.315417289733887, "app": "arena", "changed": true}
+{"t": 2156248735.709458, "lane": "observe", "kind": "snapshot", "t0": 2156248728.032, "dur": 7.677457809448242, "epoch": 45, "changed": false, "ax_ms": 6.904333114624023}

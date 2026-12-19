@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+native/.build/
+bench/audio/
+bench/runs/
+*.pyc
+.env
+.DS_Store
+.quota-*.json

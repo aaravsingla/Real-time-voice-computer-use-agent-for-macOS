@@ -1,0 +1,66 @@
+{
+ "arena::archive this email": [
+  {
+   "a": "click",
+   "id": "kay",
+   "l": "Archive"
+  },
+  {
+   "a": "done"
+  }
+ ],
+ "arena::in enter hello world in the message box and send it": [
+  {
+   "a": "type",
+   "id": "u5w",
+   "l": "Message body",
+   "text": "Hello World",
+   "enter": false
+  },
+  {
+   "a": "click",
+   "id": "kax",
+   "l": "Send"
+  },
+  {
+   "a": "done"
+  }
+ ],
+ "arena::click refresh actually click archive": [
+  {
+   "a": "click",
+   "id": "kay",
+   "l": "Archive"
+  },
+  {
+   "a": "done"
+  }
+ ],
+ "arena::you click the export button": [
+  {
+   "a": "click",
+   "id": "cks",
+   "l": "Export"
+  },
+  {
+   "a": "done"
+  }
+ ],
+ "arena::enter hello world in the message box and send it": [
+  {
+   "a": "type",
+   "id": "u5w",
+   "l": "Message body",
+   "text": "Hello World",
+   "enter": false
+  },
+  {
+   "a": "click",
+   "id": "kax",
+   "l": "Send"
+  },
+  {
+   "a": "done"
+  }
+ ]
+}

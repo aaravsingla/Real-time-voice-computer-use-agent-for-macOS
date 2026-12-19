@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blinker findings</title>
+<meta name="claude:search" content="Benchmark findings for Blinker, a voice-driven computer-use agent for macOS with concurrent perception, listening, inference and execution loops. Shows an ablation ladder from the traditional screenshot-model-click loop to the full agent as latency bars, an endpointing trade-off grid, an idle perception funnel and measured speech-recognition findings. Styled like an engineering datasheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d12,#e9ecf5);--mute:light-dark(#4a5162,#9aa3b8);--zone:light-dark(#eef2ff,#121a33);--line:light-dark(#d5dcf3,#26304f);--cob:#1240e0;--cobt:light-dark(#1240e0,#7d9bff);--ok:light-dark(#0f7a4a,#4fd197);--bad:light-dark(#b42318,#ff7a6b);--warn:light-dark(#8a5a00,#f2c04d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0}
+h1{font-size:clamp(30px,4.6vw,50px);letter-spacing:-.01em}
+h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:14px}
+h3{font-size:18px;margin-bottom:6px}
+p{margin:0 0 12px;max-width:70ch}
+code{font:14px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+pre,.scroll{overflow-x:auto}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+.strip{background:var(--cob);color:#fff;padding:12px 0}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between}
+.strip b{font:600 20px "Space Grotesk",sans-serif}
+.strip span{font-size:14px;opacity:.9}
+.band{padding:clamp(28px,4vw,56px) 0}
+.zone{background:var(--zone)}
+.note{border-left:4px solid var(--warn);background:var(--zone);padding:10px 14px;margin:16px 0 0;font-size:15px;max-width:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}}
+.lede{color:var(--mute);font-size:17px;margin-top:14px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:22px}
+.figs div{background:var(--bg);padding:14px}
+.figs b{display:block;font:600 clamp(26px,3vw,34px)/1.05 "Space Grotesk",sans-serif}
+.figs b.hi{color:var(--cobt)}
+.figs span{font-size:14px;color:var(--mute)}
+.ladder{border:1px solid var(--line);padding:18px;background:var(--bg)}
+.ladder h3{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ladder h3 small{font:400 14px Inter,sans-serif;color:var(--mute)}
+.row{display:grid;grid-template-columns:2.6em minmax(0,1fr) 5.2em;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.row .r{font:600 15px "Space Grotesk",sans-serif}
+.row .d{font-size:13px;color:var(--mute);line-height:1.3;margin-bottom:5px}
+.track{position:relative;height:16px;background:var(--zone)}
+.track i{position:absolute;inset:0 auto 0 0;background:var(--cob)}
+.track i.p95{background:transparent;border-right:2px solid var(--mute);height:16px}
+.track .budget{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--bad)}
+.row .v{text-align:right;font:600 15px "Space Grotesk",sans-serif}
+.row .v small{display:block;font:400 13px Inter,sans-serif;color:var(--mute)}
+.key{font-size:13px;color:var(--mute);margin-top:10px;display:flex;gap:16px;flex-wrap:wrap}
+.key i{display:inline-block;width:12px;height:12px;vertical-align:-2px;margin-right:5px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media(min-width:900px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid4{display:grid;grid-template-columns:minmax(0,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(min-width:700px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid4>div{background:var(--bg);padding:18px}
+.grid4 .q{font:600 15px "Space Grotesk",sans-serif;color:var(--cobt);margin-bottom:4px}
+.grid4 p{font-size:15px;margin:0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td.n{font-variant-numeric:tabular-nums;text-align:right}
+.cell{display:inline-block;min-width:4.5em;padding:3px 8px;font-size:13px;font-weight:600;text-align:center}
+.cell.ok{background:light-dark(#dff5e9,#12301f);color:var(--ok)}
+.cell.early{background:light-dark(#fde5e2,#3a1714);color:var(--bad)}
+.funnel .f{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 4em;gap:10px;align-items:center;padding:5px 0}
+.funnel .t{height:14px;background:var(--zone)}
+.funnel .t i{display:block;height:100%;background:var(--cob)}
+.funnel .f:last-child .t i{background:var(--ok)}
+.funnel .f b{text-align:right;font:600 15px "Space Grotesk",sans-serif}
+.funnel .f span{font-size:14px}
+ul{padding-left:1.2em;margin:0}
+li{margin-bottom:8px;max-width:70ch}
+.pipe{display:grid;grid-template-columns:minmax(0,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:8px}
+@media(min-width:800px){.pipe{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pipe div{background:var(--bg);padding:14px}
+.pipe b{font:600 16px "Space Grotesk",sans-serif;color:var(--cobt)}
+.pipe p{font-size:14px;margin:4px 0 0;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:22px 0;font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="strip"><div class="wrap"><b>Blinker</b><span id="stamp">voice-driven computer use · four concurrent loops · macOS</span></div></div>
+
+<section class="band">
+  <div class="wrap hero">
+    <div>
+      <h1 id="headline">Blinker acts within a second of you finishing a sentence</h1>
+      <p class="lede">The traditional computer-use loop waits for the final transcript, takes a screenshot, asks a vision model for one coordinate, clicks, and starts again. Blinker runs listening, perception, inference and execution as four loops that never wait on each other. Each rung of the ladder adds one technique, on the same model, audio and app.</p>
+      <div class="figs" id="figs"></div>
+      <p class="note" id="simnote" hidden>Pipeline check with the offline simulated model (lognormal, ~420 ms to first token). Speech recognition, perception, clicking and the timestamps are real; model latency is synthetic. Rerun with an API key for the real-model numbers.</p>
+    </div>
+    <div class="ladder">
+      <h3>End of speech → first correct action <small id="ladsub"></small></h3>
+      <div id="ladder"></div>
+      <div class="key"><span><i style="background:var(--cob)"></i>median</span><span><i style="border-right:2px solid var(--mute);width:6px"></i>95th percentile</span><span><i style="border-left:2px dashed var(--bad);width:6px"></i>1 s budget</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band zone">
+  <div class="wrap">
+    <h2>Four loops that never wait on each other</h2>
+    <div class="pipe">
+      <div><b>Listen</b><p>On-device streaming STT. Energy VAD, forced recognizer flush 150 ms into silence, barge-in re-opens a committed utterance.</p></div>
+      <div><b>Observe</b><p>30 FPS dirty rects → learned noise mask → accessibility snapshot only on a real UI change. 4–5 ms per snapshot.</p></div>
+      <div><b>Infer</b><p>Speculates on stable partials, cancels on any intent change, streams JSONL. Reflexes and a macro cache skip the model entirely.</p></div>
+      <div><b>Execute</b><p>Re-resolves each element live, checks label, enabled state and occlusion. If any check fails, it re-plans. No blind clicks.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>The four problems in the brief</h2>
+    <div class="grid4">
+      <div><div class="q">30 FPS screen, ~2 FPS model</div><p>Frames are never queued: a single latest-frame slot, and only dirty frames are announced. Regions that change pixels without changing the UI (animations, clocks) are learned as noise. The model reads the always-fresh accessibility snapshot only when there is something to do.</p></div>
+      <div><div class="q">The UI moves while the model generates</div><p>The model names element ids, not coordinates. At execution the id is re-resolved against the live tree, then the label, enabled state and occlusion are checked with a hit-test. A moved target is followed; anything else is stale and triggers a re-plan.</p></div>
+      <div><div class="q">The user changes their mind mid-sentence</div><p>Every transcript change bumps an intent version and cancels the older in-flight generation. Speculative actions are held until commit. Reflexes refuse corrections. Speech that resumes after a commit re-opens the utterance.</p></div>
+      <div><div class="q">Awareness without burning credits</div><p>Perception is local and nearly free. The model runs only when you speak, with thinking at its lowest setting, a warm connection and a cached system prompt where the backend supports one. <span id="idleline"></span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band zone">
+  <div class="wrap">
+    <h2 id="sweephead">A short silence threshold is fast; barge-in covers its mistakes</h2>
+    <p>Spoken through the real recognizer: “click refresh … pause … actually click archive”. Each cell shows whether the first commit came before the correction. No model is involved.</p>
+    <div class="scroll"><table id="sweep"></table></div>
+    <p style="margin-top:12px">Every millisecond of threshold is added to every command, and any fixed threshold cuts off people who pause longer than it. In every early case, barge-in re-opened the utterance and the final commit contained the correction. Barge-in cannot undo an action that already ran during the pause. Semantic endpointing (does the sentence sound finished?) is the next step.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap grid2">
+    <div>
+      <h2>Idle screen, zero model calls</h2>
+      <p id="idlecap">Test app on screen with a 60 FPS animation, nobody speaking.</p>
+      <div class="funnel" id="funnel"></div>
+    </div>
+    <div>
+      <h2>What we measured along the way</h2>
+      <ul>
+        <li>Apple SpeechAnalyzer's own final arrives about 1.25 s after you stop talking. Forcing <code>finalize(through:)</code> brings a complete transcript to about 210–250 ms.</li>
+        <li>Partials arrive in bursts about a second apart, and the last word lands 190–500 ms after speech ends. The analyzer has a ~2 s cold start, so the helper keeps it fed with a continuous audio stream.</li>
+        <li>Waiting for the “final” transcript does not make the traditional loop safe. The recognizer finalized “Click refresh.” at the comma, and the baseline clicked Refresh 206 ms before the user finished the correction.</li>
+        <li>Forced finals sometimes return only a tail (“hello world…” without “Type”). Blinker splices a tail-only final onto the partial instead of replacing it.</li>
+        <li>Synthetic keystrokes go to the frontmost app, not the field you clicked. Blinker activates the target, reads the field back, and falls back to setting the value through accessibility. A failed type is reported as stale, never as OK.</li>
+        <li>Screen-aware vocabulary (<code>contextualStrings</code>) did not fix “snooze” heard as “news”.</li>
+        <li>Checkboxes report an accessibility frame as wide as their label, and clicking its centre does nothing. Toggles are aimed at the box.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band zone">
+  <div class="wrap">
+    <h2>Per task</h2>
+    <p>Successes out of trials, and the median latency of successful trials, in milliseconds.</p>
+    <div class="scroll"><table id="tasks"></table></div>
+    <p style="margin-top:12px" id="viacap"></p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap grid2">
+    <div>
+      <h2>How the comparison stays fair</h2>
+      <ul>
+        <li>Every rung runs the same model, the same spoken clips and the same test app. Each rung is a set of config flags on one code path.</li>
+        <li>End of speech is the exact sample where the clip goes silent. The action time is the test app's own timestamp inside its click handler, on the same clock.</li>
+        <li>Adversaries (buttons shuffle, a modal covers the target) fire at a fixed offset from end of speech, so every rung faces the same moving target.</li>
+        <li>Wrong clicks are counted separately from failures.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Limits</h2>
+      <ul>
+        <li>macOS only, and only apps that expose accessibility. Canvas apps would need the vision path, which exists only as the baseline.</li>
+        <li>Reflexes match exact labels, in English.</li>
+        <li>Speculation spends tokens on partials that get thrown away. The cost is counted per task.</li>
+        <li>The test app is synthetic on purpose, so its adversaries are reproducible.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap" id="foot">Generated by <code>python -m bench.page</code> from the benchmark run files.</div></footer>
+
+<script>
+{
+const D = {"model": "gemini-3.5-flash-lite", "sim": false, "reps": 3, "started": "2026-12-19 20:06:30", "rungs": {"L0": "Traditional: final transcript \u2192 screenshot \u2192 model \u2192 1 action \u2192 repeat", "L1": "+ accessibility grounding (element ids, live re-resolution, validation)", "L2": "+ streamed multi-action execution, warm connection, prompt cache", "L3": "+ concurrent perception (screen model always fresh)", "L4": "+ VAD endpointing with transcript-coverage check (don't wait for the final)", "L5": "+ speculative inference on partial transcripts", "L6": "+ reflexes and macro cache (full Blinker)"}, "tasks": {"click": "click the save button", "semantic": "archive this email", "checkbox": "turn on notify me", "compose": "enter hello world in the message box and send it", "correction": "click refresh, actually click archive", "moving": "click the export button", "modal": "click reply"}, "idle": {"seconds": 20.0, "frames_delivered": 586, "frames_with_new_pixels": 586, "frames_announced": 586, "noise_skipped": 573, "ax_snapshots": 13, "ui_changes": 0, "llm_calls": 0}, "summary": {"L0": {"n": 21, "success_rate": 0.7619047619047619, "p50_first_ms": 3701.0967922210693, "p95_first_ms": 8002.082156777382, "mean_first_ms": 4498.202313005924, "p50_complete_ms": 4216.581042289734, "p50_commit_ms": 985.6832089424133, "p50_ttft_ms": 1842.4241662025452, "wrong_clicks": 0, "stale_prevented": 0, "llm_calls_per_task": 1.8571428571428572, "cancelled_calls": 17, "cost_per_task": 0.0, "sub_1s_rate": 0.0, "per_task": {"checkbox": {"success": 2, "n": 3, "p50_first_ms": 4099.728083610535}, "click": {"success": 2, "n": 3, "p50_first_ms": 3701.0967922210693}, "compose": {"success": 3, "n": 3, "p50_first_ms": 7571.960958957672}, "correction": {"success": 3, "n": 3, "p50_first_ms": 4725.409167289734}, "modal": {"success": 1, "n": 3, "p50_first_ms": 2954.369791984558}, "moving": {"success": 2, "n": 3, "p50_first_ms": 3875.9969584941864}, "semantic": {"success": 3, "n": 3, "p50_first_ms": 3294.7253341674805}}}, "L1": {"n": 21, "success_rate": 0.9523809523809523, "p50_first_ms": 2048.6497716903687, "p95_first_ms": 3117.9784111738204, "mean_first_ms": 2010.691500544548, "p50_complete_ms": 2101.5016255378723, "p50_commit_ms": 1082.0305843353271, "p50_ttft_ms": 678.2673330307007, "wrong_clicks": 1, "stale_prevented": 0, "llm_calls_per_task": 1.2857142857142858, "cancelled_calls": 2, "cost_per_task": 0.0, "sub_1s_rate": 0.047619047619047616, "per_task": {"checkbox": {"success": 3, "n": 3, "p50_first_ms": 2066.7576670646667}, "click": {"success": 3, "n": 3, "p50_first_ms": 2126.505208969116}, "compose": {"success": 3, "n": 3, "p50_first_ms": 3114.764459133148}, "correction": {"success": 2, "n": 3, "p50_first_ms": 1480.6558966636658}, "modal": {"success": 3, "n": 3, "p50_first_ms": 1646.1506252288818}, "moving": {"success": 3, "n": 3, "p50_first_ms": 1999.5420002937317}, "semantic": {"success": 3, "n": 3, "p50_first_ms": 2056.327208995819}}}, "L2": {"n": 21, "success_rate": 0.9047619047619048, "p50_first_ms": 1712.65629196167, "p95_first_ms": 2184.2177752971647, "mean_first_ms": 1717.7265376793712, "p50_complete_ms": 1779.390917301178, "p50_commit_ms": 1009.8876252174377, "p50_ttft_ms": 620.3853750228882, "wrong_clicks": 2, "stale_prevented": 0, "llm_calls_per_task": 1, "cancelled_calls": 3, "cost_per_task": 0.0, "sub_1s_rate": 0.047619047619047616, "per_task": {"checkbox": {"success": 3, "n": 3, "p50_first_ms": 1679.670292377472}, "click": {"success": 3, "n": 3, "p50_first_ms": 1225.9812922477722}, "compose": {"success": 3, "n": 3, "p50_first_ms": 2170.7915000915527}, "correction": {"success": 1, "n": 3, "p50_first_ms": 866.7468342781067}, "modal": {"success": 3, "n": 3, "p50_first_ms": 1712.65629196167}, "moving": {"success": 3, "n": 3, "p50_first_ms": 1972.7936253547668}, "semantic": {"success": 3, "n": 3, "p50_first_ms": 1692.783417224884}}}, "L3": {"n": 21, "success_rate": 0.9523809523809523, "p50_first_ms": 1924.4978334903717, "p95_first_ms": 2337.9851457834243, "mean_first_ms": 1921.3382172107697, "p50_complete_ms": 1954.466500043869, "p50_commit_ms": 1120.4227089881897, "p50_ttft_ms": 553.6454167366028, "wrong_clicks": 0, "stale_prevented": 3, "llm_calls_per_task": 1.2380952380952381, "cancelled_calls": 2, "cost_per_task": 0.0, "sub_1s_rate": 0.0, "per_task": {"checkbox": {"success": 3, "n": 3, "p50_first_ms": 1982.9686250686646}, "click": {"success": 3, "n": 3, "p50_first_ms": 1866.0270419120789}, "compose": {"success": 3, "n": 3, "p50_first_ms": 2052.568417072296}, "correction": {"success": 2, "n": 3, "p50_first_ms": 1746.620313167572}, "modal": {"success": 3, "n": 3, "p50_first_ms": 1859.1666250228882}, "moving": {"success": 3, "n": 3, "p50_first_ms": 1702.8445839881897}, "semantic": {"success": 3, "n": 3, "p50_first_ms": 2002.6654591560364}}}, "L4": {"n": 21, "success_rate": 1.0, "p50_first_ms": 980.3922500610352, "p95_first_ms": 1652.528625011444, "mean_first_ms": 1053.1425540560767, "p50_complete_ms": 980.3922500610352, "p50_commit_ms": 245.2703342437744, "p50_ttft_ms": 573.9057083129883, "wrong_clicks": 0, "stale_prevented": 3, "llm_calls_per_task": 1.1428571428571428, "cancelled_calls": 0, "cost_per_task": 0.0, "sub_1s_rate": 0.5714285714285714, "per_task": {"checkbox": {"success": 3, "n": 3, "p50_first_ms": 822.7782921791077}, "click": {"success": 3, "n": 3, "p50_first_ms": 845.9694170951843}, "compose": {"success": 3, "n": 3, "p50_first_ms": 1352.4815001487732}, "correction": {"success": 3, "n": 3, "p50_first_ms": 869.2452092170715}, "modal": {"success": 3, "n": 3, "p50_first_ms": 1652.528625011444}, "moving": {"success": 3, "n": 3, "p50_first_ms": 972.4851670265198}, "semantic": {"success": 3, "n": 3, "p50_first_ms": 856.0335421562195}}}, "L5": {"n": 21, "success_rate": 1.0, "p50_first_ms": 1006.0660843849182, "p95_first_ms": 1535.5028343200684, "mean_first_ms": 1062.7828041485377, "p50_complete_ms": 1006.0660843849182, "p50_commit_ms": 245.96400022506714, "p50_ttft_ms": 620.6917500495911, "wrong_clicks": 0, "stale_prevented": 3, "llm_calls_per_task": 1.8571428571428572, "cancelled_calls": 12, "cost_per_task": 0.0, "sub_1s_rate": 0.47619047619047616, "per_task": {"checkbox": {"success": 3, "n": 3, "p50_first_ms": 1006.0660843849182}, "click": {"success": 3, "n": 3, "p50_first_ms": 989.4513339996338}, "compose": {"success": 3, "n": 3, "p50_first_ms": 1138.901584148407}, "correction": {"success": 3, "n": 3, "p50_first_ms": 920.2046251296997}, "modal": {"success": 3, "n": 3, "p50_first_ms": 1535.5028343200684}, "moving": {"success": 3, "n": 3, "p50_first_ms": 842.7557501792908}, "semantic": {"success": 3, "n": 3, "p50_first_ms": 909.0359592437744}}}, "L6": {"n": 21, "success_rate": 1.0, "p50_first_ms": 269.9900002479553, "p95_first_ms": 1118.689625263214, "mean_first_ms": 543.3167225746881, "p50_complete_ms": 269.9900002479553, "p50_commit_ms": 246.5775842666626, "p50_ttft_ms": 640.5975408554077, "wrong_clicks": 0, "stale_prevented": 3, "llm_calls_per_task": 1.2380952380952381, "cancelled_calls": 13, "cost_per_task": 0.0, "sub_1s_rate": 0.7619047619047619, "per_task": {"checkbox": {"success": 3, "n": 3, "p50_first_ms": 235.4925422668457}, "click": {"success": 3, "n": 3, "p50_first_ms": 268.68995904922485}, "compose": {"success": 3, "n": 3, "p50_first_ms": 1118.689625263214}, "correction": {"success": 3, "n": 3, "p50_first_ms": 269.9900002479553}, "modal": {"success": 3, "n": 3, "p50_first_ms": 1006.063000202179}, "moving": {"success": 3, "n": 3, "p50_first_ms": 242.75854206085205}, "semantic": {"success": 3, "n": 3, "p50_first_ms": 255.37616729736328}}}}, "via": {"L0": {"model": 21}, "L1": {"model": 21}, "L2": {"model": 21}, "L3": {"model": 21}, "L4": {"model": 21}, "L5": {"model": 21}, "L6": {"reflex": 8, "model": 8, "macro": 5}}, "sweep": [{"endpoint_ms": 150, "pause_ms": null, "premature": false, "commit_ms": 259.4925420284271, "recovered": false}, {"endpoint_ms": 150, "pause_ms": null, "premature": false, "commit_ms": 190.82224988937378, "recovered": false}, {"endpoint_ms": 150, "pause_ms": 150, "premature": false, "commit_ms": 196.0531668663025, "recovered": false}, {"endpoint_ms": 150, "pause_ms": 150, "premature": false, "commit_ms": 218.47404193878174, "recovered": false}, {"endpoint_ms": 150, "pause_ms": 250, "premature": true, "commit_ms": -1393.8765830993652, "recovered": true}, {"endpoint_ms": 150, "pause_ms": 250, "premature": true, "commit_ms": -1413.776957988739, "recovered": true}, {"endpoint_ms": 150, "pause_ms": 350, "premature": true, "commit_ms": -1505.5589580535889, "recovered": true}, {"endpoint_ms": 150, "pause_ms": 350, "premature": true, "commit_ms": -1497.7435829639435, "recovered": true}, {"endpoint_ms": 150, "pause_ms": 500, "premature": true, "commit_ms": -1653.821417093277, "recovered": true}, {"endpoint_ms": 150, "pause_ms": 500, "premature": true, "commit_ms": -1651.154582977295, "recovered": true}, {"endpoint_ms": 150, "pause_ms": 700, "premature": true, "commit_ms": -1771.0927081108093, "recovered": true}, {"endpoint_ms": 150, "pause_ms": 700, "premature": true, "commit_ms": -1774.1217920780182, "recovered": true}, {"endpoint_ms": 220, "pause_ms": null, "premature": false, "commit_ms": 209.49945783615112, "recovered": false}, {"endpoint_ms": 220, "pause_ms": null, "premature": false, "commit_ms": 227.21024990081787, "recovered": false}, {"endpoint_ms": 220, "pause_ms": 150, "premature": false, "commit_ms": 234.23512482643127, "recovered": false}, {"endpoint_ms": 220, "pause_ms": 150, "premature": false, "commit_ms": 234.82095789909363, "recovered": false}, {"endpoint_ms": 220, "pause_ms": 250, "premature": true, "commit_ms": -1392.9364171028137, "recovered": true}, {"endpoint_ms": 220, "pause_ms": 250, "premature": true, "commit_ms": -1397.7067501544952, "recovered": true}, {"endpoint_ms": 220, "pause_ms": 350, "premature": true, "commit_ms": -1486.7080001831055, "recovered": true}, {"endpoint_ms": 220, "pause_ms": 350, "premature": true, "commit_ms": -1482.7236251831055, "recovered": true}, {"endpoint_ms": 220, "pause_ms": 500, "premature": true, "commit_ms": -1632.8553750514984, "recovered": true}, {"endpoint_ms": 220, "pause_ms": 500, "premature": true, "commit_ms": -1621.388750076294, "recovered": true}, {"endpoint_ms": 220, "pause_ms": 700, "premature": true, "commit_ms": -1737.5917081832886, "recovered": true}, {"endpoint_ms": 220, "pause_ms": 700, "premature": true, "commit_ms": -1754.2605831623077, "recovered": true}, {"endpoint_ms": 300, "pause_ms": null, "premature": false, "commit_ms": 283.05399990081787, "recovered": false}, {"endpoint_ms": 300, "pause_ms": null, "premature": false, "commit_ms": 283.0317919254303, "recovered": false}, {"endpoint_ms": 300, "pause_ms": 150, "premature": false, "commit_ms": 303.04929184913635, "recovered": false}, {"endpoint_ms": 300, "pause_ms": 150, "premature": false, "commit_ms": 303.0491669178009, "recovered": false}, {"endpoint_ms": 300, "pause_ms": 250, "premature": false, "commit_ms": 293.0448749065399, "recovered": false}, {"endpoint_ms": 300, "pause_ms": 250, "premature": false, "commit_ms": 293.0418748855591, "recovered": false}, {"endpoint_ms": 300, "pause_ms": 350, "premature": true, "commit_ms": -1416.957750082016, "recovered": true}, {"endpoint_ms": 300, "pause_ms": 350, "premature": true, "commit_ms": -1416.9461250305176, "recovered": true}, {"endpoint_ms": 300, "pause_ms": 500, "premature": true, "commit_ms": -1566.946583032608, "recovered": true}, {"endpoint_ms": 300, "pause_ms": 500, "premature": true, "commit_ms": -1566.9474999904633, "recovered": true}, {"endpoint_ms": 300, "pause_ms": 700, "premature": true, "commit_ms": -1686.9501249790192, "recovered": true}, {"endpoint_ms": 300, "pause_ms": 700, "premature": true, "commit_ms": -1686.9566249847412, "recovered": true}, {"endpoint_ms": 450, "pause_ms": null, "premature": false, "commit_ms": 433.089457988739, "recovered": false}, {"endpoint_ms": 450, "pause_ms": null, "premature": false, "commit_ms": 433.11004185676575, "recovered": false}, {"endpoint_ms": 450, "pause_ms": 150, "premature": false, "commit_ms": 453.07570791244507, "recovered": false}, {"endpoint_ms": 450, "pause_ms": 150, "premature": false, "commit_ms": 453.07529187202454, "recovered": false}, {"endpoint_ms": 450, "pause_ms": 250, "premature": false, "commit_ms": 442.30245780944824, "recovered": false}, {"endpoint_ms": 450, "pause_ms": 250, "premature": false, "commit_ms": 442.7149169445038, "recovered": false}, {"endpoint_ms": 450, "pause_ms": 350, "premature": false, "commit_ms": 433.1113748550415, "recovered": false}, {"endpoint_ms": 450, "pause_ms": 350, "premature": false, "commit_ms": 432.39854192733765, "recovered": false}, {"endpoint_ms": 450, "pause_ms": 500, "premature": true, "commit_ms": -1416.8922080993652, "recovered": true}, {"endpoint_ms": 450, "pause_ms": 500, "premature": true, "commit_ms": -1416.8768751621246, "recovered": true}, {"endpoint_ms": 450, "pause_ms": 700, "premature": true, "commit_ms": -1536.915875196457, "recovered": true}, {"endpoint_ms": 450, "pause_ms": 700, "premature": true, "commit_ms": -1536.9213750362396, "recovered": true}, {"endpoint_ms": 600, "pause_ms": null, "premature": false, "commit_ms": 583.0952498912811, "recovered": false}, {"endpoint_ms": 600, "pause_ms": null, "premature": false, "commit_ms": 583.0892918109894, "recovered": false}, {"endpoint_ms": 600, "pause_ms": 150, "premature": false, "commit_ms": 603.0936670303345, "recovered": false}, {"endpoint_ms": 600, "pause_ms": 150, "premature": false, "commit_ms": 603.0667078495026, "recovered": false}, {"endpoint_ms": 600, "pause_ms": 250, "premature": false, "commit_ms": 593.1011669635773, "recovered": false}, {"endpoint_ms": 600, "pause_ms": 250, "premature": false, "commit_ms": 592.2915418148041, "recovered": false}, {"endpoint_ms": 600, "pause_ms": 350, "premature": false, "commit_ms": 583.0858750343323, "recovered": false}, {"endpoint_ms": 600, "pause_ms": 350, "premature": false, "commit_ms": 582.7602498531342, "recovered": false}, {"endpoint_ms": 600, "pause_ms": 500, "premature": false, "commit_ms": 592.8037919998169, "recovered": false}, {"endpoint_ms": 600, "pause_ms": 500, "premature": false, "commit_ms": 592.8709168434143, "recovered": false}, {"endpoint_ms": 600, "pause_ms": 700, "premature": true, "commit_ms": -1386.9397921562195, "recovered": true}, {"endpoint_ms": 600, "pause_ms": 700, "premature": true, "commit_ms": -1387.18954205513, "recovered": true}]};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ms = v => v == null ? "—" : Math.round(v).toLocaleString("en-US");
+const S = D.summary, R = Object.keys(S);
+const baseR = R.find(r => S[r].p50_first_ms != null) || R[0];
+const first = S[baseR], last = S[R[R.length - 1]];
+document.getElementById("stamp").textContent = `model: ${D.model} · ${D.reps} reps × ${Object.keys(D.tasks).length} tasks per rung · ${D.started}`;
+document.getElementById("simnote").hidden = !D.sim;
+if (D.sim && S.L0 && S.L0.p50_first_ms == null)
+  document.getElementById("simnote").textContent += " L0 grounds clicks in a screenshot, which the simulator cannot read, so L0 is measured only with the real model; the comparison here starts at L1, the same sequential loop grounded in the accessibility tree.";
+if (first.p50_first_ms && last.p50_first_ms && R.length > 1)
+  document.getElementById("headline").textContent =
+    `Blinker acts ${ms(last.p50_first_ms)} ms after you stop talking. The sequential loop takes ${ms(first.p50_first_ms)} ms.`;
+const figs = [
+  [R.length > 1 && last.p50_first_ms && first.p50_first_ms ? (first.p50_first_ms / last.p50_first_ms).toFixed(1) + "×" : "—", `faster at the median than ${baseR}, the sequential loop`, true],
+  [Math.round(last.sub_1s_rate * 100) + "%", "of tasks done within 1 s of speech ending"],
+  [String(R.filter(r => r >= "L4").reduce((a, r) => a + S[r].wrong_clicks, 0)),
+   `wrong clicks from L4 on; the sequential rungs made ${R.filter(r => r < "L4").reduce((a, r) => a + S[r].wrong_clicks, 0)}`],
+  [String(R.reduce((a, r) => a + S[r].stale_prevented, 0)), "stale clicks blocked and re-planned"],
+];
+document.getElementById("figs").innerHTML = figs.map(([v, l, hi]) => `<div><b class="${hi ? "hi" : ""}">${esc(v)}</b><span>${esc(l)}</span></div>`).join("");
+const top = Math.max(1500, ...R.map(r => S[r].p95_first_ms || 0)) * 1.05;
+document.getElementById("ladsub").textContent = "milliseconds, lower is better";
+document.getElementById("ladder").innerHTML = R.map(r => {
+  const s = S[r];
+  const w = v => v == null ? 0 : Math.min(100, v / top * 100);
+  return `<div class="row"><div class="r">${esc(r)}</div><div><div class="d">${esc(D.rungs[r])}</div>
+    <div class="track"><i style="width:${w(s.p50_first_ms)}%"></i><i class="p95" style="width:${w(s.p95_first_ms)}%"></i><span class="budget" style="left:${1000 / top * 100}%"></span></div></div>
+    <div class="v">${ms(s.p50_first_ms)}<small>${Math.round(s.success_rate * 100)}% ok</small></div></div>`;
+}).join("");
+
+const I = D.idle;
+if (I && I.seconds) {
+  const rows = [["frames captured", I.frames_delivered], ["frames with changed pixels", I.frames_announced],
+    ["not learned noise", I.frames_announced - I.noise_skipped], ["accessibility snapshots", I.ax_snapshots],
+    ["real UI changes", I.ui_changes], ["model calls", I.llm_calls]];
+  const mx = Math.max(1, I.frames_delivered);
+  document.getElementById("idlecap").textContent = `Test app on screen with a 60 FPS animation, nobody speaking, ${Math.round(I.seconds)} s.`;
+  document.getElementById("funnel").innerHTML = rows.map(([k, v]) =>
+    `<div class="f"><span>${esc(k)}</span><div class="t"><i style="width:${v ? Math.max(0.6, v / mx * 100) : 0}%"></i></div><b>${esc(v)}</b></div>`).join("");
+  document.getElementById("idleline").textContent = `Idle for ${Math.round(I.seconds)} s with a 60 FPS animation: ${I.llm_calls} model calls.`;
+}
+
+const sw = D.sweep;
+if (sw.length) {
+  const eps = [...new Set(sw.map(r => r.endpoint_ms))].sort((a, b) => a - b);
+  const ps = [...new Set(sw.filter(r => r.pause_ms != null).map(r => r.pause_ms))].sort((a, b) => a - b);
+  const head = `<thead><tr><th>Silence threshold</th><th>Commit after a plain command</th>${ps.map(p => `<th>Pause ${p} ms</th>`).join("")}</tr></thead>`;
+  const body = eps.map(ep => {
+    const ctl = sw.filter(r => r.endpoint_ms === ep && r.pause_ms == null && r.commit_ms != null).map(r => r.commit_ms);
+    const avg = ctl.length ? ctl.reduce((a, b) => a + b, 0) / ctl.length : null;
+    return `<tr><td>${ep} ms${ep === 220 ? " (default)" : ""}</td><td class="n">${ms(avg)} ms</td>${ps.map(p => {
+      const rs = sw.filter(r => r.endpoint_ms === ep && r.pause_ms === p);
+      const e = rs.filter(r => r.premature).length, f = rs.filter(r => r.recovered).length;
+      return `<td>${e ? `<span class="cell early">early ${e}/${rs.length}</span>${f ? ` <small>re-opened ${f}</small>` : ""}` : `<span class="cell ok">ok</span>`}</td>`;
+    }).join("")}</tr>`;
+  }).join("");
+  document.getElementById("sweep").innerHTML = head + `<tbody>${body}</tbody>`;
+} else document.getElementById("sweephead").parentElement.parentElement.hidden = true;
+
+const T = Object.keys(D.tasks);
+document.getElementById("tasks").className = R.length > 3 ? "" : "stack";
+document.getElementById("tasks").innerHTML = `<thead><tr><th>Task</th><th>Spoken</th>${R.map(r => `<th>${esc(r)}</th>`).join("")}</tr></thead><tbody>` +
+  T.map(t => `<tr><td>${esc(t)}</td><td>“${esc(D.tasks[t])}”</td>${R.map(r => {
+    const p = S[r].per_task[t] || {};
+    return `<td class="n">${p.success ?? 0}/${p.n ?? 0}<br><small>${ms(p.p50_first_ms)}</small></td>`;
+  }).join("")}</tr>`).join("") + "</tbody>";
+const v = D.via[R[R.length - 1]] || {};
+document.getElementById("viacap").textContent = `In ${R[R.length - 1]}, answered by: ` +
+  Object.entries(v).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(", ") +
+  ". The macro cache starts empty for each rung, so it can only answer from the second repetition on.";
+}
+</script>
+</body>
+</html>
